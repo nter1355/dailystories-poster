@@ -704,7 +704,7 @@ if __name__ == "__main__":
     r.add_argument("--end", type=int, default=22, help="last hour (24h clock)")
     r.add_argument("--trial", action="store_true")
     c = sub.add_parser("cloud")
-    c.add_argument("--per-day", type=int, default=6)
+    c.add_argument("--per-day", type=int, default=2)
     c.add_argument("--start", type=int, default=10)
     c.add_argument("--end", type=int, default=22)
     c.add_argument("--trial", action="store_true")
