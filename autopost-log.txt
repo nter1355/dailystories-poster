@@ -1,0 +1,11 @@
+
+===== 2026-12-16 13:27:23  check =====
+[2026-12-16 13:27:25] Found 11 video(s) already on dailystories1355; marked them as posted.
+Connected to @dailystories1355 (id 17841443776657606)
+  posted through the API in the last 24h: 3/100
+  videos waiting in videos: 0
+[2026-12-16 13:27:26] Found 1 video(s) already on the.moar.u.know; marked them as posted.
+Connected to @the.moar.u.know (id 17841448993807268)
+  posted through the API in the last 24h: 0/100
+  videos waiting in videos_moar: 5
+Upload mode: direct from this PC (no tunnel needed)
