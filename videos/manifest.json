@@ -132,5 +132,17 @@
     "duration": 28.5,
     "series": "literal_friend",
     "episode": 1
+  },
+  {
+    "id": "ep02_literal",
+    "file": "ep02_literal.mp4",
+    "caption": "my friend takes everything literally 💀 part 2\n\nfollow so you don't miss part 3\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
+    "format": "literal_friend",
+    "activity": "comedy",
+    "ending": "cliffhanger",
+    "hook": "my friend takes everything literally pt. 2",
+    "duration": 29.3,
+    "series": "literal_friend",
+    "episode": 2
   }
 ]
