@@ -1,0 +1,60 @@
+name: Post reels
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # every 30 minutes; the script decides whether a post is due
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "check = test the connection, cloud = post if due, stats = pull stats"
+        default: check
+
+permissions:
+  contents: write
+
+concurrency:
+  group: poster
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: America/Los_Angeles
+      VIDEO_REF: videos
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Load the Instagram key
+        env:
+          CONFIG_JSON: ${{ secrets.CONFIG_JSON }}
+        run: |
+          if [ -z "$CONFIG_JSON" ]; then
+            echo "::error::Add the CONFIG_JSON secret: Settings > Secrets and variables > Actions"; exit 1
+          fi
+          printf '%s' "$CONFIG_JSON" > config.json
+          python3 - <<'PY'
+          import json
+          try:
+              tok = json.load(open("config.json"))["access_token"]
+          except Exception:
+              raise SystemExit("::error::CONFIG_JSON must be the whole config.json file from the PC")
+          print(f"::add-mask::{tok}")
+          PY
+
+      - name: Post
+        run: python3 ig_autopost.py ${{ github.event.inputs.command || 'cloud' }}
+
+      - name: Save what was posted
+        if: always()
+        run: |
+          rm -f config.json
+          git config user.name "dailystories-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Posting log $(date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((i * 5)); done
+          exit 1

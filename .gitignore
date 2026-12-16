@@ -1,0 +1,4 @@
+config.json
+*.mp4
+*.tmp
+__pycache__/

@@ -1,0 +1,16 @@
+{
+  "_how": "One page per entry. The first page posts 6 times a day (10am-10pm, LA time); the others post per_day times a day. Each page has its own videos folder (manifest.json here, the mp4s on the 'videos' branch). The Instagram key is the CONFIG_JSON secret.",
+  "accounts": [
+    {
+      "name": "dailystories1355",
+      "ig_user_id": "17841443776657606",
+      "videos": "videos"
+    },
+    {
+      "name": "the.moar.u.know",
+      "ig_user_id": "17841448993807268",
+      "videos": "videos_moar",
+      "per_day": 2
+    }
+  ]
+}
