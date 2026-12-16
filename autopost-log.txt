@@ -9,3 +9,54 @@ Connected to @the.moar.u.know (id 17841448993807268)
   posted through the API in the last 24h: 0/100
   videos waiting in videos_moar: 5
 Upload mode: direct from this PC (no tunnel needed)
+
+===== 2026-12-16 13:28:57  stats =====
+[2026-12-16 13:29:07] Saved /home/runner/work/dailystories-poster/dailystories-poster/stats.csv
+
+@dailystories1355: top videos (by views):
+      1885 views  13.6s avg watch     2 shares     1 saves   ep01_literal
+       221 views   8.2s avg watch     0 shares     0 saves   v02_party_landlord
+       206 views   7.1s avg watch     0 shares     0 saves   v03_party_carry
+       204 views   8.6s avg watch     1 shares     0 saves   v08_party_landlord_hookB
+       202 views  20.2s avg watch     0 shares     0 saves   v01_party_hoops
+       199 views  10.7s avg watch     0 shares     0 saves   v06_dunk_summer
+       178 views   7.3s avg watch     0 shares     0 saves   v05_reunion_cancelled
+       169 views   7.6s avg watch     0 shares     0 saves   v04_reunion_glowup
+       157 views   7.4s avg watch     0 shares     0 saves   v07_party_hoops_hookB
+       149 views   7.5s avg watch     0 shares     0 saves   v10_reunion_glowup_hookB
+
+Average views by format:
+      1885  (1 videos)  literal_friend
+       199  (1 videos)  doubters
+       187  (6 videos)  party_except_me
+       165  (3 videos)  reunion_countdown
+
+Average views by activity:
+      1885  (1 videos)  comedy
+       212  (2 videos)  study
+       186  (3 videos)  basketball
+       170  (2 videos)  gym
+       165  (3 videos)  fitness
+
+Average views by ending:
+      1885  (1 videos)  cliffhanger
+       188  (5 videos)  twist
+       175  (5 videos)  glory
+
+Average views by hook:
+      1885  (1 videos)  my friend takes everything literally
+       210  (3 videos)  in this town everybody goes out partying except me
+       204  (1 videos)  everyone partied in college except him
+       199  (1 videos)  everybody laughed when he said he'd dunk by summer
+       174  (2 videos)  bro has 30 days before his high school reunion
+       157  (1 videos)  bro chose the court over the club
+       149  (1 videos)  nobody at his school knew his name. 30 days later...
+       133  (1 videos)  while they partied, he lifted
+
+Send the stats files to Claude (or let Claude read them from this folder) to get the next batch.
+[2026-12-16 13:29:08] Saved /home/runner/work/dailystories-poster/dailystories-poster/stats_the_moar_u_know.csv
+
+@the.moar.u.know: top videos (by views):
+       210 views   9.4s avg watch     0 shares     0 saves   f01_venus
+
+Send the stats files to Claude (or let Claude read them from this folder) to get the next batch.
