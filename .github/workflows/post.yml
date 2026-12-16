@@ -2,7 +2,7 @@ name: Post reels
 
 on:
   schedule:
-    - cron: "7,37 * * * *"   # every 30 minutes; the script decides whether a post is due
+    - cron: "*/10 * * * *"   # every 10 minutes (GitHub often skips scheduled runs, so check often); the script decides whether a post is due
   workflow_dispatch:
     inputs:
       command:
