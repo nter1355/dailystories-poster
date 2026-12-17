@@ -121,3 +121,7 @@ Send the stats files to Claude (or let Claude read them from this folder) to get
 ===== 2026-12-16 23:47:30  cloud =====
 [2026-12-16 23:47:30] dailystories1355: 1/1 posted so far today (done for today).
 [2026-12-16 23:47:30] the.moar.u.know: 2/2 posted so far today (done for today).
+
+===== 2026-12-17 00:33:23  cloud =====
+[2026-12-17 00:33:23] dailystories1355: nothing due yet (next slot 13:00).
+[2026-12-17 00:33:23] the.moar.u.know: nothing due yet (next slot 15:13).
