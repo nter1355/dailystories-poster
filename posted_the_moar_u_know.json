@@ -23,5 +23,17 @@
     "posted_at": "2026-12-16T23:46:31+0000",
     "permalink": "https://www.instagram.com/reel/DhB0M7UtASG/",
     "trial": false
+  },
+  {
+    "id": "f03_banana",
+    "file": "f03_banana.mp4",
+    "format": "daily_fact",
+    "activity": "food",
+    "ending": "punchline",
+    "hook": "bananas are berries. strawberries aren't.",
+    "media_id": "18134238277879581",
+    "posted_at": "2026-12-17T05:20:44+0000",
+    "permalink": "https://www.instagram.com/reel/DhCadDyBHu8/",
+    "trial": false
   }
 ]
