@@ -1,56 +1,68 @@
 [
-  {
-    "id": "f01_venus",
-    "file": "f01_venus.mp4",
-    "format": "daily_fact",
-    "activity": "space",
-    "ending": "punchline",
-    "hook": "a day on venus is longer than its year",
-    "caption": "a day on venus is longer than its year 🪐\n\nOne spin of Venus takes about 243 Earth days. One trip around the Sun takes about 225. (Source: NASA)\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n\n#didyouknow #facts #space #venus #science #animation"
-  },
-  {
-    "id": "f02_octopus",
-    "file": "f02_octopus.mp4",
-    "format": "daily_fact",
-    "activity": "animals",
-    "ending": "punchline",
-    "hook": "an octopus has three hearts",
-    "caption": "an octopus has three hearts 🐙\n\nTwo pump blood through the gills, one pumps it to the body, and that one pauses when it swims. Its blood is blue because it uses copper.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n\n#didyouknow #facts #octopus #animals #science #animation"
-  },
-  {
-    "id": "f03_banana",
-    "file": "f03_banana.mp4",
-    "format": "daily_fact",
-    "activity": "food",
-    "ending": "punchline",
-    "hook": "bananas are berries. strawberries aren't.",
-    "caption": "bananas are berries. strawberries aren't. 🍌🍓\n\nBotanically, a berry comes from one flower with one ovary and keeps its seeds inside. Grapes, tomatoes and cucumbers count too.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n\n#didyouknow #facts #food #botany #science #animation"
-  },
-  {
-    "id": "f04_wombat",
-    "file": "f04_wombat.mp4",
-    "format": "daily_fact",
-    "activity": "animals",
-    "ending": "punchline",
-    "hook": "wombats poop cubes",
-    "caption": "wombats poop cubes 🟫\n\nAround 80 to 100 a night. Stiff and stretchy sections of their intestines shape the corners.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n\n#didyouknow #facts #wombat #animals #australia #animation"
-  },
-  {
-    "id": "f05_cleopatra",
-    "file": "f05_cleopatra.mp4",
-    "format": "daily_fact",
-    "activity": "history",
-    "ending": "punchline",
-    "hook": "the pyramids were ancient even to cleopatra",
-    "caption": "the pyramids were ancient even to cleopatra 🏺\n\nThe Great Pyramid was finished around 2560 BC. Cleopatra was born around 69 BC. The Moon landing was 1969.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n\n#didyouknow #facts #history #egypt #cleopatra #animation"
-  },
-  {
-    "id": "f06_shark",
-    "file": "f06_shark.mp4",
-    "format": "daily_fact",
-    "activity": "animals",
-    "ending": "punchline",
-    "hook": "sharks are older than trees",
-    "caption": "sharks are older than trees 🦈\n\nSharks go back more than 400 million years. The first trees showed up about 385 million years ago.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n\n#didyouknow #facts #sharks #nature #science #animation"
-  }
+ {
+  "id": "f01_venus",
+  "file": "f01_venus.mp4",
+  "format": "daily_fact",
+  "activity": "space",
+  "ending": "punchline",
+  "hook": "a day on venus is longer than its year",
+  "caption": "a day on venus is longer than its year 🪐\n\nOne spin of Venus takes about 243 Earth days. One trip around the Sun takes about 225. (Source: NASA)\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n\n#didyouknow #facts #space #venus #science #animation"
+ },
+ {
+  "id": "f02_octopus",
+  "file": "f02_octopus.mp4",
+  "format": "daily_fact",
+  "activity": "animals",
+  "ending": "punchline",
+  "hook": "an octopus has three hearts",
+  "caption": "an octopus has three hearts 🐙\n\nTwo pump blood through the gills, one pumps it to the body, and that one pauses when it swims. Its blood is blue because it uses copper.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n\n#didyouknow #facts #octopus #animals #science #animation"
+ },
+ {
+  "id": "f03_banana",
+  "file": "f03_banana.mp4",
+  "format": "daily_fact",
+  "activity": "food",
+  "ending": "punchline",
+  "hook": "bananas are berries. strawberries aren't.",
+  "caption": "bananas are berries. strawberries aren't. 🍌🍓\n\nBotanically, a berry comes from one flower with one ovary and keeps its seeds inside. Grapes, tomatoes and cucumbers count too.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n\n#didyouknow #facts #food #botany #science #animation"
+ },
+ {
+  "id": "f04_wombat",
+  "file": "f04_wombat.mp4",
+  "format": "daily_fact",
+  "activity": "animals",
+  "ending": "punchline",
+  "hook": "wombats poop cubes",
+  "caption": "wombats poop cubes 🟫\n\nAround 80 to 100 a night. Stiff and stretchy sections of their intestines shape the corners.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n\n#didyouknow #facts #wombat #animals #australia #animation"
+ },
+ {
+  "id": "f05_cleopatra",
+  "file": "f05_cleopatra.mp4",
+  "format": "daily_fact",
+  "activity": "history",
+  "ending": "punchline",
+  "hook": "the pyramids were ancient even to cleopatra",
+  "caption": "the pyramids were ancient even to cleopatra 🏺\n\nThe Great Pyramid was finished around 2560 BC. Cleopatra was born around 69 BC. The Moon landing was 1969.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n\n#didyouknow #facts #history #egypt #cleopatra #animation"
+ },
+ {
+  "id": "f06_shark",
+  "file": "f06_shark.mp4",
+  "format": "daily_fact",
+  "activity": "animals",
+  "ending": "punchline",
+  "hook": "sharks are older than trees",
+  "caption": "sharks are older than trees 🦈\n\nSharks go back more than 400 million years. The first trees showed up about 385 million years ago.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n\n#didyouknow #facts #sharks #nature #science #animation"
+ },
+ {
+  "id": "ai_20261217_1528",
+  "file": "ai_20261217_1528.mp4",
+  "format": "daily_fact",
+  "activity": "fact",
+  "ending": "follow",
+  "hook": "lightning is hotter than the sun?",
+  "caption": "lightning is hotter than the sun ⚡\n\nA lightning bolt can heat the air to about 30,000 °C (54,000 °F). The Sun's visible surface is about 5,500 °C, so lightning is roughly five times hotter.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #lightning #weather #science #animation",
+  "duration": 20.2,
+  "made_by": "local-ai",
+  "fact_id": "fx_lightning"
+ }
 ]
