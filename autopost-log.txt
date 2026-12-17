@@ -214,3 +214,8 @@ Send the stats files to Claude (or let Claude read them from this folder) to get
 ===== 2026-12-17 14:45:20  cloud =====
 [2026-12-17 14:45:21] dailystories1355: 1/1 posted so far today (next slot 19:00).
 [2026-12-17 14:45:21] the.moar.u.know: nothing due yet (next slot 15:13).
+
+===== 2026-12-17 15:13:31  cloud =====
+[2026-12-17 15:13:32] dailystories1355: 1/1 posted so far today (next slot 19:00).
+[2026-12-17 15:13:33] Uploading f04_wombat to the.moar.u.know ...
+[2026-12-17 15:14:07] Posted f04_wombat on the.moar.u.know  https://www.instagram.com/reel/DhEVR5ITdje/
