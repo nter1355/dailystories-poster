@@ -141,5 +141,17 @@
     "permalink": "https://www.instagram.com/reel/Dg8DFURB-0s/",
     "trial": false,
     "via": "outside"
+  },
+  {
+    "id": "ep02_literal",
+    "file": "ep02_literal.mp4",
+    "format": "literal_friend",
+    "activity": "comedy",
+    "ending": "cliffhanger",
+    "hook": "my friend takes everything literally pt. 2",
+    "media_id": "17917178664571588",
+    "posted_at": "2026-12-17T03:19:45+0000",
+    "permalink": "https://www.instagram.com/reel/DhCMmyGzk9m/",
+    "trial": false
   }
 ]
