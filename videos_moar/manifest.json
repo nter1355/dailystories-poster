@@ -76,5 +76,17 @@
   "duration": 20.4,
   "made_by": "local-ai",
   "fact_id": "fx_cloud"
+ },
+ {
+  "id": "ai_20261218_1533",
+  "file": "ai_20261218_1533.mp4",
+  "format": "daily_fact",
+  "activity": "fact",
+  "ending": "follow",
+  "hook": "there are more trees than stars?",
+  "caption": "there are more trees on Earth than stars in the Milky Way 🌳\n\nA 2015 study in Nature counted about 3 trillion trees. NASA estimates the Milky Way has 100 to 400 billion stars.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #trees #space #science #animation",
+  "duration": 18.0,
+  "made_by": "local-ai",
+  "fact_id": "fx_trees_stars"
  }
 ]
