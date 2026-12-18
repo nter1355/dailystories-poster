@@ -1,4 +1,6 @@
 id,format,activity,ending,hook,hours_live,views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,permalink,trial
-f01_venus,daily_fact,space,punchline,a day on venus is longer than its year,13.1,242,160,4,0,0,0,4,8782,1449063,52.5,https://www.instagram.com/reel/DhBFjDWOk_5/,False
-f02_octopus,daily_fact,animals,punchline,an octopus has three hearts,6.3,309,172,1,0,0,0,1,10521,1862334,50.6,https://www.instagram.com/reel/DhB0M7UtASG/,False
-f03_banana,daily_fact,food,punchline,bananas are berries. strawberries aren't.,0.7,199,89,1,0,0,0,1,9753,819267,24.8,https://www.instagram.com/reel/DhCadDyBHu8/,False
+f01_venus,daily_fact,space,punchline,a day on venus is longer than its year,37.2,254,169,4,0,0,0,5,8431,1492303,54.7,https://www.instagram.com/reel/DhBFjDWOk_5/,False
+f02_octopus,daily_fact,animals,punchline,an octopus has three hearts,30.4,377,229,1,0,0,0,2,10491,2476025,56,https://www.instagram.com/reel/DhB0M7UtASG/,False
+f03_banana,daily_fact,food,punchline,bananas are berries. strawberries aren't.,24.8,2035,1677,26,0,2,8,37,12456,20789561,30.4,https://www.instagram.com/reel/DhCadDyBHu8/,False
+f04_wombat,daily_fact,animals,punchline,wombats poop cubes,6.9,278,231,5,0,1,0,8,10063,1952273,51.8,https://www.instagram.com/reel/DhEVR5ITdje/,False
+f05_cleopatra,daily_fact,history,punchline,the pyramids were ancient even to cleopatra,0.6,61,11,1,0,0,0,1,9826,117916,28.1,https://www.instagram.com/reel/DhFAVzdBJ33/,False
