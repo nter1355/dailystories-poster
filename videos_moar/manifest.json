@@ -64,5 +64,17 @@
   "duration": 20.2,
   "made_by": "local-ai",
   "fact_id": "fx_lightning"
+ },
+ {
+  "id": "ai_20261217_2136",
+  "file": "ai_20261217_2136.mp4",
+  "format": "daily_fact",
+  "activity": "fact",
+  "ending": "follow",
+  "hook": "how much does a cloud weigh?",
+  "caption": "a fluffy cloud weighs about 1.1 million pounds ☁️\n\nUSGS did the math: a 1-kilometer cumulus cloud holds about 500,000 kg (1.1 million lb) of water, about as much as 100 elephants. The droplets are tiny and spread out, so it floats.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #clouds #weather #science #animation",
+  "duration": 20.4,
+  "made_by": "local-ai",
+  "fact_id": "fx_cloud"
  }
 ]
