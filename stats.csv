@@ -1,15 +1,17 @@
 id,format,activity,ending,hook,hours_live,views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,permalink,trial
-ep01_literal,literal_friend,comedy,cliffhanger,my friend takes everything literally,52.5,1886,1430,30,0,2,1,36,13614,19822343,34.8,https://www.instagram.com/reel/Dg_b_YHMpiu/,False
-v10_reunion_glowup_hookB,reunion_countdown,fitness,glory,nobody at his school knew his name. 30 days later...,54.1,149,112,0,0,0,0,0,7542,882462,50,https://www.instagram.com/reel/Dg_RBSstYeR/,False
-v09_party_carry_hookB,party_except_me,gym,twist,"while they partied, he lifted",56.1,133,109,0,0,0,0,0,7758,853469,36.7,https://www.instagram.com/reel/Dg_DSAthhlS/,False
-v08_party_landlord_hookB,party_except_me,study,twist,everyone partied in college except him,58.1,211,170,3,0,1,0,4,8491,1435139,37.9,https://www.instagram.com/reel/Dg-1pmuuHvC/,False
-v07_party_hoops_hookB,party_except_me,basketball,glory,bro chose the court over the club,60.1,157,135,0,0,0,0,0,7413,978547,38.2,https://www.instagram.com/reel/Dg-n0kfsdgq/,False
-v06_dunk_summer,doubters,basketball,glory,everybody laughed when he said he'd dunk by summer,74.1,199,146,3,0,0,0,3,10702,1605417,43.6,https://www.instagram.com/reel/Dg9HrqNsIDS/,False
-v05_reunion_cancelled,reunion_countdown,fitness,twist,bro has 30 days before his high school reunion,76.1,178,135,0,0,0,0,0,7271,974373,45.9,https://www.instagram.com/reel/Dg858wxu0nh/,False
-v04_reunion_glowup,reunion_countdown,fitness,glory,bro has 30 days before his high school reunion,78.1,169,128,1,0,0,0,1,7637,985256,47.7,https://www.instagram.com/reel/Dg8sOlciKi3/,False
-v03_party_carry,party_except_me,gym,twist,in this town everybody goes out partying except me,80.1,206,179,4,0,0,0,4,7096,1263123,39,https://www.instagram.com/reel/Dg8efOvqAlm/,False
-v02_party_landlord,party_except_me,study,twist,in this town everybody goes out partying except me,82.1,221,176,2,0,0,0,2,8216,1487182,29.2,https://www.instagram.com/reel/Dg8Q3sqR1Ty/,False
-v01_party_hoops,party_except_me,basketball,glory,in this town everybody goes out partying except me,84.1,202,170,1,0,0,0,1,20241,3461245,44,https://www.instagram.com/reel/Dg8DFURB-0s/,False
-ep02_literal,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 2,26.8,151,122,1,0,0,0,1,11832,1490881,30.9,https://www.instagram.com/reel/DhCMmyGzk9m/,False
-ep03_literal,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 3,9.1,146,109,1,0,0,0,1,9605,1075840,34.2,https://www.instagram.com/reel/DhEGP4FFy-Q/,False
-ai_20261217_1106,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 4,2.8,169,121,1,0,0,0,1,12929,1564487,30,https://www.instagram.com/reel/DhExrXMOqAV/,False
+ep01_literal,literal_friend,comedy,cliffhanger,my friend takes everything literally,77.0,1887,1430,30,0,2,1,36,13605,19823163,34.8,https://www.instagram.com/reel/Dg_b_YHMpiu/,False
+v10_reunion_glowup_hookB,reunion_countdown,fitness,glory,nobody at his school knew his name. 30 days later...,78.6,149,112,0,0,0,0,0,7542,882462,50,https://www.instagram.com/reel/Dg_RBSstYeR/,False
+v09_party_carry_hookB,party_except_me,gym,twist,"while they partied, he lifted",80.6,133,109,0,0,0,0,0,7758,853469,36.7,https://www.instagram.com/reel/Dg_DSAthhlS/,False
+v08_party_landlord_hookB,party_except_me,study,twist,everyone partied in college except him,82.6,211,170,3,0,1,0,4,8491,1435139,37.9,https://www.instagram.com/reel/Dg-1pmuuHvC/,False
+v07_party_hoops_hookB,party_except_me,basketball,glory,bro chose the court over the club,84.6,157,135,0,0,0,0,0,7413,978547,38.2,https://www.instagram.com/reel/Dg-n0kfsdgq/,False
+v06_dunk_summer,doubters,basketball,glory,everybody laughed when he said he'd dunk by summer,98.6,199,146,3,0,0,0,3,10702,1605417,43.6,https://www.instagram.com/reel/Dg9HrqNsIDS/,False
+v05_reunion_cancelled,reunion_countdown,fitness,twist,bro has 30 days before his high school reunion,100.6,178,135,0,0,0,0,0,7271,974373,45.9,https://www.instagram.com/reel/Dg858wxu0nh/,False
+v04_reunion_glowup,reunion_countdown,fitness,glory,bro has 30 days before his high school reunion,102.6,169,128,1,0,0,0,1,7637,985256,47.7,https://www.instagram.com/reel/Dg8sOlciKi3/,False
+v03_party_carry,party_except_me,gym,twist,in this town everybody goes out partying except me,104.6,206,179,4,0,0,0,4,7096,1263123,39,https://www.instagram.com/reel/Dg8efOvqAlm/,False
+v02_party_landlord,party_except_me,study,twist,in this town everybody goes out partying except me,106.6,221,176,2,0,0,0,2,8216,1487182,29.2,https://www.instagram.com/reel/Dg8Q3sqR1Ty/,False
+v01_party_hoops,party_except_me,basketball,glory,in this town everybody goes out partying except me,108.6,202,170,1,0,0,0,1,20241,3461245,44,https://www.instagram.com/reel/Dg8DFURB-0s/,False
+ep02_literal,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 2,51.3,151,123,1,0,0,0,1,11832,1490881,30.9,https://www.instagram.com/reel/DhCMmyGzk9m/,False
+ep03_literal,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 3,33.6,150,113,1,0,0,0,1,9581,1111434,35.7,https://www.instagram.com/reel/DhEGP4FFy-Q/,False
+ai_20261217_1106,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 4,27.2,172,125,1,0,0,0,1,12825,1590304,30.9,https://www.instagram.com/reel/DhExrXMOqAV/,False
+ai_20261217_1113,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 5,9.2,166,125,1,0,0,0,1,11102,1410004,29.1,https://www.instagram.com/reel/DhGts2dondN/,False
+ai_20261217_1303,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 6,3.4,156,129,3,0,0,0,3,6737,882674,48.9,https://www.instagram.com/reel/DhHVE0FsyeH/,False
