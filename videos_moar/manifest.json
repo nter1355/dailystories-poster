@@ -88,5 +88,17 @@
   "duration": 18.0,
   "made_by": "local-ai",
   "fact_id": "fx_trees_stars"
+ },
+ {
+  "id": "ai_20261218_2132",
+  "file": "ai_20261218_2132.mp4",
+  "format": "daily_fact",
+  "activity": "fact",
+  "ending": "follow",
+  "hook": "pluto hasn't finished one lap yet",
+  "caption": "pluto hasn't finished a single orbit since we discovered it 🔭\n\nPluto was discovered in 1930 and takes about 248 years to orbit the Sun, so its first full lap since then ends in 2178.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #pluto #space #science #animation",
+  "duration": 18.6,
+  "made_by": "local-ai",
+  "fact_id": "fx_pluto"
  }
 ]
