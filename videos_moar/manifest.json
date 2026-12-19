@@ -100,5 +100,17 @@
   "duration": 18.6,
   "made_by": "local-ai",
   "fact_id": "fx_pluto"
+ },
+ {
+  "id": "ai_20261219_1545",
+  "file": "ai_20261219_1545.mp4",
+  "format": "daily_fact",
+  "activity": "fact",
+  "ending": "follow",
+  "hook": "this food basically never goes bad",
+  "caption": "honey can stay good for thousands of years 🍯\n\nArchaeologists have found pots of honey in ancient Egyptian tombs, thousands of years old and still preserved. Honey has very little water and is acidic, so microbes can't grow in it.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #honey #history #science #animation",
+  "duration": 19.4,
+  "made_by": "local-ai",
+  "fact_id": "fx_honey"
  }
 ]
