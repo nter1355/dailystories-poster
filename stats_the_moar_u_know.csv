@@ -1,8 +1,10 @@
 id,format,activity,ending,hook,hours_live,views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,permalink,trial
-f01_venus,daily_fact,space,punchline,a day on venus is longer than its year,61.6,255,169,4,0,0,0,5,8386,1492772,55,https://www.instagram.com/reel/DhBFjDWOk_5/,False
-f02_octopus,daily_fact,animals,punchline,an octopus has three hearts,54.8,381,231,1,0,0,0,2,10381,2481291,56.6,https://www.instagram.com/reel/DhB0M7UtASG/,False
-f03_banana,daily_fact,food,punchline,bananas are berries. strawberries aren't.,49.3,2040,1677,26,0,2,8,37,12452,20819933,30.5,https://www.instagram.com/reel/DhCadDyBHu8/,False
-f04_wombat,daily_fact,animals,punchline,wombats poop cubes,31.4,323,259,5,0,1,0,8,9758,2156530,52.1,https://www.instagram.com/reel/DhEVR5ITdje/,False
-f05_cleopatra,daily_fact,history,punchline,the pyramids were ancient even to cleopatra,25.1,285,181,1,0,0,0,1,8221,1578510,52.9,https://www.instagram.com/reel/DhFAVzdBJ33/,False
-f06_shark,daily_fact,animals,punchline,sharks are older than trees,7.3,288,183,4,0,0,0,4,13663,2473116,47,https://www.instagram.com/reel/DhG6h14NOMT/,False
-ai_20261217_1528,daily_fact,fact,follow,lightning is hotter than the sun?,1.1,270,177,2,0,0,0,2,6949,1216196,44.5,https://www.instagram.com/reel/DhHk-UPgpQ2/,False
+f01_venus,daily_fact,space,punchline,a day on venus is longer than its year,85.6,258,171,4,0,0,0,5,8262,1495468,55.7,https://www.instagram.com/reel/DhBFjDWOk_5/,False
+f02_octopus,daily_fact,animals,punchline,an octopus has three hearts,78.8,390,234,1,0,0,0,2,10243,2499413,57.1,https://www.instagram.com/reel/DhB0M7UtASG/,False
+f03_banana,daily_fact,food,punchline,bananas are berries. strawberries aren't.,73.3,2046,1682,26,0,2,8,37,12430,20857914,30.6,https://www.instagram.com/reel/DhCadDyBHu8/,False
+f04_wombat,daily_fact,animals,punchline,wombats poop cubes,55.4,335,270,5,0,1,0,8,9540,2184839,52.9,https://www.instagram.com/reel/DhEVR5ITdje/,False
+f05_cleopatra,daily_fact,history,punchline,the pyramids were ancient even to cleopatra,49.1,295,185,1,0,0,0,1,8023,1588731,54.3,https://www.instagram.com/reel/DhFAVzdBJ33/,False
+f06_shark,daily_fact,animals,punchline,sharks are older than trees,31.3,328,203,4,0,0,0,4,12659,2620464,50.5,https://www.instagram.com/reel/DhG6h14NOMT/,False
+ai_20261217_1528,daily_fact,fact,follow,lightning is hotter than the sun?,25.1,1088,849,3,0,0,0,3,8940,7733292,44.1,https://www.instagram.com/reel/DhHk-UPgpQ2/,False
+ai_20261217_2136,daily_fact,fact,follow,how much does a cloud weigh?,7.0,294,175,6,0,1,0,7,9617,1808170,57.2,https://www.instagram.com/reel/DhJhOQhuyJV/,False
+ai_20261218_1533,daily_fact,fact,follow,there are more trees than stars?,1.1,158,74,1,0,0,0,1,5367,402581,45.9,https://www.instagram.com/reel/DhKJzhYN4_y/,False
