@@ -112,5 +112,17 @@
   "duration": 19.4,
   "made_by": "local-ai",
   "fact_id": "fx_honey"
+ },
+ {
+  "id": "ai_20261219_2139",
+  "file": "ai_20261219_2139.mp4",
+  "format": "daily_fact",
+  "activity": "fact",
+  "ending": "follow",
+  "hook": "oxford is older than the aztecs?",
+  "caption": "oxford university is older than the aztec empire 🎓\n\nTeaching at Oxford began by 1096. Tenochtitlán, the Aztec capital, was founded in 1325, more than 200 years later.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #history #oxford #aztec #animation",
+  "duration": 18.9,
+  "made_by": "local-ai",
+  "fact_id": "fx_oxford_aztec"
  }
 ]
