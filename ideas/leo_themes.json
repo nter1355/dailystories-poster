@@ -1,0 +1,325 @@
+[
+ {
+  "id": "lt_date",
+  "angle": "leo_date",
+  "hook": "my friend takes everything literally on a date",
+  "caption": "Leo went on one (1) date 💀",
+  "ask": "where should Leo go next?",
+  "end_line": "Leo is still single.",
+  "gags": [
+   {
+    "phrase": "get the door",
+    "speaker": "sofia",
+    "scene": "street",
+    "setup_line": "Aww, can you get the door?",
+    "payoff": "hold",
+    "prop": "🚪",
+    "leo_line": "Got it."
+   },
+   {
+    "phrase": "break the silence",
+    "speaker": "sofia",
+    "scene": "cafe",
+    "setup_line": "So quiet. Say something sweet.",
+    "payoff": "say",
+    "prop": "",
+    "leo_line": "Sugar."
+   },
+   {
+    "phrase": "pick up the check",
+    "speaker": "sofia",
+    "scene": "cafe",
+    "setup_line": "Could you pick up the check?",
+    "payoff": "hold",
+    "prop": "🧾",
+    "leo_line": "It's light."
+   },
+   {
+    "phrase": "give me a ring",
+    "speaker": "sofia",
+    "scene": "park",
+    "setup_line": "This was fun. Give me a ring later!",
+    "payoff": "hold",
+    "prop": "💍",
+    "leo_line": "It's later."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_work",
+  "angle": "leo_work",
+  "hook": "my friend takes everything literally at work",
+  "caption": "Leo got a job. it lasted one shift 💀",
+  "ask": "where should Leo go next?",
+  "end_line": "Leo is looking for a new job.",
+  "gags": [
+   {
+    "phrase": "toss the salad",
+    "speaker": "boss",
+    "scene": "cafe",
+    "setup_line": "Leo, go toss the salad.",
+    "payoff": "throw",
+    "prop": "🥗",
+    "leo_line": "Tossed."
+   },
+   {
+    "phrase": "wait on table six",
+    "speaker": "boss",
+    "scene": "cafe",
+    "setup_line": "Now go wait on table six.",
+    "payoff": "wait",
+    "prop": "",
+    "leo_line": "Still waiting.",
+    "look": "at:boss"
+   },
+   {
+    "phrase": "bring the check",
+    "speaker": "maya",
+    "scene": "cafe",
+    "setup_line": "Hi, can I get the check?",
+    "payoff": "hold",
+    "prop": "✅",
+    "leo_line": "Check."
+   },
+   {
+    "phrase": "take a break",
+    "speaker": "boss",
+    "scene": "cafe",
+    "setup_line": "You know what? Take a break.",
+    "payoff": "smash",
+    "prop": "cup",
+    "leo_line": "Broke it."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_kitchen",
+  "angle": "leo_home",
+  "hook": "my mom let him cook. he takes everything literally",
+  "caption": "never let Leo in the kitchen 💀",
+  "ask": "what should he cook next?",
+  "end_line": "They ordered pizza.",
+  "gags": [
+   {
+    "phrase": "dress the salad",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Leo, dress the salad please.",
+    "payoff": "hold",
+    "prop": "🥗",
+    "leo_line": "She looks nice.",
+    "extra_props": [
+     {
+      "thing": "👗",
+      "x": 545,
+      "y": 1420,
+      "motion": "pop_in",
+      "at": 0.7,
+      "size": 1.2
+     }
+    ]
+   },
+   {
+    "phrase": "watch the oven",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Can you watch the oven?",
+    "payoff": "wait",
+    "prop": "",
+    "leo_line": "Still watching.",
+    "look": "left"
+   },
+   {
+    "phrase": "season the chicken",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Did you season the chicken?",
+    "payoff": "hold",
+    "prop": "🐔",
+    "leo_line": "Winter.",
+    "extra_props": [
+     {
+      "thing": "❄️",
+      "x": 380,
+      "y": 700,
+      "motion": "pop_in",
+      "at": 0.8,
+      "size": 0.8
+     },
+     {
+      "thing": "❄️",
+      "x": 720,
+      "y": 800,
+      "motion": "pop_in",
+      "at": 0.9,
+      "size": 0.9
+     }
+    ]
+   },
+   {
+    "phrase": "crack a window",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "It's hot in here. Crack a window.",
+    "payoff": "smash",
+    "prop": "🪟",
+    "leo_line": "Cracked."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_school",
+  "angle": "leo_school",
+  "hook": "my friend takes everything literally at school",
+  "caption": "Leo's teacher is so tired 💀",
+  "ask": "where should Leo go next?",
+  "end_line": "He has detention.",
+  "gags": [
+   {
+    "phrase": "pop quiz",
+    "speaker": "teacher",
+    "scene": "class",
+    "setup_line": "Surprise! Pop quiz!",
+    "payoff": "smash",
+    "prop": "🎈",
+    "leo_line": "Popped it."
+   },
+   {
+    "phrase": "pay attention",
+    "speaker": "teacher",
+    "scene": "class",
+    "setup_line": "Leo, please pay attention.",
+    "payoff": "hold",
+    "prop": "💵",
+    "leo_line": "How much?"
+   },
+   {
+    "phrase": "take notes",
+    "speaker": "teacher",
+    "scene": "class",
+    "setup_line": "At least take some notes!",
+    "payoff": "hold",
+    "prop": "🎵",
+    "leo_line": "Took one."
+   },
+   {
+    "phrase": "turn in your paper",
+    "speaker": "teacher",
+    "scene": "class",
+    "setup_line": "Okay. Just turn in your paper.",
+    "payoff": "spin",
+    "prop": "📄",
+    "leo_line": "Turned it."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_airport",
+  "angle": "leo_airport",
+  "hook": "my friend takes everything literally at the airport",
+  "caption": "Leo was not allowed on the plane 💀",
+  "ask": "where should Leo go next?",
+  "end_line": "Leo took the bus.",
+  "gags": [
+   {
+    "phrase": "check your bag",
+    "speaker": "agent",
+    "scene": "airport",
+    "setup_line": "Hi! Would you like to check your bag?",
+    "payoff": "hold",
+    "prop": "🎒",
+    "leo_line": "Checked. It's a bag."
+   },
+   {
+    "phrase": "window or aisle",
+    "speaker": "agent",
+    "scene": "airport",
+    "setup_line": "Okay. Window or aisle?",
+    "payoff": "hold",
+    "prop": "🪟",
+    "leo_line": "Window."
+   },
+   {
+    "phrase": "anything to declare",
+    "speaker": "agent",
+    "scene": "airport",
+    "setup_line": "Do you have anything to declare?",
+    "payoff": "say",
+    "prop": "",
+    "leo_line": "I am hungry."
+   },
+   {
+    "phrase": "catch your flight",
+    "speaker": "agent",
+    "scene": "airport",
+    "setup_line": "Sir, just go catch your flight!",
+    "payoff": "hold",
+    "prop": "✈️",
+    "leo_line": "Caught it."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_gym",
+  "angle": "leo_gym",
+  "hook": "my friend takes everything literally at the gym",
+  "caption": "Leo's first day at the gym 💀",
+  "ask": "where should Leo go next?",
+  "end_line": "He was asked to leave.",
+  "gags": [
+   {
+    "phrase": "give me twenty",
+    "speaker": "coach",
+    "scene": "gym",
+    "setup_line": "Leo! Drop and give me twenty!",
+    "payoff": "drop",
+    "prop": "💵",
+    "leo_line": "Keep the change."
+   },
+   {
+    "phrase": "work on your core",
+    "speaker": "coach",
+    "scene": "gym",
+    "setup_line": "You need to work on your core!",
+    "payoff": "hold",
+    "prop": "🍎",
+    "leo_line": "Working on it."
+   },
+   {
+    "phrase": "catch your breath",
+    "speaker": "coach",
+    "scene": "gym",
+    "setup_line": "Okay, okay. Catch your breath.",
+    "payoff": "hold",
+    "prop": "💨",
+    "leo_line": "Caught it."
+   },
+   {
+    "phrase": "hit the showers",
+    "speaker": "coach",
+    "scene": "gym",
+    "setup_line": "We're done. Hit the showers!",
+    "payoff": "action",
+    "prop": "",
+    "leo_line": "Ow.",
+    "action": "punch",
+    "extra_props": [
+     {
+      "thing": "🚿",
+      "x": 560,
+      "y": 1180,
+      "motion": "shake",
+      "at": 0.7,
+      "size": 1.2
+     }
+    ]
+   }
+  ],
+  "made_by": "claude"
+ }
+]

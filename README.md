@@ -9,3 +9,5 @@ Posts the coded reels to Instagram on a schedule, from GitHub's servers (GitHub 
 
 **Pause posting:** Actions tab → "Post reels" → ⋯ → Disable workflow.
 **Test the connection:** Actions tab → "Post reels" → Run workflow → command `check`.
+
+**What gets made next:** `ideas/` (see `ideas/PLAYBOOK.md`). `python3 tools/report.py` shows what's working.

@@ -1,0 +1,342 @@
+[
+ {
+  "id": "fx_nuts",
+  "angle": "everyday_myth",
+  "hook": "peanuts aren't nuts. almonds aren't either.",
+  "title1": "NOT NUTS",
+  "line1": "Peanuts are not nuts. And neither are almonds.",
+  "props1": [
+   {
+    "e": "🥜",
+    "mark": "no"
+   },
+   {
+    "big": "NOT A NUT"
+   }
+  ],
+  "react": "It's in the name!",
+  "title2": "PEANUTS",
+  "line2": "Peanuts are legumes. They're related to peas and beans.",
+  "props2": [
+   "🥜",
+   "🫛",
+   "🫘"
+  ],
+  "title3": "ALMONDS",
+  "line3": "An almond is a seed from inside a fruit. It's a cousin of the cherry. Real nuts are things like chestnuts.",
+  "props3": [
+   "🍒",
+   {
+    "e": "🌰",
+    "mark": "yes"
+   }
+  ],
+  "punch": "My trail mix has been lying to me.",
+  "caption_line": "peanuts aren't nuts. almonds aren't either. 🥜",
+  "caption_detail": "Botanically, peanuts are legumes, like peas and beans. Almonds are seeds from inside a fruit called a drupe. True nuts include chestnuts, hazelnuts and acorns. (This is about plant science only: nut and peanut allergies are still very real.)",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#snacks",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.livescience.com/what-are-nuts.html",
+   "https://mcgill.ca/oss/article/nutrition-did-you-know/cashews-and-almonds-arent-technically-nuts-so-what-are-they"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_tongue",
+  "angle": "school_myth",
+  "hook": "your teacher was wrong about your tongue",
+  "title1": "THE TONGUE MAP",
+  "line1": "Remember the tongue map from school? It's wrong.",
+  "props1": [
+   {
+    "e": "👅",
+    "mark": "no"
+   },
+   {
+    "big": "WRONG"
+   }
+  ],
+  "react": "I got an A on that.",
+  "title2": "THE MYTH",
+  "line2": "It said you taste sweet at the front and bitter at the back.",
+  "props2": [
+   "🍬",
+   "👅",
+   "☕"
+  ],
+  "title3": "THE TRUTH",
+  "line3": "Every part of your tongue that tastes can taste everything. The map came from a misread study from nineteen oh one.",
+  "props3": [
+   {
+    "e": "👅",
+    "mark": "yes"
+   },
+   {
+    "big": "ALL TASTES"
+   }
+  ],
+  "punch": "I want my grade back. Wait, no.",
+  "caption_line": "the tongue map you learned in school is wrong 👅",
+  "caption_detail": "Taste receptors for sweet, salty, sour and bitter are found all over the tongue. There are only tiny differences in sensitivity. The map comes from a misreading of a 1901 German study.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#school",
+   "#myth",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.smithsonianmag.com/science-nature/neat-and-tidy-map-tastes-tongue-you-learned-school-all-wrong-180963407/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8956797"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_moon_away",
+  "hook": "the moon is slowly leaving us",
+  "title1": "THE MOON",
+  "line1": "The Moon is slowly moving away from Earth.",
+  "props1": [
+   "🌙",
+   "🌍"
+  ],
+  "react": "Wait. It's leaving?",
+  "title2": "EVERY YEAR",
+  "line2": "About three point eight centimeters every year. That's how fast your fingernails grow.",
+  "props2": [
+   "🌙",
+   {
+    "big": "3.8 CM"
+   }
+  ],
+  "title3": "LASERS",
+  "line3": "Scientists measure it with lasers, bounced off mirrors astronauts left on the Moon.",
+  "props3": [
+   "🌍",
+   "🪞",
+   "🌙"
+  ],
+  "punch": "Slowest breakup ever.",
+  "caption_line": "the moon drifts about 3.8 cm farther from Earth every year 🌙",
+  "caption_detail": "Laser measurements off mirrors left by Apollo astronauts show the Moon is drifting away about 3.8 cm (1.5 in) a year, roughly how fast fingernails grow.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#moon",
+   "#space",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.livescience.com/space/the-moon/will-earth-ever-lose-its-moon",
+   "https://www.space.com/astronomy/moon/the-moon-is-getting-slightly-farther-away-from-the-earth-each-year-a-physicist-explains-why"
+  ],
+  "music": "Fluffing_a_Duck",
+  "angle": "space"
+ },
+ {
+  "id": "fx_watermelon",
+  "angle": "everyday_myth",
+  "hook": "watermelons are berries. raspberries aren't.",
+  "title1": "BERRY OR NOT?",
+  "line1": "A watermelon is a berry. A raspberry is not.",
+  "props1": [
+   {
+    "e": "🍉",
+    "mark": "yes"
+   },
+   {
+    "big": "= BERRY"
+   }
+  ],
+  "react": "Who decided that?",
+  "title2": "A REAL BERRY",
+  "line2": "A true berry grows from one flower with one ovary. Watermelons do. So do pumpkins and cucumbers.",
+  "props2": [
+   {
+    "e": "🍉",
+    "mark": "yes"
+   },
+   {
+    "e": "🎃",
+    "mark": "yes"
+   },
+   {
+    "e": "🥒",
+    "mark": "yes"
+   }
+  ],
+  "title3": "RASPBERRY",
+  "line3": "A raspberry is dozens of tiny fruits stuck together.",
+  "props3": [
+   "🔴",
+   "🔴",
+   "🔴",
+   {
+    "big": "TINY FRUITS"
+   }
+  ],
+  "punch": "So it's a group project.",
+  "caption_line": "watermelons are berries. raspberries aren't. 🍉",
+  "caption_detail": "In botany, a true berry grows from one flower with one ovary. Watermelons, pumpkins and cucumbers count (they're a type called a pepo). A raspberry is an aggregate fruit: lots of tiny fruits clustered together.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#fruit",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.livescience.com/57477-why-are-bananas-considered-berries.html",
+   "https://sciencenotes.org/is-a-strawberry-a-berry-why-the-answer-is-surprisingly-no/"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_pencil",
+  "angle": "everyday_myth",
+  "hook": "there's no lead in your pencil. there never was.",
+  "title1": "PENCILS",
+  "line1": "There is no lead in a lead pencil. There never was.",
+  "props1": [
+   {
+    "e": "✏️",
+    "mark": "no"
+   },
+   {
+    "big": "0% LEAD"
+   }
+  ],
+  "react": "So what is it?",
+  "title2": "WHAT'S INSIDE",
+  "line2": "It's graphite mixed with clay.",
+  "props2": [
+   "✏️",
+   {
+    "big": "GRAPHITE"
+   }
+  ],
+  "title3": "WHY THE NAME?",
+  "line3": "When people found graphite, they thought it was a kind of lead. The name just stuck.",
+  "props3": [
+   "🪨",
+   {
+    "big": "NOT LEAD"
+   }
+  ],
+  "punch": "Nobody had an eraser for that?",
+  "caption_line": "there's no lead in your pencil. there never was. ✏️",
+  "caption_detail": "Pencil 'lead' is graphite mixed with clay. When graphite was first used, people thought it was a form of lead, and the name stuck.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#school",
+   "#history",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.mcgill.ca/oss/article/did-you-know/pencils-never-contained-lead",
+   "https://www.wgbh.org/news/2016-10-11/trace-the-remarkable-history-of-the-humble-pencil"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_babycarrots",
+  "angle": "everyday_myth",
+  "hook": "baby carrots aren't baby carrots",
+  "title1": "BABY CARROTS",
+  "line1": "Most baby carrots are not baby carrots.",
+  "props1": [
+   {
+    "e": "🥕",
+    "mark": "no"
+   },
+   {
+    "big": "NOT A BABY"
+   }
+  ],
+  "react": "Then what am I eating?",
+  "title2": "BIG CARROTS",
+  "line2": "They're big carrots, cut into two inch pieces and peeled smooth.",
+  "props2": [
+   "🥕",
+   "✂️",
+   {
+    "big": "2 INCHES"
+   }
+  ],
+  "title3": "1986",
+  "line3": "A California farmer started it in nineteen eighty-six, so he could stop throwing away ugly carrots.",
+  "props3": [
+   "👨‍🌾",
+   {
+    "big": "1986"
+   }
+  ],
+  "punch": "So they're adults in disguise.",
+  "caption_line": "most baby carrots aren't baby carrots 🥕",
+  "caption_detail": "The bagged ones are 'baby-cut': full-size carrots cut into 2-inch pieces and peeled smooth. California farmer Mike Yurosek came up with it in 1986 to use carrots stores wouldn't take.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#carrots",
+   "#history",
+   "#animation"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Baby_carrot",
+   "https://www.cbsnews.com/news/the-secret-behind-baby-carrots"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_butterfly_feet",
+  "hook": "butterflies taste with their feet",
+  "title1": "BUTTERFLIES",
+  "line1": "Butterflies taste things with their feet.",
+  "props1": [
+   "🦋"
+  ],
+  "react": "With their feet?",
+  "title2": "TASTE SENSORS",
+  "line2": "Their feet have taste sensors, so they can taste a leaf just by standing on it.",
+  "props2": [
+   "🦋",
+   "🍃"
+  ],
+  "title3": "BABY FOOD",
+  "line3": "That's how moms check if a plant is good for their caterpillars.",
+  "props3": [
+   "🍃",
+   "🐛"
+  ],
+  "punch": "Glad I can't taste my socks.",
+  "caption_line": "butterflies taste with their feet 🦋",
+  "caption_detail": "Butterflies have taste sensors (contact chemoreceptors) on their feet. Females use them to check if a plant is right for their caterpillars.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#butterflies",
+   "#nature",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://carleton.ca/biology/description/do-butterflies-really-taste-through-their-feet/",
+   "https://www.nationalgeographic.com/animals/article/insects-butterflies-anatomy-senses-animals"
+  ],
+  "music": "Investigations",
+  "angle": "animals"
+ }
+]

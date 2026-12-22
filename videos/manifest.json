@@ -242,5 +242,77 @@
   "caption": "my friend takes everything literally 💀 part 11\n\nfollow so you don't miss part 12\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
   "duration": 24.7,
   "made_by": "local-ai"
+ },
+ {
+  "id": "c_20261221_lt_date",
+  "file": "c_20261221_lt_date.mp4",
+  "format": "leo_situation",
+  "activity": "leo_date",
+  "ending": "punchline",
+  "hook": "my friend takes everything literally on a date",
+  "caption": "Leo went on one (1) date 💀\n\nwhere should Leo go next?\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
+  "duration": 25.0,
+  "made_by": "claude",
+  "idea_id": "lt_date"
+ },
+ {
+  "id": "c_20261221_lt_work",
+  "file": "c_20261221_lt_work.mp4",
+  "format": "leo_situation",
+  "activity": "leo_work",
+  "ending": "punchline",
+  "hook": "my friend takes everything literally at work",
+  "caption": "Leo got a job. it lasted one shift 💀\n\nwhere should Leo go next?\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
+  "duration": 25.4,
+  "made_by": "claude",
+  "idea_id": "lt_work"
+ },
+ {
+  "id": "c_20261221_lt_kitchen",
+  "file": "c_20261221_lt_kitchen.mp4",
+  "format": "leo_situation",
+  "activity": "leo_home",
+  "ending": "punchline",
+  "hook": "my mom let him cook. he takes everything literally",
+  "caption": "never let Leo in the kitchen 💀\n\nwhat should he cook next?\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
+  "duration": 25.5,
+  "made_by": "claude",
+  "idea_id": "lt_kitchen"
+ },
+ {
+  "id": "c_20261221_lt_school",
+  "file": "c_20261221_lt_school.mp4",
+  "format": "leo_situation",
+  "activity": "leo_school",
+  "ending": "punchline",
+  "hook": "my friend takes everything literally at school",
+  "caption": "Leo's teacher is so tired 💀\n\nwhere should Leo go next?\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
+  "duration": 25.7,
+  "made_by": "claude",
+  "idea_id": "lt_school"
+ },
+ {
+  "id": "c_20261221_lt_airport",
+  "file": "c_20261221_lt_airport.mp4",
+  "format": "leo_situation",
+  "activity": "leo_airport",
+  "ending": "punchline",
+  "hook": "my friend takes everything literally at the airport",
+  "caption": "Leo was not allowed on the plane 💀\n\nwhere should Leo go next?\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
+  "duration": 25.0,
+  "made_by": "claude",
+  "idea_id": "lt_airport"
+ },
+ {
+  "id": "c_20261221_lt_gym",
+  "file": "c_20261221_lt_gym.mp4",
+  "format": "leo_situation",
+  "activity": "leo_gym",
+  "ending": "punchline",
+  "hook": "my friend takes everything literally at the gym",
+  "caption": "Leo's first day at the gym 💀\n\nwhere should Leo go next?\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
+  "duration": 25.4,
+  "made_by": "claude",
+  "idea_id": "lt_gym"
  }
 ]
