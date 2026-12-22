@@ -867,3 +867,98 @@ Send the stats files to Claude (or let Claude read them from this folder) to get
 ===== 2026-12-21 19:50:35  cloud =====
 [2026-12-21 19:50:37] Nothing left to post on dailystories1355. Ask Claude for the next batch.
 [2026-12-21 19:50:37] the.moar.u.know: 1/1 posted so far today (next slot 21:13).
+
+===== 2026-12-21 20:17:06  stats =====
+[2026-12-21 20:17:20] Saved /home/runner/work/dailystories-poster/dailystories-poster/stats.csv
+
+@dailystories1355: top videos (by views):
+      1888 views  13.6s avg watch     2 shares     1 saves   ep01_literal
+       221 views   8.2s avg watch     0 shares     0 saves   v02_party_landlord
+       211 views   8.5s avg watch     1 shares     0 saves   v08_party_landlord_hookB
+       206 views   7.1s avg watch     0 shares     0 saves   v03_party_carry
+       202 views  20.1s avg watch     0 shares     0 saves   v01_party_hoops
+       199 views  10.6s avg watch     0 shares     0 saves   v06_dunk_summer
+       198 views  12.1s avg watch     3 shares     0 saves   ai_20261219_1539
+       178 views   7.2s avg watch     0 shares     0 saves   v05_reunion_cancelled
+       172 views  12.8s avg watch     0 shares     0 saves   ai_20261217_1106
+       169 views   7.6s avg watch     0 shares     0 saves   v04_reunion_glowup
+
+Average views by format:
+       318  (11 videos)  literal_friend
+       199  (1 videos)  doubters
+       188  (6 videos)  party_except_me
+       165  (3 videos)  reunion_countdown
+
+Average views by activity:
+       318  (11 videos)  comedy
+       216  (2 videos)  study
+       186  (3 videos)  basketball
+       170  (2 videos)  gym
+       165  (3 videos)  fitness
+
+Average views by ending:
+       318  (11 videos)  cliffhanger
+       190  (5 videos)  twist
+       175  (5 videos)  glory
+
+Average views by hook:
+      1888  (1 videos)  my friend takes everything literally
+       211  (1 videos)  everyone partied in college except him
+       210  (3 videos)  in this town everybody goes out partying except me
+       199  (1 videos)  everybody laughed when he said he'd dunk by summer
+       198  (1 videos)  my friend takes everything literally pt. 10
+       174  (2 videos)  bro has 30 days before his high school reunion
+       172  (1 videos)  my friend takes everything literally pt. 4
+       169  (1 videos)  my friend takes everything literally pt. 5
+       165  (1 videos)  my friend takes everything literally pt. 7
+       160  (1 videos)  my friend takes everything literally pt. 9
+       158  (1 videos)  my friend takes everything literally pt. 8
+       157  (1 videos)  bro chose the court over the club
+       156  (1 videos)  my friend takes everything literally pt. 6
+       151  (1 videos)  my friend takes everything literally pt. 2
+       151  (1 videos)  my friend takes everything literally pt. 3
+       149  (1 videos)  nobody at his school knew his name. 30 days later...
+       133  (1 videos)  while they partied, he lifted
+       127  (1 videos)  my friend takes everything literally pt. 11
+
+Send the stats files to Claude (or let Claude read them from this folder) to get the next batch.
+[2026-12-21 20:17:26] Saved /home/runner/work/dailystories-poster/dailystories-poster/stats_the_moar_u_know.csv
+
+@the.moar.u.know: top videos (by views):
+      2061 views  12.4s avg watch     2 shares     8 saves   f03_banana
+      1189 views   8.9s avg watch     0 shares     0 saves   ai_20261217_1528
+       406 views  10.1s avg watch     0 shares     0 saves   f02_octopus
+       342 views   9.4s avg watch     1 shares     0 saves   f04_wombat
+       340 views  12.3s avg watch     0 shares     0 saves   f06_shark
+       332 views  11.6s avg watch     1 shares     0 saves   ai_20261217_2136
+       330 views   7.6s avg watch     0 shares     0 saves   ai_20261218_1533
+       321 views   9.2s avg watch     0 shares     0 saves   ai_20261219_1545
+       306 views   7.9s avg watch     0 shares     0 saves   f05_cleopatra
+       266 views   8.3s avg watch     0 shares     0 saves   f01_venus
+
+Average views by activity:
+      2061  (1 videos)  food
+       443  (6 videos)  fact
+       363  (3 videos)  animals
+       306  (1 videos)  history
+       266  (1 videos)  space
+
+Average views by ending:
+       620  (6 videos)  punchline
+       443  (6 videos)  follow
+
+Average views by hook:
+      2061  (1 videos)  bananas are berries. strawberries aren't.
+      1189  (1 videos)  lightning is hotter than the sun?
+       406  (1 videos)  an octopus has three hearts
+       342  (1 videos)  wombats poop cubes
+       340  (1 videos)  sharks are older than trees
+       332  (1 videos)  how much does a cloud weigh?
+       330  (1 videos)  there are more trees than stars?
+       321  (1 videos)  this food basically never goes bad
+       306  (1 videos)  the pyramids were ancient even to cleopatra
+       266  (1 videos)  a day on venus is longer than its year
+       264  (1 videos)  pluto hasn't finished one lap yet
+       221  (1 videos)  oxford is older than the aztecs?
+
+Send the stats files to Claude (or let Claude read them from this folder) to get the next batch.

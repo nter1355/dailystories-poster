@@ -1,12 +1,13 @@
 id,format,activity,ending,hook,hours_live,views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,permalink,trial
-f01_venus,daily_fact,space,punchline,a day on venus is longer than its year,109.7,264,173,4,0,0,0,5,8180,1497078,56.3,https://www.instagram.com/reel/DhBFjDWOk_5/,False
-f02_octopus,daily_fact,animals,punchline,an octopus has three hearts,102.9,400,237,1,0,0,0,2,10168,2531926,57.6,https://www.instagram.com/reel/DhB0M7UtASG/,False
-f03_banana,daily_fact,food,punchline,bananas are berries. strawberries aren't.,97.3,2052,1682,26,0,2,8,37,12420,20866890,30.7,https://www.instagram.com/reel/DhCadDyBHu8/,False
-f04_wombat,daily_fact,animals,punchline,wombats poop cubes,79.5,340,272,5,0,1,0,8,9447,2191707,53.5,https://www.instagram.com/reel/DhEVR5ITdje/,False
-f05_cleopatra,daily_fact,history,punchline,the pyramids were ancient even to cleopatra,73.2,303,188,1,0,0,0,1,7929,1593764,55,https://www.instagram.com/reel/DhFAVzdBJ33/,False
-f06_shark,daily_fact,animals,punchline,sharks are older than trees,55.4,336,209,4,0,0,0,4,12490,2660394,50.9,https://www.instagram.com/reel/DhG6h14NOMT/,False
-ai_20261217_1528,daily_fact,fact,follow,lightning is hotter than the sun?,49.2,1185,934,3,0,0,0,3,8914,8362020,44,https://www.instagram.com/reel/DhHk-UPgpQ2/,False
-ai_20261217_2136,daily_fact,fact,follow,how much does a cloud weigh?,31.1,325,192,6,0,1,0,7,9139,1901078,60.2,https://www.instagram.com/reel/DhJhOQhuyJV/,False
-ai_20261218_1533,daily_fact,fact,follow,there are more trees than stars?,25.2,325,206,2,0,0,0,2,7658,1730771,55.6,https://www.instagram.com/reel/DhKJzhYN4_y/,False
-ai_20261218_2132,daily_fact,fact,follow,pluto hasn't finished one lap yet,7.3,239,172,2,0,0,0,2,6489,1161671,54.5,https://www.instagram.com/reel/DhMEgjRs_q-/,False
-ai_20261219_1545,daily_fact,fact,follow,this food basically never goes bad,1.0,167,100,5,0,0,0,5,7995,775571,42.2,https://www.instagram.com/reel/DhMwOR6RiBw/,False
+f01_venus,daily_fact,space,punchline,a day on venus is longer than its year,131.3,266,175,4,0,0,0,5,8314,1538174,56.2,https://www.instagram.com/reel/DhBFjDWOk_5/,False
+f02_octopus,daily_fact,animals,punchline,an octopus has three hearts,124.5,406,239,1,0,0,0,2,10113,2538592,57.9,https://www.instagram.com/reel/DhB0M7UtASG/,False
+f03_banana,daily_fact,food,punchline,bananas are berries. strawberries aren't.,118.9,2061,1682,26,0,2,8,37,12405,20878579,30.8,https://www.instagram.com/reel/DhCadDyBHu8/,False
+f04_wombat,daily_fact,animals,punchline,wombats poop cubes,101.1,342,275,5,0,1,0,8,9372,2193057,53.9,https://www.instagram.com/reel/DhEVR5ITdje/,False
+f05_cleopatra,daily_fact,history,punchline,the pyramids were ancient even to cleopatra,94.8,306,191,1,0,0,0,1,7859,1595556,55.4,https://www.instagram.com/reel/DhFAVzdBJ33/,False
+f06_shark,daily_fact,animals,punchline,sharks are older than trees,77.0,340,211,4,0,0,0,4,12326,2662454,51.6,https://www.instagram.com/reel/DhG6h14NOMT/,False
+ai_20261217_1528,daily_fact,fact,follow,lightning is hotter than the sun?,70.8,1189,937,3,0,0,0,3,8908,8374426,44,https://www.instagram.com/reel/DhHk-UPgpQ2/,False
+ai_20261217_2136,daily_fact,fact,follow,how much does a cloud weigh?,52.7,332,194,6,0,1,0,7,11616,2439562,60.6,https://www.instagram.com/reel/DhJhOQhuyJV/,False
+ai_20261218_1533,daily_fact,fact,follow,there are more trees than stars?,46.8,330,208,2,0,0,0,2,7623,1738266,55.3,https://www.instagram.com/reel/DhKJzhYN4_y/,False
+ai_20261218_2132,daily_fact,fact,follow,pluto hasn't finished one lap yet,28.9,264,182,2,0,0,0,2,6622,1264804,56.9,https://www.instagram.com/reel/DhMEgjRs_q-/,False
+ai_20261219_1545,daily_fact,fact,follow,this food basically never goes bad,22.6,321,213,7,0,0,0,7,9174,2027608,47.7,https://www.instagram.com/reel/DhMwOR6RiBw/,False
+ai_20261219_2139,daily_fact,fact,follow,oxford is older than the aztecs?,5.0,221,105,2,0,0,0,2,7837,854313,66.4,https://www.instagram.com/reel/DhOoydJxRYB/,False
