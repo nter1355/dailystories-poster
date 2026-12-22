@@ -338,5 +338,297 @@
   ],
   "music": "Investigations",
   "angle": "animals"
+ },
+ {
+  "id": "fx_wasabi",
+  "angle": "everyday_myth",
+  "hook": "that's not wasabi. it's horseradish.",
+  "title1": "NOT WASABI",
+  "line1": "The wasabi at most sushi places is not wasabi.",
+  "props1": [
+   "🍣",
+   {
+    "big": "NOT WASABI"
+   }
+  ],
+  "react": "Then what did I eat?",
+  "title2": "THE GREEN STUFF",
+  "line2": "It's usually horseradish and mustard, with green food coloring.",
+  "props2": [
+   {
+    "e": "🟢",
+    "mark": "no"
+   },
+   {
+    "big": "HORSERADISH"
+   }
+  ],
+  "title3": "THE REAL ONE",
+  "line3": "Real wasabi is a plant stem, grated fresh. It loses its flavor in about fifteen minutes.",
+  "props3": [
+   {
+    "e": "🌿",
+    "mark": "yes"
+   },
+   {
+    "big": "15 MINUTES"
+   }
+  ],
+  "punch": "So my sushi came with a costume.",
+  "caption_line": "most sushi wasabi isn't wasabi 🍣",
+  "caption_detail": "Most of it is a mix of horseradish, mustard and green coloring. Real wasabi is the grated rhizome (an underground stem) of a plant that is expensive and hard to grow, and its flavor fades about 15 minutes after grating.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#sushi",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.atlasobscura.com/foods/real-wasabi",
+   "https://www.masterclass.com/articles/what-is-wasabi"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_bellpepper",
+  "angle": "everyday_myth",
+  "hook": "green peppers are just unripe peppers",
+  "title1": "GREEN PEPPERS",
+  "line1": "Most green bell peppers are just peppers that aren't ripe yet.",
+  "props1": [
+   "🫑",
+   {
+    "big": "NOT RIPE"
+   }
+  ],
+  "react": "They sold it early?",
+  "title2": "THEY CHANGE COLOR",
+  "line2": "Leave them on the plant, and most turn red, yellow or orange.",
+  "props2": [
+   "🫑",
+   "➡️",
+   "🔴"
+  ],
+  "title3": "SWEETER",
+  "line3": "They get sweeter as they ripen. That's why green ones taste a little bitter.",
+  "props3": [
+   "🔴",
+   {
+    "big": "SWEETER"
+   }
+  ],
+  "punch": "I've been eating the rough draft.",
+  "caption_line": "most green peppers are just unripe peppers 🫑",
+  "caption_detail": "Bell peppers start out green. As most of them ripen, the green chlorophyll fades, they turn red, yellow or orange, and they get sweeter. A few varieties stay green even when ripe.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#vegetables",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://extension.msstate.edu/blog/what-the-difference-between-green-red-and-yellow-bell-peppers",
+   "https://www.ipm.org/show/amomentofscience/2021-01-20/the-many-colors-of-bell-peppers"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_whitechoc",
+  "angle": "everyday_myth",
+  "hook": "white chocolate is missing the chocolate part",
+  "title1": "WHITE CHOCOLATE",
+  "line1": "White chocolate is missing the brown part of chocolate.",
+  "props1": [
+   "🍫",
+   {
+    "big": "MISSING PART"
+   }
+  ],
+  "react": "So who took it?",
+  "title2": "WHAT'S MISSING",
+  "line2": "It has no cocoa solids. That's the part that makes chocolate dark.",
+  "props2": [
+   {
+    "e": "🟤",
+    "mark": "no"
+   },
+   {
+    "big": "NO COCOA SOLIDS"
+   }
+  ],
+  "title3": "WHAT'S INSIDE",
+  "line3": "It's made with cocoa butter, the fat from the cocoa bean, plus sugar and milk.",
+  "props3": [
+   "🧈",
+   "🍚",
+   "🥛"
+  ],
+  "punch": "It's chocolate's quiet cousin.",
+  "caption_line": "white chocolate has no cocoa solids 🍫",
+  "caption_detail": "White chocolate is made from cocoa butter, sugar and milk solids. The cocoa butter does come from the cocoa bean, but the dark cocoa solids are left out, so it stays ivory colored.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#chocolate",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.mentalfloss.com/article/89845/white-chocolate-really-chocolate",
+   "https://en.wikipedia.org/wiki/White_chocolate"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_cashew",
+  "angle": "everyday_myth",
+  "hook": "cashews don't grow the way you think",
+  "title1": "CASHEWS",
+  "line1": "Cashews don't grow inside a fruit. They hang off the bottom of one.",
+  "props1": [
+   {
+    "big": "CASHEWS"
+   },
+   "🌳"
+  ],
+  "react": "It just hangs there?",
+  "title2": "THE CASHEW APPLE",
+  "line2": "It's called a cashew apple. But it's not really an apple.",
+  "props2": [
+   {
+    "e": "🍎",
+    "mark": "no"
+   },
+   {
+    "big": "CASHEW APPLE"
+   }
+  ],
+  "title3": "ON THE OUTSIDE",
+  "line3": "The cashew sits underneath, in its own curved shell.",
+  "props3": [
+   "🌳",
+   "⬇️",
+   {
+    "big": "CURVED SHELL"
+   }
+  ],
+  "punch": "Even the snack is hanging out.",
+  "caption_line": "cashews hang off the bottom of a fruit 🌳",
+  "caption_detail": "Each cashew grows in a C-shaped shell attached to the bottom of a cashew apple, which is a 'false fruit' made from a swollen stalk. (Plant science only: cashew allergies are still very real.)",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#snacks",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://hort.purdue.edu/plant-id-pal/FruitNuts/cashew.html",
+   "https://www.mentalfloss.com/article/31226/cashew-nuts-grow-out-crazy-apples"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_jeanspocket",
+  "angle": "hidden_purpose",
+  "hook": "you've been using your tiny jeans pocket wrong",
+  "title1": "THE TINY POCKET",
+  "line1": "That tiny pocket on your jeans has a real job.",
+  "props1": [
+   "👖",
+   {
+    "big": "TINY POCKET"
+   }
+  ],
+  "react": "I keep lint in there.",
+  "title2": "WHAT IT'S FOR",
+  "line2": "It was made to hold a pocket watch.",
+  "props2": [
+   "👖",
+   "⌚",
+   {
+    "big": "WATCH POCKET"
+   }
+  ],
+  "title3": "THE 1800s",
+  "line3": "In the eighteen hundreds, many workers carried pocket watches. The watches went away. The pocket stayed.",
+  "props3": [
+   "🤠",
+   {
+    "big": "1800s"
+   }
+  ],
+  "punch": "Mine is one hundred percent lint.",
+  "caption_line": "the tiny pocket on your jeans was made for a watch 👖",
+  "caption_detail": "The small front pocket on jeans was designed for pocket watches, which many workers carried in the 1800s. Watches moved to wrists, but the pocket is still there.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#history",
+   "#clothes",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.mentalfloss.com/article/75081/whats-purpose-teeny-pocket-pair-blue-jeans",
+   "https://www.ajc.com/news/national/what-the-point-that-tiny-front-pocket-your-jeans/F0MLmNI4xwoG8D8nEh4tnK"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_boiling",
+  "angle": "kitchen_science",
+  "hook": "the bubbles in boiling water aren't air",
+  "title1": "BOILING WATER",
+  "line1": "The big bubbles in boiling water are not air.",
+  "props1": [
+   "🫧",
+   {
+    "big": "NOT AIR"
+   }
+  ],
+  "react": "Then what is it?",
+  "title2": "WHAT ARE THEY?",
+  "line2": "They're water. It got so hot that it turned into gas.",
+  "props2": [
+   "💧",
+   "➡️",
+   {
+    "big": "WATER VAPOR"
+   }
+  ],
+  "title3": "THE FIRST BUBBLES",
+  "line3": "The tiny bubbles you see early on are different. Those really are air, leaving the water.",
+  "props3": [
+   {
+    "e": "🫧",
+    "mark": "yes"
+   },
+   {
+    "big": "AIR"
+   }
+  ],
+  "punch": "Water, but with ambition.",
+  "caption_line": "the bubbles in boiling water aren't air 🫧",
+  "caption_detail": "At a full boil, the bubbles are almost entirely water vapor: water that has turned into gas. The small bubbles on the sides of the pot before it boils are mostly air that was dissolved in the water.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#kitchen",
+   "#water",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://van.physics.illinois.edu/ask/listing/1436",
+   "https://wonderopolis.org/wonder/why-does-water-bubble-when-it-boils"
+  ],
+  "music": "Investigations"
  }
 ]

@@ -466,5 +466,279 @@
    }
   ],
   "made_by": "claude"
+ },
+ {
+  "id": "lt_newyear",
+  "angle": "leo_situation",
+  "hook": "my friend takes everything literally on new year's",
+  "caption": "Leo did not make it to midnight 🎆",
+  "ask": "what should Leo's resolution be?",
+  "end_line": "Same Leo. New year.",
+  "gags": [
+   {
+    "phrase": "drop the ball",
+    "speaker": "maya",
+    "scene": "street",
+    "setup_line": "Shh! They're about to drop the ball!",
+    "payoff": "drop",
+    "prop": "🏀",
+    "leo_line": "Dropped it."
+   },
+   {
+    "phrase": "ring in the new year",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Let's ring in the new year!",
+    "payoff": "hold",
+    "prop": "🔔",
+    "leo_line": "Ding."
+   },
+   {
+    "phrase": "the year flew by",
+    "speaker": "sofia",
+    "scene": "park",
+    "setup_line": "Wow. This year just flew by.",
+    "payoff": "fly",
+    "prop": "📅",
+    "leo_line": "There it goes."
+   },
+   {
+    "phrase": "turn over a new leaf",
+    "speaker": "maya",
+    "scene": "park",
+    "setup_line": "I'm turning over a new leaf.",
+    "payoff": "spin",
+    "prop": "🍃",
+    "leo_line": "Me too."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_soccer",
+  "angle": "leo_situation",
+  "hook": "my friend takes everything literally at soccer",
+  "caption": "Leo played one minute of soccer 💀",
+  "ask": "what sport should Leo try next?",
+  "end_line": "He's on the bench. Literally.",
+  "gags": [
+   {
+    "phrase": "pass",
+    "speaker": "coach",
+    "scene": "park",
+    "setup_line": "Leo, you're open! Pass!",
+    "payoff": "say",
+    "prop": "",
+    "leo_line": "No thanks."
+   },
+   {
+    "phrase": "mark number nine",
+    "speaker": "coach",
+    "scene": "park",
+    "setup_line": "Go mark number nine!",
+    "payoff": "hold",
+    "prop": "🖍️",
+    "leo_line": "Marked him."
+   },
+   {
+    "phrase": "take the corner",
+    "speaker": "coach",
+    "scene": "park",
+    "setup_line": "Okay, you take the corner!",
+    "payoff": "hold",
+    "prop": "📐",
+    "leo_line": "Took it."
+   },
+   {
+    "phrase": "cover the goal",
+    "speaker": "coach",
+    "scene": "park",
+    "setup_line": "Quick! Cover the goal!",
+    "payoff": "hold",
+    "prop": "🧣",
+    "leo_line": "Cozy now."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_roadtrip",
+  "angle": "leo_situation",
+  "hook": "my friend takes everything literally on a road trip",
+  "caption": "we made it four blocks with Leo 💀",
+  "ask": "where should we drive Leo next?",
+  "end_line": "Leo is walking home.",
+  "gags": [
+   {
+    "phrase": "step on it",
+    "speaker": "maya",
+    "scene": "street",
+    "setup_line": "Here's the map. We're late, step on it!",
+    "payoff": "smash",
+    "prop": "🗺️",
+    "leo_line": "Stepped on it."
+   },
+   {
+    "phrase": "traffic jam",
+    "speaker": "maya",
+    "scene": "street",
+    "setup_line": "Oh no. Traffic jam.",
+    "payoff": "hold",
+    "prop": "🍓",
+    "leo_line": "Strawberry?"
+   },
+   {
+    "phrase": "pull over",
+    "speaker": "maya",
+    "scene": "street",
+    "setup_line": "That's it. Pull over!",
+    "payoff": "hold",
+    "prop": "🧥",
+    "leo_line": "It's a pullover."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_dogsitter",
+  "angle": "leo_situation",
+  "hook": "he watched my dog. he takes everything literally",
+  "caption": "the dog has questions about Leo 🐶",
+  "ask": "which pet should Leo watch next?",
+  "end_line": "The dog is in charge now.",
+  "gags": [
+   {
+    "phrase": "walk the dog",
+    "speaker": "maya",
+    "scene": "park",
+    "setup_line": "Can you walk the dog?",
+    "payoff": "hold",
+    "prop": "🪀",
+    "leo_line": "Walking him."
+   },
+   {
+    "phrase": "brush the dog",
+    "speaker": "maya",
+    "scene": "bedroom",
+    "setup_line": "And please brush him.",
+    "payoff": "hold",
+    "prop": "🖌️",
+    "leo_line": "Blue or red?"
+   },
+   {
+    "phrase": "run a bath",
+    "speaker": "maya",
+    "scene": "bedroom",
+    "setup_line": "He's muddy! Go run a bath.",
+    "payoff": "hold",
+    "prop": "🛁",
+    "leo_line": "Too heavy. Can't run."
+   },
+   {
+    "phrase": "pause the tv",
+    "speaker": "maya",
+    "scene": "bedroom",
+    "setup_line": "I'm back! Pause the TV.",
+    "payoff": "hold",
+    "prop": "🐾",
+    "leo_line": "Paws."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_questions",
+  "angle": "leo_questions",
+  "hook": "never ask him a question. he takes it literally",
+  "caption": "Leo answered every question correctly. sadly 💀",
+  "ask": "what should we ask Leo next?",
+  "end_line": "No further questions.",
+  "gags": [
+   {
+    "phrase": "how did you sleep",
+    "speaker": "mom",
+    "scene": "bedroom",
+    "setup_line": "Morning! How did you sleep?",
+    "payoff": "action",
+    "prop": "",
+    "leo_line": "Like this.",
+    "action": "sleep"
+   },
+   {
+    "phrase": "biggest weakness",
+    "speaker": "boss",
+    "scene": "cafe",
+    "setup_line": "So, what's your biggest weakness?",
+    "payoff": "hold",
+    "prop": "🍩",
+    "leo_line": "This one."
+   },
+   {
+    "phrase": "any questions",
+    "speaker": "teacher",
+    "scene": "class",
+    "setup_line": "Okay class, any questions?",
+    "payoff": "say",
+    "prop": "",
+    "leo_line": "That was one."
+   },
+   {
+    "phrase": "do you have the time",
+    "speaker": "sofia",
+    "scene": "street",
+    "setup_line": "Excuse me, do you have the time?",
+    "payoff": "hold",
+    "prop": "⏰",
+    "leo_line": "Yes. It's mine."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_band",
+  "angle": "leo_music",
+  "hook": "he joined our band. he takes everything literally",
+  "caption": "Leo's first and last band practice 🎸",
+  "ask": "what instrument should Leo play?",
+  "end_line": "The band broke up.",
+  "gags": [
+   {
+    "phrase": "drop the beat",
+    "speaker": "maya",
+    "scene": "bedroom",
+    "setup_line": "Ready? Leo, drop the beat!",
+    "payoff": "drop",
+    "prop": "🥁",
+    "leo_line": "Dropped it."
+   },
+   {
+    "phrase": "what key is it in",
+    "speaker": "maya",
+    "scene": "bedroom",
+    "setup_line": "Wait. What key is this in?",
+    "payoff": "hold",
+    "prop": "🔑",
+    "leo_line": "My house key."
+   },
+   {
+    "phrase": "practice your scales",
+    "speaker": "teacher",
+    "scene": "class",
+    "setup_line": "Leo, did you practice your scales?",
+    "payoff": "hold",
+    "prop": "🐟",
+    "leo_line": "He has lots."
+   },
+   {
+    "phrase": "play it by ear",
+    "speaker": "maya",
+    "scene": "bedroom",
+    "setup_line": "No sheet music? Just play it by ear.",
+    "payoff": "hold",
+    "prop": "👂",
+    "leo_line": "Which ear?"
+   }
+  ],
+  "made_by": "claude"
  }
 ]

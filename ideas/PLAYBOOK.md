@@ -9,11 +9,15 @@ less-tried one the rest. Add ideas here; never delete used ones. Run `tools/repo
 
 2026-12-21
 - @the.moar.u.know: "bananas are berries. strawberries aren't." 2,061 views, 8 saves, only 31% swiped away in 3 s.
-  "lightning is hotter than the sun?" 1,189 views, 44% swiped away. The other ten: 221 to 406 views, 48 to 66% swiped away.
+  "lightning is hotter than the sun?" 1,189 views, 44% swiped away. The other nine past 24 h: 264 to 406 views, 48 to 61% swiped away.
   Bet: an everyday thing the viewer owns or eats, and a flat claim that they had it wrong. Not space or animal trivia.
-- @dailystories1355: "my friend takes everything literally" 1,888 views. Parts 2 to 11: 127 to 198 views, although people
-  watch them about as long. Bet: part numbers and the "Leo is back" intro shut new viewers out. New format: no number,
+- @dailystories1355: "my friend takes everything literally" 1,888 views. Parts 2 to 10: 151 to 198 views; people
+  watch them a bit less (8 to 13 s against 13.6 s) but swipe away about as often. Bet: part numbers and the "Leo is back" intro shut new viewers out. New format: no number,
   first joke in second one, one situation per video.
+- 2026-12-21 (evening): both "best angles" (leo_situation, everyday_myth) still rest on ONE video each, so unproven. Low swipe-away
+  alone doesn't bring views for Leo: pt. 8 had 29% and 158 views, the 1,888 one had 35%. The first no-number Leo and second
+  everyday_myth video went up today; judge them after 24 h.
+- New tests: leo_questions, leo_music, hidden_purpose, kitchen_science. lt_newyear is only good through Dec 31: delete it if unused by then.
 
 ## Leo ideas (leo_themes.json)
 Hook under 60 characters, usually "my friend takes everything literally <somewhere>". 3 or 4 gags. A gag = a normal phrase that
