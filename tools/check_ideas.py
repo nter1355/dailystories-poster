@@ -6,7 +6,7 @@ WHO = {"boss", "coach", "agent", "mom", "maya", "teacher", "sofia"}
 SCENES = {"kitchen", "bedroom", "cafe", "street", "class", "park", "gym", "airport", "lab"}
 BAD = re.compile(r"(?i)\b(dead|death|die[ds]?|dying|kill\w*|murder\w*|gun\w*|bullet\w*|shoot\w*|knife|stab\w*|bomb\w*|blood\w*|"
                  r"weapon\w*|drug\w*|drunk|beer|wine|vodka|alcohol|smok\w*|vape|casino|gambl\w*|sexy|naked|suicide|grave|ghost|"
-                 r"fart\w*|poop\w*|pee|butt|toilet\w*|vomit\w*|puke\w*)\b")
+                 r"farts?|farting|poop\w*|pee|butt|toilet\w*|vomit\w*|puke\w*)\b")
 BADE = "\U0001F52B\U0001F4A3\U0001F52A\u2694\U0001F489\U0001F48A\U0001F37A\U0001F377\U0001F6AC\u2620\U0001F351\U0001F346\U0001F4A9"
 err = []
 used_hooks = {}
