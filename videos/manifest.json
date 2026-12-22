@@ -338,5 +338,17 @@
   "duration": 30.9,
   "made_by": "local-ai",
   "idea_id": "lt_sleepover"
+ },
+ {
+  "id": "ai_20261221_2053",
+  "file": "ai_20261221_2053.mp4",
+  "format": "leo_situation",
+  "activity": "leo_party",
+  "ending": "cliffhanger",
+  "hook": "my friend takes everything literally at my birthday",
+  "caption": "Leo was invited to one birthday party 💀\n\nwhere should Leo go next?\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
+  "duration": 25.0,
+  "made_by": "local-ai",
+  "idea_id": "lt_birthday"
  }
 ]
