@@ -215,5 +215,17 @@
   "made_by": "claude",
   "idea_id": "fx_butterfly_feet",
   "fact_id": "fx_butterfly_feet"
+ },
+ {
+  "id": "ai_20261221_2355",
+  "file": "ai_20261221_2355.mp4",
+  "format": "daily_fact",
+  "activity": "hidden_purpose",
+  "ending": "follow",
+  "hook": "you've been using your tiny jeans pocket wrong",
+  "caption": "the tiny pocket on your jeans was made for a watch 👖\n\nThe small front pocket on jeans was designed for pocket watches, which many workers carried in the 1800s. Watches moved to wrists, but the pocket is still there.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #history #clothes #science #animation",
+  "duration": 19.2,
+  "made_by": "local-ai",
+  "fact_id": "fx_jeanspocket"
  }
 ]
