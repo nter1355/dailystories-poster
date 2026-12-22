@@ -304,6 +304,18 @@
   "idea_id": "lt_airport"
  },
  {
+  "id": "c_20261221_lt_christmas",
+  "file": "c_20261221_lt_christmas.mp4",
+  "format": "leo_situation",
+  "activity": "leo_holiday",
+  "ending": "punchline",
+  "hook": "my friend takes everything literally on christmas",
+  "caption": "Leo tried to help with christmas 🎄\n\nwhat should Leo do on new year's?\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
+  "duration": 24.7,
+  "made_by": "claude",
+  "idea_id": "lt_christmas"
+ },
+ {
   "id": "c_20261221_lt_gym",
   "file": "c_20261221_lt_gym.mp4",
   "format": "leo_situation",
