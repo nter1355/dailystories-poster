@@ -321,5 +321,150 @@
    }
   ],
   "made_by": "claude"
+ },
+ {
+  "id": "lt_christmas",
+  "angle": "leo_holiday",
+  "hook": "my friend takes everything literally on christmas",
+  "caption": "Leo tried to help with christmas 🎄",
+  "ask": "what should Leo do on new year's?",
+  "end_line": "Santa has questions.",
+  "end_card": "MERRY LEO-MAS",
+  "gags": [
+   {
+    "phrase": "trim the tree",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Leo, go trim the tree!",
+    "payoff": "smash",
+    "prop": "tree",
+    "leo_line": "Trimmed."
+   },
+   {
+    "phrase": "wrap the presents",
+    "speaker": "mom",
+    "scene": "bedroom",
+    "setup_line": "Can you wrap the presents?",
+    "payoff": "hold",
+    "prop": "🎤",
+    "leo_line": "Yo. Presents. Yo."
+   },
+   {
+    "phrase": "leave some cookies out",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Leave some cookies out for Santa.",
+    "payoff": "throw",
+    "prop": "🍪",
+    "leo_line": "They're out."
+   },
+   {
+    "phrase": "deck the halls",
+    "speaker": "mom",
+    "scene": "bedroom",
+    "setup_line": "Now go deck the halls!",
+    "payoff": "action",
+    "prop": "",
+    "leo_line": "Decked.",
+    "action": "punch"
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_sleepover",
+  "angle": "leo_home",
+  "hook": "never invite him over. he takes everything literally",
+  "caption": "Maya regrets this sleepover 💀",
+  "ask": "where should Leo go next?",
+  "end_line": "Maya sleeps at Leo's now.",
+  "gags": [
+   {
+    "phrase": "hit the lights",
+    "speaker": "maya",
+    "scene": "bedroom",
+    "setup_line": "Okay, movie time. Hit the lights!",
+    "payoff": "smash",
+    "prop": "💡",
+    "leo_line": "Hit them."
+   },
+   {
+    "phrase": "throw on a movie",
+    "speaker": "maya",
+    "scene": "bedroom",
+    "setup_line": "Uh, just throw on a movie.",
+    "payoff": "throw",
+    "prop": "🎬",
+    "leo_line": "Thrown."
+   },
+   {
+    "phrase": "order a pizza",
+    "speaker": "maya",
+    "scene": "bedroom",
+    "setup_line": "Can you order a pizza?",
+    "payoff": "say",
+    "prop": "",
+    "leo_line": "Pizza! Sit down!"
+   },
+   {
+    "phrase": "make yourself at home",
+    "speaker": "maya",
+    "scene": "bedroom",
+    "setup_line": "Whatever. Make yourself at home.",
+    "payoff": "action",
+    "prop": "",
+    "leo_line": "",
+    "action": "run_out",
+    "narrator_tag": "He went home."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_birthday",
+  "angle": "leo_party",
+  "hook": "my friend takes everything literally at my birthday",
+  "caption": "Leo was invited to one birthday party 💀",
+  "ask": "where should Leo go next?",
+  "end_line": "Next year, no Leo.",
+  "gags": [
+   {
+    "phrase": "blow up the balloons",
+    "speaker": "maya",
+    "scene": "park",
+    "setup_line": "Leo, blow up the balloons!",
+    "payoff": "smash",
+    "prop": "🎈",
+    "leo_line": "Blew it up."
+   },
+   {
+    "phrase": "make a toast",
+    "speaker": "maya",
+    "scene": "park",
+    "setup_line": "Somebody should make a toast!",
+    "payoff": "hold",
+    "prop": "🍞",
+    "leo_line": "Made one."
+   },
+   {
+    "phrase": "give her a hand",
+    "speaker": "maya",
+    "scene": "park",
+    "setup_line": "Everyone, give Sofia a hand!",
+    "payoff": "hold",
+    "prop": "✋",
+    "leo_line": "Here."
+   },
+   {
+    "phrase": "save me a slice",
+    "speaker": "maya",
+    "scene": "park",
+    "setup_line": "Save me a slice of cake!",
+    "payoff": "hold",
+    "prop": "🍰",
+    "leo_line": "It's safe now."
+   }
+  ],
+  "made_by": "claude"
  }
 ]
