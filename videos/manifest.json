@@ -326,5 +326,17 @@
   "duration": 25.4,
   "made_by": "claude",
   "idea_id": "lt_gym"
+ },
+ {
+  "id": "ai_20261221_2051",
+  "file": "ai_20261221_2051.mp4",
+  "format": "leo_situation",
+  "activity": "leo_home",
+  "ending": "cliffhanger",
+  "hook": "never invite him over. he takes everything literally",
+  "caption": "Maya regrets this sleepover 💀\n\nwhere should Leo go next?\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
+  "duration": 30.9,
+  "made_by": "local-ai",
+  "idea_id": "lt_sleepover"
  }
 ]
