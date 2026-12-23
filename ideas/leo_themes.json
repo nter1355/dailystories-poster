@@ -740,5 +740,194 @@
    }
   ],
   "made_by": "claude"
+ },
+ {
+  "id": "lt_groceries",
+  "angle": "leo_situation",
+  "hook": "my mom sent him shopping. he takes everything literally",
+  "caption": "Leo went out for one thing 💀",
+  "ask": "what should Leo buy next?",
+  "end_line": "They're having cereal.",
+  "gags": [
+   {
+    "phrase": "something light",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Leo, get something light for dinner.",
+    "payoff": "hold",
+    "prop": "💡",
+    "leo_line": "Very light."
+   },
+   {
+    "phrase": "don't break the bank",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "And please, don't break the bank!",
+    "payoff": "smash",
+    "prop": "🐷",
+    "leo_line": "Too late."
+   },
+   {
+    "phrase": "cutting the line",
+    "speaker": "boss",
+    "scene": "cafe",
+    "setup_line": "Hey! No cutting the line!",
+    "payoff": "hold",
+    "prop": "✂️",
+    "leo_line": "But I have scissors."
+   },
+   {
+    "phrase": "spill the beans",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "What did you buy? Spill the beans.",
+    "payoff": "drop",
+    "prop": "🫘",
+    "leo_line": "Spilled."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_chores",
+  "angle": "leo_home",
+  "hook": "my mom gave him chores. he takes everything literally",
+  "caption": "Leo finished all his chores. sort of 💀",
+  "ask": "what chore should Leo do next?",
+  "end_line": "He's grounded. On the ground.",
+  "gags": [
+   {
+    "phrase": "make your bed",
+    "speaker": "mom",
+    "scene": "bedroom",
+    "setup_line": "Leo, go make your bed!",
+    "payoff": "hold",
+    "prop": "🔨",
+    "leo_line": "Almost built."
+   },
+   {
+    "phrase": "take out the trash",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Now take out the trash, please.",
+    "payoff": "hold",
+    "prop": "🗑️",
+    "leo_line": "Dinner at seven.",
+    "extra_props": [
+     {
+      "thing": "🌹",
+      "x": 545,
+      "y": 1420,
+      "motion": "pop_in",
+      "at": 0.7,
+      "size": 1.0
+     }
+    ]
+   },
+   {
+    "phrase": "draw the curtains",
+    "speaker": "mom",
+    "scene": "bedroom",
+    "setup_line": "It's bright. Can you draw the curtains?",
+    "payoff": "hold",
+    "prop": "🖼️",
+    "leo_line": "Drew them."
+   },
+   {
+    "phrase": "lend me an ear",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Leo. Sit down and lend me an ear.",
+    "payoff": "hold",
+    "prop": "🌽",
+    "leo_line": "Want butter?"
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_camping",
+  "angle": "leo_situation",
+  "hook": "we took him camping. he takes everything literally",
+  "caption": "one night in the woods with Leo 🏕️",
+  "ask": "where should we take Leo next?",
+  "end_line": "We're staying at a hotel.",
+  "gags": [
+   {
+    "phrase": "pitch the tent",
+    "speaker": "maya",
+    "scene": "park",
+    "setup_line": "Leo, can you pitch the tent?",
+    "payoff": "throw",
+    "prop": "⛺",
+    "leo_line": "Strike one."
+   },
+   {
+    "phrase": "bear with me",
+    "speaker": "maya",
+    "scene": "park",
+    "setup_line": "I lost the map. Bear with me.",
+    "payoff": "hold",
+    "prop": "🐻",
+    "leo_line": "He's with us."
+   },
+   {
+    "phrase": "break camp",
+    "speaker": "maya",
+    "scene": "park",
+    "setup_line": "Okay, forget it. Let's break camp.",
+    "payoff": "smash",
+    "prop": "🏕️",
+    "leo_line": "Broken."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_idioms",
+  "angle": "leo_idioms",
+  "hook": "never use an idiom near him. he takes it literally",
+  "caption": "Leo has never understood a saying 💀",
+  "ask": "which saying should Leo hear next?",
+  "end_line": "Leo is still holding the horse.",
+  "gags": [
+   {
+    "phrase": "raining cats and dogs",
+    "speaker": "maya",
+    "scene": "street",
+    "setup_line": "Ugh, it's raining cats and dogs!",
+    "payoff": "rain",
+    "prop": "🐶",
+    "leo_line": "Good boys."
+   },
+   {
+    "phrase": "hold your horses",
+    "speaker": "teacher",
+    "scene": "class",
+    "setup_line": "Whoa, Leo! Hold your horses!",
+    "payoff": "hold",
+    "prop": "🐴",
+    "leo_line": "Got him."
+   },
+   {
+    "phrase": "when pigs fly",
+    "speaker": "maya",
+    "scene": "park",
+    "setup_line": "You, on time? Yeah, when pigs fly.",
+    "payoff": "fly",
+    "prop": "🐷",
+    "leo_line": "So, now?"
+   },
+   {
+    "phrase": "the elephant in the room",
+    "speaker": "boss",
+    "scene": "cafe",
+    "setup_line": "Let's address the elephant in the room.",
+    "payoff": "hold",
+    "prop": "🐘",
+    "leo_line": "Hello, sir."
+   }
+  ],
+  "made_by": "claude"
  }
 ]

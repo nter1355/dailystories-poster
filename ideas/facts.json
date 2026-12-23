@@ -630,5 +630,244 @@
    "https://wonderopolis.org/wonder/why-does-water-bubble-when-it-boils"
   ],
   "music": "Investigations"
+ },
+ {
+  "id": "fx_coffee",
+  "angle": "everyday_myth",
+  "hook": "coffee beans aren't beans",
+  "title1": "COFFEE BEANS",
+  "line1": "Coffee beans are not beans.",
+  "props1": [
+   {
+    "e": "🫘",
+    "mark": "no"
+   },
+   {
+    "big": "NOT A BEAN"
+   }
+  ],
+  "react": "It's in the name!",
+  "title2": "THEY'RE SEEDS",
+  "line2": "They're seeds, from inside a small red fruit.",
+  "props2": [
+   "🔴",
+   {
+    "big": "SEEDS"
+   }
+  ],
+  "title3": "COFFEE CHERRY",
+  "line3": "The fruit is called a coffee cherry. The seeds get dried and roasted, and end up in your cup.",
+  "props3": [
+   "🍒",
+   "➡️",
+   "☕"
+  ],
+  "punch": "So coffee is hot fruit seed water.",
+  "caption_line": "coffee beans aren't beans. they're seeds. ☕",
+  "caption_detail": "What we call a coffee bean is the seed of a small fruit called a coffee cherry, which usually turns bright red when it's ripe. There are typically two seeds inside each one.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#coffee",
+   "#food",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://science.howstuffworks.com/innovation/edible-innovations/coffee4.htm",
+   "https://www.tastingtable.com/944056/are-coffee-beans-actually-beans"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_yam",
+  "angle": "everyday_myth",
+  "hook": "that's not a yam. it's a sweet potato.",
+  "title1": "NOT A YAM",
+  "line1": "The yams at most U.S. grocery stores are not yams.",
+  "props1": [
+   "🍠",
+   {
+    "big": "NOT A YAM"
+   }
+  ],
+  "react": "Then what are they?",
+  "title2": "SWEET POTATOES",
+  "line2": "They're usually sweet potatoes. The soft orange kind often gets the wrong name.",
+  "props2": [
+   {
+    "e": "🍠",
+    "mark": "yes"
+   },
+   {
+    "big": "SWEET POTATO"
+   }
+  ],
+  "title3": "NOT EVEN CLOSE",
+  "line3": "Real yams come from a different plant family. Sweet potatoes are in the morning glory family. Yes, like the flower.",
+  "props3": [
+   "🍠",
+   "🌸",
+   {
+    "big": "SAME FAMILY"
+   }
+  ],
+  "punch": "So dinner was a flower's cousin.",
+  "caption_line": "most yams in U.S. stores are sweet potatoes 🍠",
+  "caption_detail": "Sweet potatoes belong to the morning glory family (Convolvulaceae). True yams belong to a different family (Dioscoreaceae) and are hard to find in U.S. grocery stores. Many orange sweet potatoes are labeled as yams anyway.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#sweetpotato",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.livescience.com/planet-earth/whats-the-difference-between-sweet-potatoes-and-yams",
+   "https://extension.msstate.edu/blogs/extension-for-real-life/sweet-potatoes-vs-yams-whats-the-difference"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_browneggs",
+  "angle": "everyday_myth",
+  "hook": "brown eggs start out white",
+  "title1": "BROWN EGGS",
+  "line1": "Brown eggs start out white.",
+  "props1": [
+   "🥚",
+   {
+    "big": "STARTS WHITE"
+   }
+  ],
+  "react": "Somebody paints them?",
+  "title2": "THE HEN DOES",
+  "line2": "The hen adds the brown color near the end, before she lays the egg.",
+  "props2": [
+   "🐔",
+   "➡️",
+   {
+    "big": "BROWN"
+   }
+  ],
+  "title3": "LOOK INSIDE",
+  "line3": "The color stays on the outside. Crack one open, and the inside of the shell is usually still white.",
+  "props3": [
+   "🥚",
+   {
+    "big": "WHITE INSIDE"
+   }
+  ],
+  "punch": "So it's an egg with a tan.",
+  "caption_line": "brown eggs start out white 🥚",
+  "caption_detail": "Chicken eggshells are made of calcium carbonate, which is white. Hens of some breeds add brown pigment late in the process, and it stays on the outer surface, so the inside of most brown shells is still white.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#eggs",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.canr.msu.edu/news/why_are_chicken_eggs_different_colors",
+   "https://agrilifetoday.tamu.edu/2025/04/01/why-are-eggs-different-colors/"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_cinnamon",
+  "angle": "everyday_myth",
+  "hook": "you've been eating tree bark",
+  "title1": "CINNAMON",
+  "line1": "Cinnamon is tree bark. You've been eating a tree.",
+  "props1": [
+   "🌳",
+   {
+    "big": "TREE BARK"
+   }
+  ],
+  "react": "I put that on toast!",
+  "title2": "THE INNER PART",
+  "line2": "It comes from the inner bark. People peel it off the tree.",
+  "props2": [
+   "🌳",
+   "➡️",
+   {
+    "big": "INNER BARK"
+   }
+  ],
+  "title3": "WHY IT CURLS",
+  "line3": "Then the bark dries, and it curls up by itself. That's a cinnamon stick.",
+  "props3": [
+   "☀️",
+   {
+    "big": "CURLS UP"
+   }
+  ],
+  "punch": "Beavers were right all along.",
+  "caption_line": "cinnamon is tree bark 🌳",
+  "caption_detail": "Cinnamon is the inner bark of cinnamon trees. The bark is stripped off, and as it dries it naturally curls into the sticks you see in stores (called quills).",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#cinnamon",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://science.howstuffworks.com/life/botany/cinnamon1.htm",
+   "https://tastingtable.com/901700/the-reason-cinnamon-sticks-are-curled"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_keybumps",
+  "angle": "hidden_purpose",
+  "hook": "two keys on your keyboard have secret bumps",
+  "title1": "F AND J",
+  "line1": "Feel the F and J keys on a keyboard. Most have tiny bumps.",
+  "props1": [
+   "⌨️",
+   {
+    "big": "F + J"
+   }
+  ],
+  "react": "I thought that was crumbs.",
+  "title2": "WHAT THEY'RE FOR",
+  "line2": "They tell your pointer fingers where to go, without looking down.",
+  "props2": [
+   "👆",
+   "⌨️",
+   {
+    "big": "NO LOOKING"
+   }
+  ],
+  "title3": "HOME ROW",
+  "line3": "From there, your fingers can find every other key. If there's a number pad, the five usually has a bump too.",
+  "props3": [
+   "⌨️",
+   {
+    "big": "5 HAS ONE TOO"
+   }
+  ],
+  "punch": "I still type with two fingers.",
+  "caption_line": "the F and J keys have bumps for a reason ⌨️",
+  "caption_detail": "The small bumps on F and J help touch typists find the home row by feel, so they can type without looking at the keyboard. On keyboards with a number pad, the 5 key has a bump for the same reason.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#keyboard",
+   "#typing",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.mentalfloss.com/technology/computers/reason-for-bumps-on-computer-keys",
+   "https://computerhope.com/issues/ch000922.htm"
+  ],
+  "music": "Fluffing_a_Duck"
  }
 ]

@@ -7,20 +7,21 @@ less-tried one the rest. Add ideas here; never delete used ones. Run `tools/repo
 
 ## Findings (update these when the numbers change; small samples, so treat as bets)
 
-2026-12-21
-- @the.moar.u.know: "bananas are berries. strawberries aren't." 2,061 views, 8 saves, only 31% swiped away in 3 s.
-  "lightning is hotter than the sun?" 1,189 views, 44% swiped away. The other nine past 24 h: 264 to 406 views, 48 to 61% swiped away.
-  Bet: an everyday thing the viewer owns or eats, and a flat claim that they had it wrong. Not space or animal trivia.
-- @dailystories1355: "my friend takes everything literally" 1,888 views. Parts 2 to 10: 151 to 198 views; people
-  watch them a bit less (8 to 13 s against 13.6 s) but swipe away about as often. Bet: part numbers and the "Leo is back" intro shut new viewers out. New format: no number,
-  first joke in second one, one situation per video.
-- 2026-12-21 (evening): both "best angles" (leo_situation, everyday_myth) still rest on ONE video each, so unproven. Low swipe-away
-  alone doesn't bring views for Leo: pt. 8 had 29% and 158 views, the 1,888 one had 35%. The first no-number Leo and second
-  everyday_myth video went up today; judge them after 24 h.
-- New tests: leo_questions, leo_music, hidden_purpose, kitchen_science. lt_newyear is only good through Dec 31: delete it if unused by then.
+2026-12-22 (views at 24 h or more unless noted)
+- @the.moar.u.know: everyday_myth now has two videos, both above normal: bananas 2,062 views, 8 saves, 31% swiped away in 3 s;
+  peanuts 831 at 25 h, 37%. Still only two, but the best-supported bet we have. "lightning is hotter than the sun?" 1,190, 44%.
+  The other ten past 24 h: 266 to 407 views, 48 to 61% swiped away.
+  Bet: an everyday thing the viewer eats or owns + a flat claim that they had it wrong. Not space, history or animal trivia.
+- On this page the videos with the fewest early swipes also got the most views. On Leo they don't line up (pt. 8: 29%, 158 views).
+- @dailystories1355: "my friend takes everything literally" 1,889 views is still one video, so leo_situation is unproven.
+  Parts 2 to 11: 127 to 199 views. Dropping the part number did not fix it alone: "...on a date" got 155 at 25 h.
+- Watch, too young to judge: "my mom let him cook. he takes everything literally" (leo_home) 602 views at 3 h, while "...at work" had 202
+  at 9 h. Bet to test: hooks that tell a small story (who + what he was allowed to do) beat "my friend takes everything
+  literally <place>". lt_groceries, lt_chores, lt_camping use it.
+- Tests not posted yet: leo_questions, leo_music, leo_idioms, hidden_purpose, kitchen_science. school_myth (tongue) was 305 at 7 h.
 
 ## Leo ideas (leo_themes.json)
-Hook under 60 characters, usually "my friend takes everything literally <somewhere>". 3 or 4 gags. A gag = a normal phrase that
+Hook under 60 characters: "my friend takes everything literally <somewhere>" or a small story ("my mom let him cook. he takes..."). 3 or 4 gags. A gag = a normal phrase that
 fits the place + the literal version, understood with the sound off. Reply 1 to 3 words. `end_line` = dry last line.
 - speaker: boss, coach, agent, mom, maya, teacher, sofia. scene: kitchen, bedroom, cafe, street, class, park, gym, airport.
 - payoff: hold, smash, throw, drop, fly, rain, grow, spin, pop (all need `prop`: one emoji), action (`action`: jump, punch, dance,
@@ -31,7 +32,7 @@ fits the place + the literal version, understood with the sound off. Reply 1 to 
 ## Facts (facts.json)
 Every fact is checked on at least 2 reliable pages, opened that day, listed in `sources`. Never guess a number. Word it as
 the sources do ("most baby carrots"). props: emoji, {"e": emoji, "mark": "yes"|"no"}, {"big": "TEXT"} (16 letters max; at most
-one big per screen, and at most 3 emoji). Angles so far: everyday_myth, school_myth, comparison, animals, space, trivia.
+one big per screen, and at most 3 emoji). Angles so far: everyday_myth, school_myth, comparison, animals, space, trivia, hidden_purpose, kitchen_science.
 
 ## Always
 Original jokes only. Kid-safe. No real people, brands, politics, religion, medical or safety advice. First line of each caption unique.
