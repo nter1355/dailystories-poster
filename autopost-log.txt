@@ -1188,3 +1188,12 @@ Send the stats files to Claude (or let Claude read them from this folder) to get
 ===== 2026-12-23 12:25:18  cloud =====
 [2026-12-23 12:25:18] dailystories1355: nothing due yet (next slot 13:00).
 [2026-12-23 12:25:18] the.moar.u.know: nothing due yet (next slot 15:13).
+
+===== 2026-12-23 12:51:00  check =====
+Connected to @dailystories1355 (id 17841443776657606)
+  posted through the API in the last 24h: 2/100
+  videos waiting in videos: 8
+Connected to @the.moar.u.know (id 17841448993807268)
+  posted through the API in the last 24h: 2/100
+  videos waiting in videos_moar: 8
+Upload mode: direct from this PC (no tunnel needed)
