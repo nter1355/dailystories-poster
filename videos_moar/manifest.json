@@ -239,5 +239,17 @@
   "duration": 20.6,
   "made_by": "local-ai",
   "fact_id": "fx_wasabi"
+ },
+ {
+  "id": "ai_20261222_2150",
+  "file": "ai_20261222_2150.mp4",
+  "format": "daily_fact",
+  "activity": "everyday_myth",
+  "ending": "follow",
+  "hook": "green peppers are just unripe peppers",
+  "caption": "most green peppers are just unripe peppers 🫑\n\nBell peppers start out green. As most of them ripen, the green chlorophyll fades, they turn red, yellow or orange, and they get sweeter. A few varieties stay green even when ripe.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #food #vegetables #science #animation",
+  "duration": 19.1,
+  "made_by": "local-ai",
+  "fact_id": "fx_bellpepper"
  }
 ]
