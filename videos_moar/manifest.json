@@ -251,5 +251,17 @@
   "duration": 19.1,
   "made_by": "local-ai",
   "fact_id": "fx_bellpepper"
+ },
+ {
+  "id": "ai_20261222_2152",
+  "file": "ai_20261222_2152.mp4",
+  "format": "daily_fact",
+  "activity": "kitchen_science",
+  "ending": "follow",
+  "hook": "the bubbles in boiling water aren't air",
+  "caption": "the bubbles in boiling water aren't air 🫧\n\nAt a full boil, the bubbles are almost entirely water vapor: water that has turned into gas. The small bubbles on the sides of the pot before it boils are mostly air that was dissolved in the water.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #kitchen #water #science #animation",
+  "duration": 19.0,
+  "made_by": "local-ai",
+  "fact_id": "fx_boiling"
  }
 ]
