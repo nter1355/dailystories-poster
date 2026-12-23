@@ -45,7 +45,19 @@ jobs:
           PY
 
       - name: Post
+        id: post
         run: python3 ig_autopost.py ${{ github.event.inputs.command || 'cloud' }}
+
+      - name: Text Narek on Telegram
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 2
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          POST_OUTCOME: ${{ steps.post.outcome }}
+          JOB_STATUS: ${{ job.status }}
+        run: python3 tools/telegram_update.py
 
       - name: Save what was posted
         if: always()
