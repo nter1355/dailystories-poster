@@ -1105,3 +1105,8 @@ Send the stats files to Claude (or let Claude read them from this folder) to get
 ===== 2026-12-22 20:38:13  cloud =====
 [2026-12-22 20:38:14] dailystories1355: 2/2 posted so far today (done for today).
 [2026-12-22 20:38:15] the.moar.u.know: 1/1 posted so far today (next slot 21:13).
+
+===== 2026-12-22 21:27:28  cloud =====
+[2026-12-22 21:27:29] dailystories1355: 2/2 posted so far today (done for today).
+[2026-12-22 21:27:31] Uploading c_20261221_fx_moon_away to the.moar.u.know ...
+[2026-12-22 21:28:03] Posted c_20261221_fx_moon_away on the.moar.u.know  https://www.instagram.com/reel/DhR4Dcyv4Og/
