@@ -374,5 +374,17 @@
   "duration": 23.1,
   "made_by": "local-ai",
   "idea_id": "lt_soccer"
+ },
+ {
+  "id": "ai_20261223_1305",
+  "file": "ai_20261223_1305.mp4",
+  "format": "leo_situation",
+  "activity": "leo_questions",
+  "ending": "cliffhanger",
+  "hook": "never ask him a question. he takes it literally",
+  "caption": "Leo answered every question correctly. sadly 💀\n\nwhat should we ask Leo next?\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
+  "duration": 25.9,
+  "made_by": "local-ai",
+  "idea_id": "lt_questions"
  }
 ]
