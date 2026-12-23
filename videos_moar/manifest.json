@@ -263,5 +263,17 @@
   "duration": 19.0,
   "made_by": "local-ai",
   "fact_id": "fx_boiling"
+ },
+ {
+  "id": "ai_20261223_1539",
+  "file": "ai_20261223_1539.mp4",
+  "format": "daily_fact",
+  "activity": "everyday_myth",
+  "ending": "follow",
+  "hook": "white chocolate is missing the chocolate part",
+  "caption": "white chocolate has no cocoa solids 🍫\n\nWhite chocolate is made from cocoa butter, sugar and milk solids. The cocoa butter does come from the cocoa bean, but the dark cocoa solids are left out, so it stays ivory colored.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #food #chocolate #science #animation",
+  "duration": 19.5,
+  "made_by": "local-ai",
+  "fact_id": "fx_whitechoc"
  }
 ]
