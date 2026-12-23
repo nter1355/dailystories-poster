@@ -1197,3 +1197,8 @@ Connected to @the.moar.u.know (id 17841448993807268)
   posted through the API in the last 24h: 2/100
   videos waiting in videos_moar: 8
 Upload mode: direct from this PC (no tunnel needed)
+
+===== 2026-12-23 13:03:01  cloud =====
+[2026-12-23 13:03:03] Uploading c_20261221_lt_school to dailystories1355 ...
+[2026-12-23 13:03:50] Posted c_20261221_lt_school on dailystories1355  https://www.instagram.com/reel/DhTjHUBNseL/
+[2026-12-23 13:03:50] the.moar.u.know: nothing due yet (next slot 15:13).
