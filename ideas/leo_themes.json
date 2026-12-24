@@ -929,5 +929,129 @@
    }
   ],
   "made_by": "claude"
+ },
+ {
+  "id": "lt_dinner",
+  "angle": "leo_home",
+  "hook": "my mom let him make dinner. he takes everything literally",
+  "caption": "Leo made dinner for the whole family 💀",
+  "ask": "what should Leo make for dessert?",
+  "end_line": "Dinner is cancelled.",
+  "gags": [
+   {
+    "phrase": "beat the eggs",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "First, beat the eggs.",
+    "payoff": "hold",
+    "prop": "🥚",
+    "leo_line": "I won.",
+    "extra_props": [
+     {
+      "thing": "🏆",
+      "x": 545,
+      "y": 1420,
+      "motion": "pop_in",
+      "at": 0.7,
+      "size": 1.0
+     }
+    ]
+   },
+   {
+    "phrase": "warm up the bread",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Can you warm up the bread?",
+    "payoff": "hold",
+    "prop": "🍞",
+    "leo_line": "He was cold.",
+    "extra_props": [
+     {
+      "thing": "🧣",
+      "x": 545,
+      "y": 1420,
+      "motion": "pop_in",
+      "at": 0.7,
+      "size": 1.0
+     }
+    ]
+   },
+   {
+    "phrase": "serve the soup",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Okay Leo, serve the soup!",
+    "payoff": "throw",
+    "prop": "🍲",
+    "leo_line": "Fifteen, love.",
+    "extra_props": [
+     {
+      "thing": "🎾",
+      "x": 545,
+      "y": 1420,
+      "motion": "pop_in",
+      "at": 0.7,
+      "size": 1.0
+     }
+    ]
+   },
+   {
+    "phrase": "dinner is on me",
+    "speaker": "maya",
+    "scene": "cafe",
+    "setup_line": "Forget it. Dinner is on me!",
+    "payoff": "drop",
+    "prop": "🍝",
+    "leo_line": "Now it is."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_play",
+  "angle": "leo_stage",
+  "hook": "he joined the school play. he takes everything literally",
+  "caption": "Leo's first and last school play 🎭",
+  "ask": "what role should Leo play next?",
+  "end_line": "The tree got the best reviews.",
+  "gags": [
+   {
+    "phrase": "know your lines",
+    "speaker": "teacher",
+    "scene": "class",
+    "setup_line": "Leo, do you know your lines?",
+    "payoff": "hold",
+    "prop": "📏",
+    "leo_line": "Very straight."
+   },
+   {
+    "phrase": "act natural",
+    "speaker": "teacher",
+    "scene": "class",
+    "setup_line": "Relax. Just act natural.",
+    "payoff": "hold",
+    "prop": "🌳",
+    "leo_line": "I'm a tree."
+   },
+   {
+    "phrase": "steal the show",
+    "speaker": "maya",
+    "scene": "class",
+    "setup_line": "You could steal the show!",
+    "payoff": "hold",
+    "prop": "📺",
+    "leo_line": "Got it. Run."
+   },
+   {
+    "phrase": "take a bow",
+    "speaker": "teacher",
+    "scene": "class",
+    "setup_line": "They love you! Take a bow!",
+    "payoff": "hold",
+    "prop": "🎀",
+    "leo_line": "Thanks. Pretty."
+   }
+  ],
+  "made_by": "claude"
  }
 ]

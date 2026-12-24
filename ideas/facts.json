@@ -869,5 +869,150 @@
    "https://computerhope.com/issues/ch000922.htm"
   ],
   "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_broccoli",
+  "angle": "everyday_myth",
+  "hook": "you've been eating flowers. it's called broccoli.",
+  "title1": "FLOWER BUDS",
+  "line1": "Look closely at broccoli. Those tiny green beads are flower buds.",
+  "props1": [
+   "🥦",
+   {
+    "big": "FLOWER BUDS"
+   }
+  ],
+  "react": "I've been eating a bouquet?",
+  "title2": "NOT OPEN YET",
+  "line2": "A broccoli head is a cluster of buds, picked before they open.",
+  "props2": [
+   "🥦",
+   {
+    "e": "🌼",
+    "mark": "no"
+   }
+  ],
+  "title3": "IF YOU WAIT",
+  "line3": "Leave it growing, and the buds open into yellow flowers.",
+  "props3": [
+   "🥦",
+   "⏳",
+   "🌼"
+  ],
+  "punch": "Next date, I bring broccoli.",
+  "caption_line": "broccoli is a bunch of flower buds 🥦",
+  "caption_detail": "The part of broccoli we eat is a cluster of immature flower buds. It is harvested while the buds are still green and tightly closed. If it is left to mature, the buds open into yellow flowers.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#broccoli",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://ipm.ucanr.edu/home-and-landscape/flowering-in-broccoli-heads/",
+   "https://hort.purdue.edu/plant-id-pal/Vegetables/broccoli.html",
+   "https://content.ces.ncsu.edu/basics-of-broccoli-production"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_pepper",
+  "angle": "everyday_myth",
+  "hook": "black pepper and white pepper are the same plant",
+  "title1": "SAME PLANT",
+  "line1": "Black pepper and white pepper come from the same plant.",
+  "props1": [
+   "🌿",
+   {
+    "big": "SAME PLANT"
+   }
+  ],
+  "react": "I own both of those!",
+  "title2": "BLACK PEPPER",
+  "line2": "For black pepper, the berries are picked unripe and dried. The skin turns dark and wrinkly.",
+  "props2": [
+   "🌿",
+   "☀️",
+   {
+    "big": "SKIN ON"
+   }
+  ],
+  "title3": "WHITE PEPPER",
+  "line3": "For white pepper, the berries are soaked and the skin comes off. The pale seed inside is what you get.",
+  "props3": [
+   "💧",
+   {
+    "big": "SKIN OFF"
+   }
+  ],
+  "punch": "It just took its jacket off.",
+  "caption_line": "black and white pepper come from the same plant 🌿",
+  "caption_detail": "Both come from Piper nigrum. Black peppercorns are the unripe berries, dried with the skin on until it goes dark and wrinkled. For white pepper, the berries are soaked so the skin can be removed, leaving the pale seed.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#cooking",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.mentalfloss.com/food/white-vs-black-pepper-difference",
+   "https://www.foodnetwork.com/how-to/packages/food-network-essentials/white-pepper-vs-black-pepper"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_ketchup",
+  "angle": "food_origin",
+  "hook": "ketchup didn't start with tomatoes. it was fish.",
+  "title1": "FISH SAUCE",
+  "line1": "Ketchup goes back to a sauce made from fermented fish.",
+  "props1": [
+   "🐟",
+   {
+    "e": "🍅",
+    "mark": "no"
+   }
+  ],
+  "react": "Fish? On my fries?",
+  "title2": "THEN MUSHROOMS",
+  "line2": "British cooks tried to copy it with mushrooms, walnuts and oysters.",
+  "props2": [
+   "🍄",
+   "🦪",
+   {
+    "big": "STILL NO TOMATO"
+   }
+  ],
+  "title3": "THEN TOMATOES",
+  "line3": "The first known tomato ketchup recipe came out in 1812.",
+  "props3": [
+   {
+    "e": "🍅",
+    "mark": "yes"
+   },
+   {
+    "big": "1812"
+   }
+  ],
+  "punch": "My fries need a minute.",
+  "caption_line": "ketchup started out as fish sauce 🐟",
+  "caption_detail": "The word ketchup is traced to a Hokkien Chinese name for a sauce made from fermented fish. British cooks later made versions with mushrooms, walnuts and oysters. The first published tomato ketchup recipe, by James Mease, appeared in 1812.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#ketchup",
+   "#history",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.history.com/articles/ketchup-surprising-ancient-history",
+   "https://www.nationalgeographic.com/culture/article/how-was-ketchup-invented"
+  ],
+  "music": "Fluffing_a_Duck"
  }
 ]
