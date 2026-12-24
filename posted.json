@@ -309,5 +309,17 @@
     "posted_at": "2026-12-23T21:03:45+0000",
     "permalink": "https://www.instagram.com/reel/DhTjHUBNseL/",
     "trial": false
+  },
+  {
+    "id": "c_20261221_lt_airport",
+    "file": "c_20261221_lt_airport.mp4",
+    "format": "leo_situation",
+    "activity": "leo_airport",
+    "ending": "punchline",
+    "hook": "my friend takes everything literally at the airport",
+    "media_id": "18142128655734922",
+    "posted_at": "2026-12-24T03:13:44+0000",
+    "permalink": "https://www.instagram.com/reel/DhUNem-giU9/",
+    "trial": false
   }
 ]
