@@ -287,5 +287,17 @@
   "duration": 22.0,
   "made_by": "local-ai",
   "fact_id": "fx_keybumps"
+ },
+ {
+  "id": "ai_20261224_1530",
+  "file": "ai_20261224_1530.mp4",
+  "format": "daily_fact",
+  "activity": "food_origin",
+  "ending": "follow",
+  "hook": "ketchup didn't start with tomatoes. it was fish.",
+  "caption": "ketchup started out as fish sauce 🐟\n\nThe word ketchup is traced to a Hokkien Chinese name for a sauce made from fermented fish. British cooks later made versions with mushrooms, walnuts and oysters. The first published tomato ketchup recipe, by James Mease, appeared in 1812.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #food #ketchup #history #animation",
+  "duration": 19.8,
+  "made_by": "local-ai",
+  "fact_id": "fx_ketchup"
  }
 ]
