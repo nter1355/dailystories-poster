@@ -398,5 +398,17 @@
   "duration": 20.7,
   "made_by": "local-ai",
   "idea_id": "lt_roadtrip"
+ },
+ {
+  "id": "ai_20261224_1428",
+  "file": "ai_20261224_1428.mp4",
+  "format": "leo_situation",
+  "activity": "leo_situation",
+  "ending": "cliffhanger",
+  "hook": "he watched my dog. he takes everything literally",
+  "caption": "the dog has questions about Leo 🐶\n\nwhich pet should Leo watch next?\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
+  "duration": 25.3,
+  "made_by": "local-ai",
+  "idea_id": "lt_dogsitter"
  }
 ]
