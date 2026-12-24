@@ -275,5 +275,17 @@
   "duration": 19.5,
   "made_by": "local-ai",
   "fact_id": "fx_whitechoc"
+ },
+ {
+  "id": "ai_20261223_2143",
+  "file": "ai_20261223_2143.mp4",
+  "format": "daily_fact",
+  "activity": "hidden_purpose",
+  "ending": "follow",
+  "hook": "two keys on your keyboard have secret bumps",
+  "caption": "the F and J keys have bumps for a reason ⌨️\n\nThe small bumps on F and J help touch typists find the home row by feel, so they can type without looking at the keyboard. On keyboards with a number pad, the 5 key has a bump for the same reason.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #keyboard #typing #science #animation",
+  "duration": 22.0,
+  "made_by": "local-ai",
+  "fact_id": "fx_keybumps"
  }
 ]
