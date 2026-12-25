@@ -1053,5 +1053,194 @@
    }
   ],
   "made_by": "claude"
+ },
+ {
+  "id": "lt_babysit",
+  "angle": "leo_home",
+  "hook": "my mom let him babysit. he takes everything literally",
+  "caption": "Leo babysat for one hour 💀",
+  "ask": "what should Leo watch next?",
+  "end_line": "The baby is in charge now.",
+  "gags": [
+   {
+    "phrase": "rock the baby",
+    "speaker": "mom",
+    "scene": "bedroom",
+    "setup_line": "He's sleepy. Just rock the baby.",
+    "payoff": "hold",
+    "prop": "🎸",
+    "leo_line": "He loves rock."
+   },
+   {
+    "phrase": "change the baby",
+    "speaker": "mom",
+    "scene": "bedroom",
+    "setup_line": "Uh oh. Can you change the baby?",
+    "payoff": "hold",
+    "prop": "🐶",
+    "leo_line": "Changed him."
+   },
+   {
+    "phrase": "keep an eye on him",
+    "speaker": "mom",
+    "scene": "bedroom",
+    "setup_line": "I'll be right back. Keep an eye on him!",
+    "payoff": "hold",
+    "prop": "👁️",
+    "leo_line": "It's on him."
+   },
+   {
+    "phrase": "put the baby down",
+    "speaker": "mom",
+    "scene": "bedroom",
+    "setup_line": "Okay Leo, put the baby down.",
+    "payoff": "say",
+    "prop": "",
+    "leo_line": "Nice hair, baby."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_fixit",
+  "angle": "leo_home",
+  "hook": "my mom let him fix the house. he takes everything literally",
+  "caption": "Leo is not a handyman 🔧",
+  "ask": "what should Leo fix next?",
+  "end_line": "They called a real plumber.",
+  "gags": [
+   {
+    "phrase": "we have a leak",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Leo! We have a leak!",
+    "payoff": "hold",
+    "prop": "🥬",
+    "leo_line": "It's a leek."
+   },
+   {
+    "phrase": "a fresh coat",
+    "speaker": "mom",
+    "scene": "bedroom",
+    "setup_line": "This wall needs a fresh coat.",
+    "payoff": "hold",
+    "prop": "🧥",
+    "leo_line": "Looks warm."
+   },
+   {
+    "phrase": "turn on the tap",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Okay, now turn on the tap.",
+    "payoff": "action",
+    "prop": "",
+    "leo_line": "Tap, tap, tap.",
+    "action": "dance"
+   },
+   {
+    "phrase": "the sink is running",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Leo! The sink is still running!",
+    "payoff": "hold",
+    "prop": "👟",
+    "leo_line": "He needs shoes."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_office",
+  "angle": "leo_work",
+  "hook": "he got an office job. he takes everything literally",
+  "caption": "Leo's first day at the office 💀",
+  "ask": "what job should Leo try next?",
+  "end_line": "Leo works from home now. No job.",
+  "gags": [
+   {
+    "phrase": "take a seat",
+    "speaker": "boss",
+    "scene": "cafe",
+    "setup_line": "Welcome, Leo! Take a seat.",
+    "payoff": "hold",
+    "prop": "🪑",
+    "leo_line": "Thanks. It's mine now."
+   },
+   {
+    "phrase": "break the ice",
+    "speaker": "boss",
+    "scene": "cafe",
+    "setup_line": "New team! Let's break the ice.",
+    "payoff": "smash",
+    "prop": "🧊",
+    "leo_line": "Broke it."
+   },
+   {
+    "phrase": "think outside the box",
+    "speaker": "boss",
+    "scene": "cafe",
+    "setup_line": "We need to think outside the box.",
+    "payoff": "hold",
+    "prop": "📦",
+    "leo_line": "I'm outside it."
+   },
+   {
+    "phrase": "get the ball rolling",
+    "speaker": "boss",
+    "scene": "cafe",
+    "setup_line": "Great. Let's get the ball rolling!",
+    "payoff": "spin",
+    "prop": "⚽",
+    "leo_line": "It's rolling."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_movie",
+  "angle": "leo_movie",
+  "hook": "we put him in a movie. he takes everything literally",
+  "caption": "Leo was in a movie for four seconds 🎬",
+  "ask": "what movie should Leo be in?",
+  "end_line": "Leo was cut from the movie.",
+  "gags": [
+   {
+    "phrase": "break a leg",
+    "speaker": "maya",
+    "scene": "park",
+    "setup_line": "Big scene, Leo. Break a leg!",
+    "payoff": "smash",
+    "prop": "🍗",
+    "leo_line": "Broke it."
+   },
+   {
+    "phrase": "take five",
+    "speaker": "maya",
+    "scene": "park",
+    "setup_line": "Okay everyone, take five!",
+    "payoff": "hold",
+    "prop": "🖐️",
+    "leo_line": "Took five."
+   },
+   {
+    "phrase": "roll the camera",
+    "speaker": "maya",
+    "scene": "park",
+    "setup_line": "Quiet, please. Roll the camera!",
+    "payoff": "spin",
+    "prop": "🎥",
+    "leo_line": "Rolling it."
+   },
+   {
+    "phrase": "that's a wrap",
+    "speaker": "maya",
+    "scene": "park",
+    "setup_line": "And that's a wrap!",
+    "payoff": "hold",
+    "prop": "🌯",
+    "leo_line": "Can I eat it?"
+   }
+  ],
+  "made_by": "claude"
  }
 ]

@@ -1014,5 +1014,196 @@
    "https://www.nationalgeographic.com/culture/article/how-was-ketchup-invented"
   ],
   "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_avocado",
+  "angle": "everyday_myth",
+  "hook": "avocados are berries. cherries aren't.",
+  "title1": "BERRY OR NOT?",
+  "line1": "An avocado is a berry. A cherry is not.",
+  "props1": [
+   {
+    "e": "🥑",
+    "mark": "yes"
+   },
+   {
+    "e": "🍒",
+    "mark": "no"
+   }
+  ],
+  "react": "The avocado is the berry?",
+  "title2": "CHERRIES",
+  "line2": "A cherry has a hard stone around its seed. That makes it a stone fruit, like a peach.",
+  "props2": [
+   "🍒",
+   {
+    "big": "STONE FRUIT"
+   }
+  ],
+  "title3": "AVOCADOS",
+  "line3": "An avocado has one big seed, but no hard stone around it. So scientists call it a berry.",
+  "props3": [
+   "🥑",
+   {
+    "big": "1 SEED BERRY"
+   }
+  ],
+  "punch": "Guacamole is berry dip.",
+  "caption_line": "avocados are berries. cherries aren't. 🥑",
+  "caption_detail": "In botany, stone fruits (drupes) such as cherries and peaches have a hard, stony layer around the seed. An avocado's inner layer is thin and soft, so it is classed as a berry with a single seed.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#avocado",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://avocado.ucr.edu/what-kind-fruit-avocado",
+   "https://www.canr.msu.edu/news/plant-science-at-the-dinner-table-avocados",
+   "https://open.lib.umn.edu/horticulture/chapter/8-1-fruit-morphology/"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_strawberryseeds",
+  "angle": "everyday_myth",
+  "hook": "the seeds on a strawberry aren't seeds. they're fruits.",
+  "title1": "NOT SEEDS",
+  "line1": "Those little dots on a strawberry are not seeds. Each one is a fruit.",
+  "props1": [
+   "🍓",
+   {
+    "big": "NOT SEEDS"
+   }
+  ],
+  "react": "Then where are the seeds?",
+  "title2": "INSIDE THE DOTS",
+  "line2": "Every dot is its own tiny fruit, with a seed inside it.",
+  "props2": [
+   "🍓",
+   "🔍",
+   {
+    "big": "SEED INSIDE"
+   }
+  ],
+  "title3": "COUNT THEM",
+  "line3": "An average strawberry has about two hundred of them.",
+  "props3": [
+   "🍓",
+   {
+    "big": "ABOUT 200"
+   }
+  ],
+  "punch": "I just ate two hundred fruits.",
+  "caption_line": "the dots on a strawberry are the real fruits 🍓",
+  "caption_detail": "The dots are called achenes. Each one is a separate fruit with its own seed inside, and an average strawberry has about 200. The juicy red part is a swollen piece of the flower called the receptacle.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#strawberry",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.livescience.com/planet-earth/plants/why-do-strawberries-have-seeds-on-the-outside",
+   "https://www.canr.msu.edu/news/strawberries_and_the_science_behind_them"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_pineapple",
+  "angle": "everyday_myth",
+  "hook": "a pineapple isn't one fruit. it's a whole bunch.",
+  "title1": "NOT ONE FRUIT",
+  "line1": "A pineapple is not one fruit. It's a bunch of fruits stuck together.",
+  "props1": [
+   "🍍",
+   {
+    "big": "NOT ONE FRUIT"
+   }
+  ],
+  "react": "It looks like one!",
+  "title2": "LOTS OF FLOWERS",
+  "line2": "It starts as a cluster of flowers. Each flower makes its own little fruit.",
+  "props2": [
+   "🌸",
+   "🌸",
+   "🌸"
+  ],
+  "title3": "LOOK AT THE SKIN",
+  "line3": "Then they all grow together. Each diamond shape on the outside was one flower.",
+  "props3": [
+   "🍍",
+   {
+    "big": "1 = 1 FLOWER"
+   }
+  ],
+  "punch": "It's a group hug with a haircut.",
+  "caption_line": "one pineapple is a whole bunch of fruits 🍍",
+  "caption_detail": "A pineapple is what botanists call a multiple fruit. A cluster of flowers each makes its own small fruit, and they join into one big one. Each diamond-shaped section on the outside came from a single flower.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#pineapple",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.life.illinois.edu/help/digitalflowers/Fruits/48.htm",
+   "https://open.lib.umn.edu/horticulture/chapter/8-1-fruit-morphology/",
+   "https://www.yahoo.com/lifestyle/apparently-one-pineapple-not-single-221532857.html"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_cucumbermilk",
+  "angle": "comparison",
+  "hook": "a cucumber has more water in it than milk",
+  "title1": "WHICH IS WETTER?",
+  "line1": "A cucumber is more watery than milk.",
+  "props1": [
+   "🥒",
+   {
+    "big": "BEATS MILK"
+   }
+  ],
+  "react": "But milk is a drink!",
+  "title2": "MILK",
+  "line2": "Cow's milk is about eighty-seven percent water. The rest is things like fat, protein and sugar.",
+  "props2": [
+   "🥛",
+   {
+    "big": "87% WATER"
+   }
+  ],
+  "title3": "CUCUMBER",
+  "line3": "A cucumber is about ninety-six percent water. It just holds its shape.",
+  "props3": [
+   "🥒",
+   {
+    "big": "96% WATER"
+   }
+  ],
+  "punch": "So a cucumber is a crunchy drink.",
+  "caption_line": "a cucumber is more watery than milk 🥒",
+  "caption_detail": "By percentage, cucumbers are about 96% water, while cow's milk is about 87% water. The rest of milk is mostly milk sugar, fat, protein and minerals.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#cucumber",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://health.clevelandclinic.org/hydrating-foods",
+   "https://books.lib.uoguelph.ca/dairyscienceandtechnologyebook/chapter/composition-and-structure-overview/",
+   "https://dairyprocessinghandbook.tetrapak.com/chapter/chemistry-milk"
+  ],
+  "music": "Investigations"
  }
 ]

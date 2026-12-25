@@ -7,21 +7,22 @@ less-tried one the rest. Add ideas here; never delete used ones. Run `tools/repo
 
 ## Findings (update these when the numbers change; small samples, so treat as bets)
 
-2026-12-23 (views at 24 h or more unless noted)
-- @the.moar.u.know: everyday_myth is still the best-supported bet, but on two videos: bananas 2,063 views, 8 saves, 31% swiped away
-  in 3 s; peanuts 848 at 49 h, 38%. "lightning is hotter than the sun?" 1,195, 44%. The other twelve past 24 h: 267 to 412 views,
-  48 to 60% swiped away. Too young: watermelons 338 at 7 h (46%), pencil 141 at 1 h (46%); both swiped more than bananas did.
-  Bet: an everyday thing the viewer eats or owns + a flat claim that they had it wrong. Not space, history or animal trivia.
-- school_myth (tongue) finished normal: 340 at 31 h, 58% swiped away. "Your teacher was wrong" did not carry it (one video).
-- On this page the videos with the fewest early swipes also got the most views. On Leo they don't line up (cook: 41%, 697 views;
-  pt. 8: 29%, 158 views).
-- Saves and shares are too few to steer by: bananas has 8 of the saves on that page, no other video has any.
-- @dailystories1355: first one 1,890 views, "my mom let him cook" 697 at 27 h (602 of them in the first 3 h), "...at work" 264 at 33 h.
-  Parts 2 to 11 and "...on a date": 127 to 201. Dropping the part number did not fix it alone.
-- Bet, one video so far: hooks that tell a small story (who + what he was allowed to do) beat "my friend takes everything literally
-  <place>". Too young: "...at school" 124 at 9 h, "...at the airport" 226 at 3 h. Next story hooks: lt_sleepover (queued), then
-  lt_dinner, lt_groceries, lt_chores, lt_dogsitter, lt_camping.
-- Tests not posted yet: leo_questions, leo_music, leo_idioms, leo_stage, hidden_purpose, kitchen_science, food_origin.
+2026-12-24 (views at 24 h or more unless noted)
+- @the.moar.u.know: the winner is narrower than everyday_myth. It is a food you know put in the wrong plant group, said flatly in the
+  hook: bananas 2,063 views (31% swiped away in 3 s), watermelons 1,415 at 31 h (39%), peanuts 858 (38%). Three videos, all well
+  above the page's normal of about 340.
+- everyday_myth alone does not carry it: pencil got 280 at 25 h with 69% swiped away, the worst on the page. Too young: baby
+  carrots 264 at 7 h (54%). So keep to foods, and say the surprise in the hook.
+- Best outside food: "lightning is hotter than the sun?" 1,199, 44%. The other comparisons got 317 to 349, so it may be a one-off.
+- Space, history, animals, trivia and school_myth (tongue, 347): 267 to 412 views, 49 to 61% swiped away.
+- On this page few early swipes and many views go together. On Leo they don't (cook: 41%, 697 views; pt. 8: 29%, 158 views).
+- Saves and shares are too few to steer by: bananas has all 8 saves on that page.
+- @dailystories1355: first one 1,890 views. Since then the best is "my mom let him cook" 697 (one video), then airport 336 at 27 h,
+  work 264. Date 155, school 126. Parts 2 to 11: 127 to 201. Too young: gym 284 at 3 h, christmas 126 at 10 h.
+- Corrected: place hooks are not all weak. Airport and work beat every numbered part, date and school did not. Story hooks still
+  rest on one video (cook). Next checks: lt_sleepover and lt_chores (leo_home), lt_dogsitter, all queued.
+- Christmas shows 88 s average watch time, longer than any normal value here. Treat it as a stats glitch.
+- Tests not posted yet: leo_party, leo_questions, leo_music, leo_idioms, leo_stage, leo_movie, hidden_purpose, kitchen_science, food_origin.
 
 ## Leo ideas (leo_themes.json)
 Hook under 60 characters: "my friend takes everything literally <somewhere>" or a small story ("my mom let him cook. he takes..."). 3 or 4 gags. A gag = a normal phrase that
