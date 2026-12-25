@@ -311,5 +311,17 @@
   "duration": 18.0,
   "made_by": "local-ai",
   "fact_id": "fx_cashew"
+ },
+ {
+  "id": "ai_20261225_1543",
+  "file": "ai_20261225_1543.mp4",
+  "format": "daily_fact",
+  "activity": "everyday_myth",
+  "ending": "follow",
+  "hook": "coffee beans aren't beans",
+  "caption": "coffee beans aren't beans. they're seeds. ☕\n\nWhat we call a coffee bean is the seed of a small fruit called a coffee cherry, which usually turns bright red when it's ripe. There are typically two seeds inside each one.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #coffee #food #science #animation",
+  "duration": 17.6,
+  "made_by": "local-ai",
+  "fact_id": "fx_coffee"
  }
 ]
