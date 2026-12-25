@@ -299,5 +299,17 @@
   "duration": 19.8,
   "made_by": "local-ai",
   "fact_id": "fx_ketchup"
+ },
+ {
+  "id": "ai_20261224_2210",
+  "file": "ai_20261224_2210.mp4",
+  "format": "daily_fact",
+  "activity": "everyday_myth",
+  "ending": "follow",
+  "hook": "cashews don't grow the way you think",
+  "caption": "cashews hang off the bottom of a fruit 🌳\n\nEach cashew grows in a C-shaped shell attached to the bottom of a cashew apple, which is a 'false fruit' made from a swollen stalk. (Plant science only: cashew allergies are still very real.)\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #food #snacks #science #animation",
+  "duration": 18.0,
+  "made_by": "local-ai",
+  "fact_id": "fx_cashew"
  }
 ]
