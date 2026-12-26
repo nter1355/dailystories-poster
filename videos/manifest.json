@@ -434,5 +434,17 @@
   "duration": 25.6,
   "made_by": "local-ai",
   "idea_id": "lt_groceries"
+ },
+ {
+  "id": "ai_20261225_2033",
+  "file": "ai_20261225_2033.mp4",
+  "format": "leo_situation",
+  "activity": "leo_music",
+  "ending": "cliffhanger",
+  "hook": "he joined our band. he takes everything literally",
+  "caption": "Leo's first and last band practice 🎸\n\nwhat instrument should Leo play?\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
+  "duration": 26.5,
+  "made_by": "local-ai",
+  "idea_id": "lt_band"
  }
 ]
