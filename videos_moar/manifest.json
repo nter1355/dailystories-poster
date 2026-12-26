@@ -323,5 +323,17 @@
   "duration": 17.6,
   "made_by": "local-ai",
   "fact_id": "fx_coffee"
+ },
+ {
+  "id": "ai_20261225_2150",
+  "file": "ai_20261225_2150.mp4",
+  "format": "daily_fact",
+  "activity": "comparison",
+  "ending": "follow",
+  "hook": "a cucumber has more water in it than milk",
+  "caption": "a cucumber is more watery than milk 🥒\n\nBy percentage, cucumbers are about 96% water, while cow's milk is about 87% water. The rest of milk is mostly milk sugar, fat, protein and minerals.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #food #cucumber #science #animation",
+  "duration": 21.0,
+  "made_by": "local-ai",
+  "fact_id": "fx_cucumbermilk"
  }
 ]
