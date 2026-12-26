@@ -1205,5 +1205,148 @@
    "https://dairyprocessinghandbook.tetrapak.com/chapter/chemistry-milk"
   ],
   "music": "Investigations"
+ },
+ {
+  "id": "fx_potato",
+  "angle": "everyday_myth",
+  "hook": "potatoes aren't roots. carrots are.",
+  "title1": "NOT A ROOT",
+  "line1": "Potatoes are not roots. But carrots are.",
+  "props1": [
+   {
+    "e": "🥔",
+    "mark": "no"
+   },
+   {
+    "e": "🥕",
+    "mark": "yes"
+   }
+  ],
+  "react": "They both grow underground!",
+  "title2": "IT'S A STEM",
+  "line2": "A potato is a swollen underground stem. It's called a tuber.",
+  "props2": [
+   "🥔",
+   {
+    "big": "STEM"
+   }
+  ],
+  "title3": "LOOK AT THE EYES",
+  "line3": "Those little eyes are buds. Each one can grow into a new plant.",
+  "props3": [
+   "🥔",
+   "👀",
+   "🌱"
+  ],
+  "punch": "So yes, your fries used to have eyes.",
+  "caption_line": "a potato is a stem, not a root 🥔",
+  "caption_detail": "A potato is a tuber, which is a thickened underground stem. The eyes are buds that can grow into new plants. A carrot is a true root, called a taproot.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#potato",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://extension.psu.edu/edible-roots-stems-and-bulbs",
+   "https://extension.uconn.edu/?p=4287",
+   "https://uaex.uada.edu/yard-garden/resource-library/plant-week/tubers-12-13-2019.aspx",
+   "https://employees.csbsju.edu/ssaupe/biol106/lectures/veggie_structures_new.htm"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_buckwheat",
+  "angle": "everyday_myth",
+  "hook": "buckwheat isn't wheat. it's related to rhubarb.",
+  "title1": "NOT WHEAT",
+  "line1": "Buckwheat is not wheat. It's not even related to wheat.",
+  "props1": [
+   {
+    "e": "🌾",
+    "mark": "no"
+   },
+   {
+    "big": "NOT WHEAT"
+   }
+  ],
+  "react": "It's in the name!",
+  "title2": "MEET THE FAMILY",
+  "line2": "Its real relative is rhubarb. Yes, the pie one.",
+  "props2": [
+   "🥧",
+   {
+    "big": "RHUBARB"
+   }
+  ],
+  "title3": "IT'S A SEED",
+  "line3": "The part we eat is a seed. People grind it into flour for soba noodles.",
+  "props3": [
+   "🌱",
+   "🍜"
+  ],
+  "punch": "Worst name tag ever.",
+  "caption_line": "buckwheat has no wheat in its family 🌾",
+  "caption_detail": "Buckwheat is the seed of a flowering plant related to rhubarb and sorrel, not to wheat. Its flour is commonly used to make Japanese soba noodles. Some soba also has wheat flour mixed in.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#buckwheat",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.ebsco.com/research-starters/nutrition-and-dietetics/buckwheat",
+   "https://www.thekitchn.com/good-grains-what-is-buckwheat-65773",
+   "https://www.yahoo.com/health/did-you-know-that-buckwheat-isnt-actually-wheat-107329779058.html"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_tittle",
+  "angle": "word_names",
+  "hook": "the dot on the letter i has its own name",
+  "title1": "IT HAS A NAME",
+  "line1": "The little dot on top of the letter i has a name.",
+  "props1": [
+   {
+    "big": "i"
+   },
+   "❓"
+  ],
+  "react": "It's just a dot!",
+  "title2": "THE TITTLE",
+  "line2": "It's called a tittle. The dot on the letter j is one too.",
+  "props2": [
+   {
+    "big": "i  j"
+   },
+   "👆"
+  ],
+  "title3": "WHY IT'S THERE",
+  "line3": "It first showed up in Latin handwriting in the eleventh century. It helped people tell crowded letters apart.",
+  "props3": [
+   "📜",
+   "✍️"
+  ],
+  "punch": "Tiny dot. Fancy name.",
+  "caption_line": "the dot over an i is called a tittle ✍️",
+  "caption_detail": "The dot over a lowercase i or j is called a tittle. The word comes from the Latin titulus. It first appeared in Latin manuscripts in the 11th century, to help set i apart from the letters next to it.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#words",
+   "#english",
+   "#language",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.merriam-webster.com/dictionary/tittle",
+   "https://www.dictionary.com/e/tittle/"
+  ],
+  "music": "Investigations"
  }
 ]

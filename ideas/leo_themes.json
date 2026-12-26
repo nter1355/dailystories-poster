@@ -1242,5 +1242,100 @@
    }
   ],
   "made_by": "claude"
+ },
+ {
+  "id": "lt_plane",
+  "angle": "leo_airport",
+  "hook": "he finally got on a plane. he takes everything literally",
+  "caption": "Leo's first flight is also his last ✈️",
+  "ask": "where should Leo fly next?",
+  "end_line": "Leo is walking home.",
+  "gags": [
+   {
+    "phrase": "airplane mode",
+    "speaker": "agent",
+    "scene": "airport",
+    "setup_line": "Sir, put your phone in airplane mode.",
+    "payoff": "fly",
+    "prop": "📱",
+    "leo_line": "It's flying."
+   },
+   {
+    "phrase": "put your bag overhead",
+    "speaker": "agent",
+    "scene": "airport",
+    "setup_line": "Please put your bag overhead.",
+    "payoff": "hold",
+    "prop": "🧳",
+    "leo_line": "It's over my head."
+   },
+   {
+    "phrase": "chicken or pasta",
+    "speaker": "agent",
+    "scene": "airport",
+    "setup_line": "For dinner, chicken or pasta?",
+    "payoff": "hold",
+    "prop": "🐔",
+    "leo_line": "Hi, chicken."
+   },
+   {
+    "phrase": "sit tight",
+    "speaker": "agent",
+    "scene": "airport",
+    "setup_line": "We're delayed. Just sit tight.",
+    "payoff": "action",
+    "prop": "",
+    "leo_line": "This is tight.",
+    "action": "sit"
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_yoga",
+  "angle": "leo_gym",
+  "hook": "we took him to yoga. he takes everything literally",
+  "caption": "Leo was the least relaxed person at yoga 🧘",
+  "ask": "what class should Leo try next?",
+  "end_line": "Yoga is cancelled now.",
+  "gags": [
+   {
+    "phrase": "hold a plank",
+    "speaker": "coach",
+    "scene": "gym",
+    "setup_line": "Let's start. Hold a plank!",
+    "payoff": "hold",
+    "prop": "🪵",
+    "leo_line": "Holding it."
+   },
+   {
+    "phrase": "downward dog",
+    "speaker": "coach",
+    "scene": "gym",
+    "setup_line": "Good. Now, downward dog.",
+    "payoff": "drop",
+    "prop": "🐶",
+    "leo_line": "He's down."
+   },
+   {
+    "phrase": "find your balance",
+    "speaker": "coach",
+    "scene": "gym",
+    "setup_line": "Slowly. Find your balance.",
+    "payoff": "hold",
+    "prop": "💵",
+    "leo_line": "It's five dollars."
+   },
+   {
+    "phrase": "clear your mind",
+    "speaker": "coach",
+    "scene": "gym",
+    "setup_line": "Relax, Leo. Clear your mind.",
+    "payoff": "say",
+    "prop": "",
+    "leo_line": "Who is Leo?"
+   }
+  ],
+  "made_by": "claude"
  }
 ]
