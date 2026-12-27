@@ -347,5 +347,17 @@
   "duration": 23.2,
   "made_by": "local-ai",
   "fact_id": "fx_yam"
+ },
+ {
+  "id": "ai_20261226_2134",
+  "file": "ai_20261226_2134.mp4",
+  "format": "daily_fact",
+  "activity": "everyday_myth",
+  "ending": "follow",
+  "hook": "brown eggs start out white",
+  "caption": "brown eggs start out white 🥚\n\nChicken eggshells are made of calcium carbonate, which is white. Hens of some breeds add brown pigment late in the process, and it stays on the outer surface, so the inside of most brown shells is still white.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #food #eggs #science #animation",
+  "duration": 19.4,
+  "made_by": "local-ai",
+  "fact_id": "fx_browneggs"
  }
 ]
