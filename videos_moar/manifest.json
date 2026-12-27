@@ -359,5 +359,17 @@
   "duration": 19.4,
   "made_by": "local-ai",
   "fact_id": "fx_browneggs"
+ },
+ {
+  "id": "ai_20261227_1537",
+  "file": "ai_20261227_1537.mp4",
+  "format": "daily_fact",
+  "activity": "word_names",
+  "ending": "follow",
+  "hook": "the dot on the letter i has its own name",
+  "caption": "the dot over an i is called a tittle ✍️\n\nThe dot over a lowercase i or j is called a tittle. The word comes from the Latin titulus. It first appeared in Latin manuscripts in the 11th century, to help set i apart from the letters next to it.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #words #english #language #animation",
+  "duration": 20.4,
+  "made_by": "local-ai",
+  "fact_id": "fx_tittle"
  }
 ]
