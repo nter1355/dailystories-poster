@@ -335,5 +335,17 @@
   "duration": 21.0,
   "made_by": "local-ai",
   "fact_id": "fx_cucumbermilk"
+ },
+ {
+  "id": "ai_20261226_2117",
+  "file": "ai_20261226_2117.mp4",
+  "format": "daily_fact",
+  "activity": "everyday_myth",
+  "ending": "follow",
+  "hook": "that's not a yam. it's a sweet potato.",
+  "caption": "most yams in U.S. stores are sweet potatoes 🍠\n\nSweet potatoes belong to the morning glory family (Convolvulaceae). True yams belong to a different family (Dioscoreaceae) and are hard to find in U.S. grocery stores. Many orange sweet potatoes are labeled as yams anyway.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #food #sweetpotato #science #animation",
+  "duration": 23.2,
+  "made_by": "local-ai",
+  "fact_id": "fx_yam"
  }
 ]
