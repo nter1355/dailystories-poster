@@ -1348,5 +1348,55 @@
    "https://www.dictionary.com/e/tittle/"
   ],
   "music": "Investigations"
+ },
+ {
+  "id": "fx_eggplant",
+  "angle": "everyday_myth",
+  "hook": "eggplants are berries. blackberries aren't.",
+  "title1": "BERRY OR NOT?",
+  "line1": "An eggplant is a berry. A blackberry is not.",
+  "props1": [
+   {
+    "big": "EGGPLANT"
+   },
+   "✅"
+  ],
+  "react": "Berry is in its name!",
+  "title2": "BLACKBERRIES",
+  "line2": "A blackberry is a cluster of tiny fruits. Each little bead is its own fruit, with a seed inside.",
+  "props2": [
+   "🔍",
+   {
+    "big": "TINY FRUITS"
+   }
+  ],
+  "title3": "TRUE BERRIES",
+  "line3": "A true berry grows from one flower with a single ovary. Eggplants do that. So do tomatoes.",
+  "props3": [
+   "🌸",
+   "➡️",
+   {
+    "e": "🍅",
+    "mark": "yes"
+   }
+  ],
+  "punch": "Eggplant jam, anyone?",
+  "caption_line": "eggplants are berries. blackberries aren't.",
+  "caption_detail": "In botany, a true berry develops from one flower with a single ovary, like an eggplant or a tomato. A blackberry comes from a flower with many ovaries, so it is an aggregate fruit: a cluster of tiny fruits called drupelets, each with its own seed.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#eggplant",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://ucanr.edu/blog/napa-master-gardener-column/article/what-makes-berry-berry",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:820053-1/general-information",
+   "https://www.lsop.colostate.edu/?p=4277",
+   "https://fieldreport.caes.uga.edu/news/when-is-a-vegetable-really-a-fruit/"
+  ],
+  "music": "Investigations"
  }
 ]

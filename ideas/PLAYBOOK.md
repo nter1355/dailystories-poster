@@ -7,23 +7,27 @@ less-tried one the rest. Add ideas here; never delete used ones. Run `tools/repo
 
 ## Findings (update these when the numbers change; small samples, so treat as bets)
 
-2026-12-25 (views at 24 h or more unless noted)
-- @the.moar.u.know: the winner is narrower than everyday_myth. It is a food you know put in the wrong plant group, said flatly in the
-  hook: bananas 2,064 views (31% swiped away in 3 s), watermelons 1,471 at 55 h (39%), peanuts 859 (38%). Three videos, all well
-  above the page's normal of about 340.
-- Being about food is not enough: baby carrots got 291 at 31 h (58% swiped away). Its hook ("baby carrots aren't baby carrots") never
-  says what they are. Pencil 286 (68%, the worst on the page). So name the surprise in the hook: "X isn't A. Y is." One video each.
-- Best outside food: "lightning is hotter than the sun?" 1,199, 44%. The other comparisons got 321 to 351, so it may be a one-off.
-- Space, history, animals, trivia and school_myth: 269 to 412 views, 49 to 61% swiped away. Butterflies 348 at 25 h fits that.
-- On this page few early swipes and many views go together. On Leo they don't (cook: 41%, 697 views; pt. 8: 29%, 158 views).
+2026-12-26 (views at 24 h or more unless noted)
+- @the.moar.u.know: the winner is one hook shape: two foods you know, sorted into the opposite plant groups, said flatly ("X are
+  berries. Y aren't."). Bananas 2,064 views (31% swiped away in 3 s), watermelons 1,471 (39%), peanuts 861 (38%). Three videos,
+  all well above the page's normal of about 340.
+- Corrected: food plus a hook that names the surprise is not enough. "that's not wasabi. it's horseradish." does both and got 328
+  at 25 h (59% swiped away). Baby carrots 299 (59%), pencil 291 (68%). So prefer two foods and a plant group over "X is really Y".
+- The everyday_myth tag mixes those two groups, so its score hides the difference. Judge by hook shape as well as by tag.
+- Best outside food: "lightning is hotter than the sun?" 1,199, 44%. The other comparisons got 322 to 351, so it may be a one-off.
+- Space, history, animals, trivia and school_myth: 269 to 412 views, 49 to 61% swiped away. Hidden purpose (jeans pocket): 241
+  at 31 h, the lowest settled video there. One video.
+- On this page few early swipes and many views go together. On Leo they don't (cook: 41%, 698 views; pt. 8: 30%, 159 views).
 - Saves and shares are too few to steer by: bananas has all 8 saves on that page.
-- @dailystories1355: first one 1,890 views. Since then the best is "my mom let him cook" 697 (one video), then airport 357, gym 326
-  at 27 h, work 264. Date 155, school 126, christmas 126 at 33 h. Parts 2 to 11: 127 to 201.
-- Place hooks are mixed: airport, gym and work (jobs or staff giving Leo orders) beat every numbered part; date, school and
-  christmas did not. One video each. Story hooks still rest on cook alone.
-- Too young to judge: sleepover 172 at 9 h (story hook), birthday 182 at 3 h, jeans pocket 216 at 7 h, wasabi 224 at 1 h.
-- Christmas shows 88 s average watch time, longer than any normal value here. Treat it as a stats glitch.
-- Tests not posted yet: leo_questions, leo_music, leo_idioms, leo_stage, leo_movie, kitchen_science, food_origin, word_names.
+- @dailystories1355: first one 1,891 views. Since then the best is "my mom let him cook" 698 (one video), then airport 357, gym 327,
+  work 265. Birthday 190 at 27 h, date 156, school 128, christmas 127. Parts 2 to 11: 128 to 202.
+- Story hooks are not a proven winner: the second one, sleepover, got 174 at 33 h against 698 for cook.
+- Place hooks are mixed: airport, gym and work (jobs or staff giving Leo orders) beat every numbered part; birthday, date, school
+  and christmas did not. One video each. Keep some staff-gives-orders places in the unused list next to the story hooks.
+- leo_situation scores 6.0 only because of the very first video. Don't trust it until soccer, road trip and the others settle.
+- Too young to judge: new year's 134 at 9 h, soccer 172 at 3 h, green peppers 292 at 7 h, boiling water 201 at 1 h.
+- Christmas shows 87 s average watch time, longer than any normal value here. Treat it as a stats glitch.
+- Tests not posted yet: leo_questions, leo_music, leo_idioms, leo_stage, leo_movie, leo_restaurant, food_origin, word_names.
 
 ## Leo ideas (leo_themes.json)
 Hook under 60 characters: "my friend takes everything literally <somewhere>" or a small story ("my mom let him cook. he takes..."). 3 or 4 gags. A gag = a normal phrase that

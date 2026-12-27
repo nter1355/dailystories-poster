@@ -1337,5 +1337,99 @@
    }
   ],
   "made_by": "claude"
+ },
+ {
+  "id": "lt_hotel",
+  "angle": "leo_airport",
+  "hook": "my friend takes everything literally at a hotel",
+  "caption": "Leo stayed at a hotel for one night 🏨",
+  "ask": "where should Leo stay next?",
+  "end_line": "The hotel is asking for its stairs back.",
+  "gags": [
+   {
+    "phrase": "take the stairs",
+    "speaker": "agent",
+    "scene": "airport",
+    "setup_line": "The elevator is broken. Please take the stairs.",
+    "payoff": "hold",
+    "prop": "🪜",
+    "leo_line": "Taking them home."
+   },
+   {
+    "phrase": "wake-up call",
+    "speaker": "agent",
+    "scene": "airport",
+    "setup_line": "Would you like a wake-up call?",
+    "payoff": "hold",
+    "prop": "☎️",
+    "leo_line": "Shh. It's asleep."
+   },
+   {
+    "phrase": "on the house",
+    "speaker": "agent",
+    "scene": "airport",
+    "setup_line": "Good news! Breakfast is on the house.",
+    "payoff": "fly",
+    "prop": "🥞",
+    "leo_line": "On the roof?"
+   },
+   {
+    "phrase": "check out by noon",
+    "speaker": "agent",
+    "scene": "airport",
+    "setup_line": "Please check out by noon.",
+    "payoff": "hold",
+    "prop": "🔍",
+    "leo_line": "Checking it out."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_restaurant",
+  "angle": "leo_restaurant",
+  "hook": "my friend takes everything literally at a restaurant",
+  "caption": "We can't take Leo to restaurants anymore 🍽️",
+  "ask": "what should Leo order next?",
+  "end_line": "We got the food to go. Fast.",
+  "gags": [
+   {
+    "phrase": "ready to order",
+    "speaker": "boss",
+    "scene": "cafe",
+    "setup_line": "Hi there! Are you ready to order?",
+    "payoff": "hold",
+    "prop": "🔨",
+    "leo_line": "Order! Order!"
+   },
+   {
+    "phrase": "still or sparkling",
+    "speaker": "boss",
+    "scene": "cafe",
+    "setup_line": "Water? Still or sparkling?",
+    "payoff": "hold",
+    "prop": "✨",
+    "leo_line": "I'm sparkling."
+   },
+   {
+    "phrase": "save room for dessert",
+    "speaker": "boss",
+    "scene": "cafe",
+    "setup_line": "Did you save room for dessert?",
+    "payoff": "hold",
+    "prop": "🚪",
+    "leo_line": "Saved it a room."
+   },
+   {
+    "phrase": "leave a tip",
+    "speaker": "maya",
+    "scene": "cafe",
+    "setup_line": "He was so nice. Leave a tip!",
+    "payoff": "say",
+    "prop": "",
+    "leo_line": "Drink more water."
+   }
+  ],
+  "made_by": "claude"
  }
 ]
