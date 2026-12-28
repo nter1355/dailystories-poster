@@ -489,10 +489,11 @@ def cmd_song(find=(), ids=()):
 
 
 # The song of the fried series. Instagram doesn't give posting tools the official track, so it is the upload Narek picked (freestylemusic_hits, 58.58 s).
-SERIES_SONG = {"title": "Voyage Voyage (Electro Edit)", "ids": ["2007458242961914"], "volume": 30}
+SERIES_SONG = {"title": "Voyage Voyage (Electro Edit)", "ids": ["2007458242961914"], "volume": 55}
 
 
-def post_one(cfg, acct, item, tunnel, trial=False):
+def make_container(cfg, acct, item, tunnel, trial):
+    """Hands the video to Instagram and waits until it is ready. Nothing is public yet."""
     ig = account(cfg, acct)
     params = {"media_type": "REELS", "caption": item.get("caption", ""),
               "share_to_feed": "true", "thumb_offset": str(item.get("thumb_offset_ms", cfg["thumb_offset_ms"]))}
@@ -524,6 +525,19 @@ def post_one(cfg, acct, item, tunnel, trial=False):
         if time.time() - t0 > 600:
             raise ApiError(f"{item['id']} still processing after 10 minutes; try again later")
         time.sleep(15)
+    return cid
+
+
+def post_one(cfg, acct, item, tunnel, trial=False):
+    ig = account(cfg, acct)
+    try:
+        cid = make_container(cfg, acct, item, tunnel, trial)
+    except SongError:
+        raise
+    except ApiError as e:
+        if item.get("song"):                                # it isn't public yet, so the next video can safely take its place
+            raise SongError(f"Instagram didn't take {item['id']} with its song: {e}") from None
+        raise
     mid = api(cfg, "POST", f"{ig}/media_publish", {"creation_id": cid})["id"]
     info = {}
     try:
@@ -561,9 +575,14 @@ def post_account(cfg, acct, count, trial):
         return
 
     def go(tun):
-        for it in items:
+        todo, spare = list(items), [m for m in queue(acct) if m not in items and not m.get("song")]
+        while todo:
+            it = todo.pop(0)
             try:
                 post_one(cfg, acct, it, tun, trial)
+            except SongError as e:                              # it waits; the next video without a song goes out instead
+                log(f"FAILED to add the song, {it['id']} waits: {e}")
+                todo += [spare.pop(0)] if spare else []
             except (ApiError, RuntimeError) as e:
                 log(f"FAILED {it['id']} on {acct['name']}: {e}")
     if fb_token(cfg):
