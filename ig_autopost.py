@@ -406,7 +406,14 @@ def find_song(cfg, acct, want):
     if key not in _songs:
         ig, must, never = account(cfg, acct), [w.lower() for w in want.get("must", [])], [w.lower() for w in want.get("never", [])]
         seen, hit, trouble = [], None, ""
-        for q in want.get("search") or [want["title"]]:
+        for i in want.get("ids") or []:                     # an exact sound, by its number
+            try:
+                a = api(cfg, "GET", str(i), {"user_id": ig})
+                if a.get("audio_id") and not hit:
+                    hit = a
+            except ApiError as e:
+                trouble = str(e)
+        for q in [] if hit or want.get("ids") else want.get("search") or [want["title"]]:
             try:
                 r = api(cfg, "GET", "ig_audio", {"audio_type": "music", "user_id": ig, "search_query": q})
             except ApiError as e:
@@ -432,7 +439,7 @@ def with_song(cfg, acct, item, params):
         return params
     a = find_song(cfg, acct, want)
     params["audio_configuration"] = json.dumps({"audio_id": str(a["audio_id"]), "audio_volume": int(want.get("volume", 30)), "video_volume": 100})
-    log(f"Song for {item['id']}: {a.get('title')} - {a.get('display_artist')}")
+    log(f"Song for {item['id']}: {a.get('title')} - {a.get('display_artist') or a.get('ig_username')}")
     return params
 
 
@@ -481,8 +488,8 @@ def cmd_song(find=(), ids=()):
                 print(f"@{acct['name']}: SONG MISSING - {e}")
 
 
-SERIES_SONG = {"title": "Voyage Voyage (Electro Edit)", "artist": "Desireless", "search": ["voyage voyage electro edit", "voyage voyage desireless", "voyage voyage"],
-               "must": ["voyage voyage", "electro"], "never": ["slowed", "sped"], "volume": 30}
+# The song of the fried series. Instagram doesn't give posting tools the official track, so it is the upload Narek picked (freestylemusic_hits, 58.58 s).
+SERIES_SONG = {"title": "Voyage Voyage (Electro Edit)", "ids": ["2007458242961914"], "volume": 30}
 
 
 def post_one(cfg, acct, item, tunnel, trial=False):
