@@ -19,8 +19,7 @@ less-tried one the rest. Add ideas here; never delete used ones. Run `tools/repo
   Hidden purpose (jeans pocket) 244, the lowest settled video there. One video each for the last two.
 - On this page few early swipes and many views go together. On Leo they don't (cook: 41%, 699 views; pt. 8: 30%, 159 views).
 - Saves and shares are too few to steer by: bananas has all 8 saves on that page.
-- 2026-12-27: six more sorting videos are queued (celery, mulberry, pistachio, quinoa, rhubarb, vanilla). They are in
-  videos_moar/manifest.json but not in facts.json, so check the manifest too before adding a fact.
+- 2026-12-27: six more sorting videos are queued (celery, mulberry, pistachio, quinoa, rhubarb, vanilla).
 - 2026-12-27: new test tag animal_myth uses the winning two-thing hook on animals, to see if the hook or the food does the work.
 - @dailystories1355: first one 1,893 views. Since then the best is "my mom let him cook" 699 (one video), then airport 357, gym 327,
   work 265. Birthday 191, soccer 174, date 156, new year's 134, school 128, christmas 127. Parts 2 to 11: 128 to 202.
@@ -36,7 +35,8 @@ less-tried one the rest. Add ideas here; never delete used ones. Run `tools/repo
 ## Leo ideas (leo_themes.json)
 Hook under 60 characters: "my friend takes everything literally <somewhere>" or a small story ("my mom let him cook. he takes..."). 3 or 4 gags. A gag = a normal phrase that
 fits the place + the literal version, understood with the sound off. Reply 1 to 3 words. `end_line` = dry last line.
-- speaker: boss, coach, agent, mom, maya, teacher, sofia. scene: kitchen, bedroom, cafe, street, class, park, gym, airport.
+- speaker: boss, coach, agent, mom, maya, teacher, sofia. scene: kitchen, bedroom, cafe, street, class, park, gym, airport,
+  and since Dec 27: stage, restaurant, office, car, camp, store, garage, hotel, plane.
 - payoff: hold, smash, throw, drop, fly, rain, grow, spin, pop (all need `prop`: one emoji), action (`action`: jump, punch, dance,
   sleep, bow, sit...), wait ("3 HOURS LATER", he's still doing it), say (the reply is the joke).
 - `angle`: short tag such as leo_work. Reuse the tag when making more of the same kind, so results add up.
@@ -48,5 +48,44 @@ the sources do ("most baby carrots"). props: emoji, {"e": emoji, "mark": "yes"|"
 one big per screen, and at most 3 emoji). Angles so far: everyday_myth, school_myth, comparison, animals, space, trivia, hidden_purpose, kitchen_science, food_origin,
 word_names, animal_myth.
 
+## The fried series (fried.json): "You're so fucking fried ..."
+
+Only on the Leo page, one a day at most; the PC mixes them so each day gets one fried and one Leo. **Only this series swears.** Leo and
+the facts page stay clean, and so do the captions of the fried videos. Films are made by hand on the PC, so an idea here can wait a while.
+
+### The shape is fixed, because the song is fixed
+Instagram plays "Voyage Voyage (Electro Edit)" from its first second. The film is built around it (127.5 beats a minute).
+
+| Time | What happens |
+|---|---|
+| 0 to 4.5 s | "You're so fucking fried ..." and the reveal. Something already moves in the first picture, and something is wrong in it |
+| 4.5 to 34 s | The story gets bigger and dumber. The narrator is completely serious |
+| 34 to 40 s | Snap back to reality: everybody sees what he's really doing |
+| 40.0 to 41.6 s | Total silence, one tight face: "Do that again." |
+| 41.65 s | THE DROP. He does it again, colour and light flip in the same picture |
+| to 56.7 s | 32 beats of music video, nobody talks. One joins, then three, then everybody, then something that can't dance |
+| to 58.4 s | Hard cut to calm. One last line that links back to the hook |
+
+### One entry
+`id` (fried_gym), `angle`, `hook` (under 60 characters, "you're so fucking fried at the gym"), `caption` (one short joke, no swearing, different
+every time), `place`, `move` (the stupid thing he repeats), `again` (who says "Do that again."), `look_twice`, `script` (a list of lines).
+- angle: fried_out, fried_travel, fried_work, fried_errand, fried_home. Reuse them, so results add up.
+- script lines: `N [direction for the voice] text | what we see`. N = narrator, other letters = people. `*` before the text = punchline.
+  An empty line starts a new passage. `/ .5 | picture` = a pause. Then `--- reality`, `--- silence`, `--- drop` (`~ 2 | picture` = two beats,
+  32 in all), `--- calm`. Copy the shape of fried_gym.
+
+### Rules for a script
+- 100 to 140 words, reveal after at most 20, 3 to 6 swears, no line over 17 words. `tools/check_ideas.py` checks all of it.
+- What he repeats is **the stupid thing from this episode**, never a normal dance, and it reads in one second without sound.
+- "Do that again." is said by the person you'd least expect, and by someone else every time.
+- Every line has a direction for the voice, like for an actor. Never slow, breathy or whispering for the narrator.
+- One thing in the picture you only notice the second time.
+- He's an adult (early 20s) whose brain is fried from no sleep, finals, scrolling or a double shift. No weed, drugs, alcohol or vapes, shown,
+  said or hinted. No slurs, nothing sexual, no real people or brands, no love stories. No raccoon, no talking shampoo.
+
+### Does the drop get old?
+The stats note ends with `+drop` when a video has it (`fried_out+drop`). `tools/report.py` compares them with fried videos without it and says
+how many of the next ones should have it.
+
 ## Always
-Original jokes only. Kid-safe. No real people, brands, politics, religion, medical or safety advice. First line of each caption unique.
+Original jokes only. Kid-safe (only the fried series swears). No real people, brands, politics, religion, medical or safety advice. First line of each caption unique.

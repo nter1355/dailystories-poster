@@ -1506,5 +1506,332 @@
    "https://uwm.edu/field-station/?p=7060"
   ],
   "music": "Investigations"
+ },
+ {
+  "id": "fx_mulberry",
+  "angle": "everyday_myth",
+  "hook": "grapes are berries. mulberries aren't.",
+  "title1": "REAL BERRY?",
+  "line1": "A grape is a berry. A mulberry is not.",
+  "props1": [
+   {
+    "e": "🍇",
+    "mark": "yes"
+   },
+   {
+    "e": "mulberry",
+    "mark": "no"
+   }
+  ],
+  "react": "Then who named it?!",
+  "title2": "MULBERRIES",
+  "line2": "One mulberry grows from a whole bunch of tiny flowers. Their little fruits join into one.",
+  "props2": [
+   "🌼",
+   "➡️",
+   "mulberry"
+  ],
+  "title3": "GRAPES",
+  "line3": "A grape grows from just one flower. That's what a true berry does.",
+  "props3": [
+   "🌼",
+   "➡️",
+   {
+    "e": "🍇",
+    "mark": "yes"
+   }
+  ],
+  "punch": "Mulberry, you had one job.",
+  "caption_line": "grapes are berries. mulberries aren't. 🍇",
+  "caption_detail": "In botany, a berry is a fleshy fruit that grows from a single flower with a single ovary, and grapes are a classic example. A mulberry is a multiple fruit: many small fruits from many flowers, joined into one.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#grapes",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://bio.libretexts.org/Bookshelves/Introductory_and_General_Biology/Biology_102_Laboratory_Manual:_Biology_of_Plants_and_Animals_(Ray_and_Jones)/01:_Chapters/1.11:_Chapter_11",
+   "https://bio.libretexts.org/Bookshelves/Botany/The_Science_of_Plants_-_Understanding_Plants_and_How_They_Grow_(Michaels_et_al.)/08:_Fruit/8.01:_Fruit_Morphology",
+   "https://www.life.illinois.edu/help/digitalflowers/Moraceae/7.htm",
+   "https://waynesword.net/fruitid6.htm"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_pistachio",
+  "angle": "everyday_myth",
+  "hook": "hazelnuts are nuts. pistachios aren't.",
+  "title1": "NUT OR NOT?",
+  "line1": "A hazelnut is a nut. A pistachio is not.",
+  "props1": [
+   {
+    "e": "hazelnut",
+    "mark": "yes"
+   },
+   {
+    "e": "pistachio",
+    "mark": "no"
+   }
+  ],
+  "react": "Then what have I been eating?!",
+  "title2": "PISTACHIOS",
+  "line2": "A pistachio is the seed of a small fruit. The fruit part gets taken off before you buy it.",
+  "props2": [
+   "pistachio",
+   {
+    "big": "A SEED"
+   }
+  ],
+  "title3": "TRUE NUTS",
+  "line3": "A true nut has a hard shell that doesn't open by itself. Like hazelnuts and chestnuts.",
+  "props3": [
+   {
+    "e": "hazelnut",
+    "mark": "yes"
+   },
+   {
+    "e": "🌰",
+    "mark": "yes"
+   }
+  ],
+  "punch": "At least pistachios open up to me.",
+  "caption_line": "hazelnuts are nuts. pistachios aren't. 🌰",
+  "caption_detail": "In botany, a true nut is a hard-shelled fruit that doesn't open by itself, like a hazelnut or a chestnut. A pistachio is the seed of a drupe, a fruit with a pit, and its shell often splits as it ripens. In the kitchen, and for allergies, pistachios still count as tree nuts.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#pistachio",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.healthline.com/nutrition/are-pistachios-nuts",
+   "https://mcgill.ca/oss/article/nutrition-did-you-know/cashews-and-almonds-arent-technically-nuts-so-what-are-they"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_rhubarb",
+  "angle": "everyday_myth",
+  "hook": "cucumbers are fruits. rhubarb isn't.",
+  "title1": "FRUIT OR NOT?",
+  "line1": "A cucumber is a fruit. Rhubarb is a vegetable.",
+  "props1": [
+   {
+    "e": "🥒",
+    "mark": "yes"
+   },
+   {
+    "e": "rhubarb",
+    "mark": "no"
+   }
+  ],
+  "react": "But rhubarb goes in pie!",
+  "title2": "RHUBARB",
+  "line2": "The part we eat is the stalk that holds up the leaf. So it's a vegetable, even in a pie.",
+  "props2": [
+   "rhubarb",
+   "➡️",
+   "🥧"
+  ],
+  "title3": "CUCUMBERS",
+  "line3": "A cucumber grows from a flower and has seeds inside. In botany, that makes it a fruit.",
+  "props3": [
+   "🌼",
+   "➡️",
+   {
+    "e": "🥒",
+    "mark": "yes"
+   }
+  ],
+  "punch": "My fruit salad just got weird.",
+  "caption_line": "cucumbers are fruits. rhubarb isn't. 🥒",
+  "caption_detail": "In botany, a fruit is the ripened ovary of a flower with its seeds, so a cucumber is a fruit. The part of rhubarb we cook is a leaf stalk, called a petiole. It is grouped with the vegetables, but it's used like a fruit because it tastes so tart.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#rhubarb",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://yardandgarden.extension.iastate.edu/how-to/growing-rhubarb-iowa",
+   "https://hort.extension.wisc.edu/articles/rhubarb-rheum-rhabarbarum/",
+   "https://plants.ces.ncsu.edu/plants/cucumis-sativus/",
+   "https://bio.libretexts.org/Bookshelves/Botany/The_Science_of_Plants_-_Understanding_Plants_and_How_They_Grow_(Michaels_et_al.)/08:_Fruit/8.01:_Fruit_Morphology"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_quinoa",
+  "angle": "everyday_myth",
+  "hook": "corn is a grain. quinoa isn't.",
+  "title1": "GRAIN OR NOT?",
+  "line1": "Corn is a true grain. Quinoa is not.",
+  "props1": [
+   {
+    "e": "🌽",
+    "mark": "yes"
+   },
+   {
+    "e": "quinoa",
+    "mark": "no"
+   }
+  ],
+  "react": "It sits right next to the rice!",
+  "title2": "QUINOA",
+  "line2": "True grains come from grasses. Quinoa is a seed from the same family as spinach and beets.",
+  "props2": [
+   "quinoa",
+   "🥬",
+   "beet"
+  ],
+  "title3": "CORN",
+  "line3": "Corn is a kind of grass. So are wheat and rice.",
+  "props3": [
+   {
+    "e": "🌽",
+    "mark": "yes"
+   },
+   {
+    "e": "🌾",
+    "mark": "yes"
+   },
+   {
+    "e": "🍚",
+    "mark": "yes"
+   }
+  ],
+  "punch": "So popcorn is basically lawn.",
+  "caption_line": "corn is a grain. quinoa isn't. 🌽",
+  "caption_detail": "True cereal grains come from the grass family, like corn, wheat and rice. Quinoa is a seed from a leafy plant in the same family as spinach and beets. It's cooked and eaten like a grain, so it's called a pseudocereal.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#quinoa",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://wholegrainscouncil.org/grain/quinoa/",
+   "https://www.healthline.com/nutrition/quinoa",
+   "https://faculty.csbsju.edu/SSAUPE/biol106/lectures/cereals.htm",
+   "https://milnepublishing.geneseo.edu/botany/chapter/corn/"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_celery",
+  "angle": "everyday_myth",
+  "hook": "asparagus is a stem. celery isn't.",
+  "title1": "STEM OR NOT?",
+  "line1": "Asparagus is a stem. Celery is not.",
+  "props1": [
+   {
+    "e": "asparagus",
+    "mark": "yes"
+   },
+   {
+    "e": "celery",
+    "mark": "no"
+   }
+  ],
+  "react": "It's literally a stick!",
+  "title2": "CELERY",
+  "line2": "A celery stick is really part of a leaf. It's the long stalk that holds the leaf up.",
+  "props2": [
+   "celery",
+   {
+    "big": "LEAF STALK"
+   }
+  ],
+  "title3": "ASPARAGUS",
+  "line3": "Asparagus is a real stem, picked young. Leave it alone and it grows tall and feathery.",
+  "props3": [
+   "asparagus",
+   "➡️",
+   "🌿"
+  ],
+  "punch": "Ants on a log? More like ants on a leaf.",
+  "caption_line": "asparagus is a stem. celery isn't. 🌿",
+  "caption_detail": "The celery stick we eat is a petiole, the stalk that joins a leaf to the plant. Asparagus spears are young stems. If nobody picks them, they grow into tall, feathery plants.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#celery",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://bio.libretexts.org/Bookshelves/Botany/The_Science_of_Plants_-_Understanding_Plants_and_How_They_Grow_(Michaels_et_al.)/01%3A_Plants_in_our_Lives/1.03%3A_Plant_Parts_we_Eat",
+   "https://gardenrant.com/2014/01/celery-stems-stalks-or-sticks.html",
+   "https://gardeningsolutions.ifas.ufl.edu/mastergardener/resources/plantid/vegetables/asparagus"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_vanilla",
+  "angle": "everyday_myth",
+  "hook": "soybeans are beans. vanilla beans aren't.",
+  "title1": "BEAN OR NOT?",
+  "line1": "A soybean is a bean. A vanilla bean is not.",
+  "props1": [
+   {
+    "e": "soybean",
+    "mark": "yes"
+   },
+   {
+    "e": "vanilla",
+    "mark": "no"
+   }
+  ],
+  "react": "Bean is half its name!",
+  "title2": "VANILLA BEANS",
+  "line2": "A vanilla bean is the seed pod of an orchid. Yes, the flower.",
+  "props2": [
+   "orchid",
+   "➡️",
+   "vanilla"
+  ],
+  "title3": "SOYBEANS",
+  "line3": "Soybeans are in the pea family, with peas and kidney beans.",
+  "props3": [
+   {
+    "e": "soybean",
+    "mark": "yes"
+   },
+   {
+    "e": "🫛",
+    "mark": "yes"
+   },
+   {
+    "e": "🫘",
+    "mark": "yes"
+   }
+  ],
+  "punch": "So vanilla ice cream is flower flavor.",
+  "caption_line": "soybeans are beans. vanilla beans aren't. 🍦",
+  "caption_detail": "Soybeans, kidney beans and lentils all belong to the pea family, Fabaceae. A vanilla bean doesn't. It's the seed pod of a climbing orchid called Vanilla planifolia.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#vanilla",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://milnepublishing.geneseo.edu/botany/chapter/soybeans-and-other-beans/",
+   "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/vanilla/",
+   "https://www.healthline.com/nutrition/foods/soybeans"
+  ],
+  "music": "Investigations"
  }
 ]
