@@ -1864,3 +1864,107 @@ Upload mode: direct from this PC (no tunnel needed)
 
 ===== 2026-12-27 22:24:14  song =====
 @dailystories1355: SONG MISSING - song "Voyage Voyage (Electro Edit)": not in the list Instagram gives us (it offers: On The Beach Jesse Robitaille; Set A Tone Remix (half.cool) Sleeping Lion; Voyage (feat. Neelamjit Dhillon) Dhruv Goel; Voyage Sam Marshall; Life Tony Dark Eyes)
+
+===== 2026-12-27 22:30:33  song --id 1604655728342904 2201021334182319 --find voyage_voyage desireless dj_allan_back dj_ws electro_edit so_fucking_fried =====
+id 1604655728342904 
+    no: GET 1604655728342904: Unsupported get request. Object with ID '1604655728342904' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (code 100, subcode 33)
+id 1604655728342904 with fields
+    no: GET 1604655728342904: Unsupported get request. Object with ID '1604655728342904' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (code 100, subcode 33)
+id 2201021334182319 
+    no: GET 2201021334182319: Unsupported get request. Object with ID '2201021334182319' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (code 100, subcode 33)
+id 2201021334182319 with fields
+    no: GET 2201021334182319: Unsupported get request. Object with ID '2201021334182319' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (code 100, subcode 33)
+music for "voyage_voyage": 16
+    Voyage | Sam Marshall | 180659 | music | 392128070464685
+    Life | Tony Dark Eyes | 169010 | music | 678065437083818
+    Chill And Relax Too | bbox | 168049 | music | 1578100402861586
+    La Norteñita | Mariachi Sol De Mexico de Jose Hernandez | 108738 | music | 2356521751037353
+    Go Round | Giulio Cercato | 136430 | music | 961648705172613
+    Travel | stereogully | 122590 | music | 572683035361732
+    Secrets | LAVLO | 61589 | music | 1764539888226213
+    OK Let's Go | Auralux | 63303 | music | 4635483533444420
+    Piano Reflections | Sam Marshall | 183430 | music | 948109820857432
+    Just Like You | Dawn Beyer | 188241 | music | 2616435871950254
+    Voyagers (Instrumental) | Giulio Cercato | 132490 | music | 2733631850164417
+    Voyage To Vanished Lands | Paul Fowler | 204583 | music | 2170692970031038
+    Voyagers | Giulio Cercato | 132490 | music | 771764048627167
+    Voyage (feat. Neelamjit Dhillon) | Dhruv Goel | 171200 | music | 1168499650409402
+    Voyage To Neptune | Symphonic Planet | 223926 | music | 1339669070012796
+    Voyages | Loga Ramin Torkian | 155932 | music | 506401943356609
+original_sound for "voyage_voyage": 9
+    Oh Voyage - Raks | oh_voyage | 16207 | original_sound | 219157180910106
+    Até logo, até mais ver, bon voyage... | frasesinesqueciveisofc | 18854 | original_sound | 233210979002435
+    Voyage Voyage - Desireless | leveviolao | 68012 | original_sound | 307951218638711
+    Voyageavectaprof | voyageavectaprof | 23704 | original_sound | 322265016376059
+    Voyage voyage | alexey.overlanding | 12490 | original_sound | 340584395471009
+    Dandelion's Voyage • Eira Prameswari | eira.prameswari | 41958 | original_sound | 343252477662532
+    RIKO & GUGGA - Voyage Voyage | rikoandgugga | 34597 | original_sound | 373316535204065
+    Voyage (2002 アジアドリームライブ ABU賞授賞式＆記念コンサート ver.) | ayuvideos | 37126 | original_sound | 377762674796827
+    Pokémon (Voyage à Johto) | tonymoga | 63713 | original_sound | 391944223462137
+music for "desireless": 3
+    On The Beach | Jesse Robitaille | 68840 | music | 1602016994895947
+    Set A Tone Remix (half.cool) | Sleeping Lion | 154155 | music | 1227331882665052
+    Voyage (feat. Neelamjit Dhillon) | Dhruv Goel | 171200 | music | 1168499650409402
+original_sound for "desireless": 7
+    Voyage Voyage - Desireless | leveviolao | 68012 | original_sound | 307951218638711
+    Desireless - Voyage Voyage (Radio Edit) | marsel_khamitov | 30696 | original_sound | 401173152458973
+    The Wash vs. Desireless - Voyage / Voyage | the.wash | 65292 | original_sound | 961104535451290
+    Desireless John (Version 88) | alexmusicplus75 | 66013 | original_sound | 1134971621592668
+    Desireless - Voyage Voyage ( Cover by Ma Wi) | mgmusic.me | 32468 | original_sound | 1640517329912366
+    Desireless Voyage voyage | lieven_sees_you | 32400 | original_sound | 1802563406991580
+    Voyage Voyage - Desireless - FMH | freestylemusic_hits | 58584 | original_sound | 2007458242961914
+music for "dj_allan_back": 0
+original_sound for "dj_allan_back": 10
+    Shattered Dreams - Dj Allan Back Free's Edit | freestylemusic_hits | 58259 | original_sound | 258341570345695
+    Teddy Swims - The Door - Dj Allan Back /   Dj Ws | freestylemusic_hits | 15070 | original_sound | 383309761484383
+    Losing My Religion - Dj Allan Back /  DJ Ws | freestylemusic_hits | 55798 | original_sound | 421740643882169
+    Dj Allan Back / Dj Ws / Infinity Melody | freestylemusic_hits | 23429 | original_sound | 526261363268014
+    Fourteen 14 - Goodbye ( Dj Allan Back Freestyle Ed | freestylemusic_hits | 31673 | original_sound | 559363282983292
+    Freestyle Music Hits / Dj Allan Back | freestylemusic_hits | 30836 | original_sound | 584604787409297
+    Dj Allan Back / Dj Ws | freestylemusic_hits | 44629 | original_sound | 611076928524280
+    Dj Allan Back | freestylemusic_hits | 59257 | original_sound | 627114926971524
+    Kseniya - Only for You - Dj Allan Back Rmx | freestylemusic_hits | 65316 | original_sound | 637533331957834
+    Bad Dreams - Teddy Swins - Dj Allan Back | freestylemusic_hits | 69241 | original_sound | 652031633902627
+music for "dj_ws": 10
+    Cowgirls And Whiskey | Jonny Houlihan | 219660 | music | 1452060575396002
+    Ready | Chela Rivas | 174423 | music | 1497250803990896
+    Toreador | Mike Block | 163118 | music | 511511280752446
+    Work It Out (Reels Sound Immersive - Q&A) | GEEZ | 20870 | music | 823574699955966
+    A Cowgirl's Heart (Instrumental) | Sofie Tabesh | 206290 | music | 1126393822210418
+    Endosymbiosis | Makana | 195742 | music | 1301427616977145
+    Let It Go | Philippe Bianco | 170821 | music | 1254466828060988
+    All I Want Is You (feat. Bobby Brinker) | Bryan Todd | 222869 | music | 690356115505348
+    Contigo Me Enamore | Kolektivo | 163265 | music | 1558410974208279
+    Desert Groove (feat. Yair Dalal & Faisal Zedan) | Jim Santi Owen | 288661 | music | 606031029753784
+original_sound for "dj_ws": 7
+    Teddy Swims - The Door - Dj Allan Back /   Dj Ws | freestylemusic_hits | 15070 | original_sound | 383309761484383
+    DjMack e McWsdaLeste | djmackoriginal | 28188 | original_sound | 397732096177982
+    Losing My Religion - Dj Allan Back /  DJ Ws | freestylemusic_hits | 55798 | original_sound | 421740643882169
+    Dj Allan Back / Dj Ws / Infinity Melody | freestylemusic_hits | 23429 | original_sound | 526261363268014
+    Dj Allan Back / Dj Ws | freestylemusic_hits | 44629 | original_sound | 611076928524280
+    MC DELUX, LAST NIGHT - RAFAEL ALVES E DJ WS BEAT | deboxestatuss | 59999 | original_sound | 854337519864000
+    Dj Allan Back Feat. DJ Ws | freestylemusic_hits | 18855 | original_sound | 1030106555266756
+music for "electro_edit": 10
+    Eclipse | Flow Loris | 129240 | music | 3137568299708998
+    Dune | cloud cover | 66050 | music | 1573445771064494
+    Shadowrun | Adam Griffith | 153800 | music | 1776430289811206
+    Luxe Motion (Instrumental) | Giulio Cercato | 112680 | music | 23939038495769960
+    Coming Back (Instrumental) | Flow Loris | 137866 | music | 25873624668895779
+    Push It | LAVLO | 56552 | music | 907108521983972
+    Vow (Instrumental) | Ross Lara | 143211 | music | 985048086988929
+    Game Changing | bbox | 66290 | music | 4394593424088460
+    Home (feat. Plum Soul) | Jumbo | 155750 | music | 176290245285580
+    Stacks (Instrumental) | Smalltown DJs | 185050 | music | 1272341750525435
+original_sound for "electro_edit": 10
+    MY ALL (ELECTROOBY AMAPIANO EDIT) | electrooby | 38660 | original_sound | 398727422535568
+    NOVENTA JAWANI (ELECTROCALYX EDIT) | electrocalyx_music | 52288 | original_sound | 1069026728740497
+    Oh Jaana (Raaz 2) - DJ JASSII ELECTRO HOUSE EDIT | jassii.music | 59884 | original_sound | 1411209183307424
+    Alban - p.electron - margaritar edit | pr0fess0r.electron | 10499 | original_sound | 1858265808379037
+    My Love (Jboi Electro Edit) | jboitheproducer | 36000 | original_sound | 26329005970093447
+    SHUT UP AND BOUNCE (Electro House Drop Edit) - HAR | hardhittersofficial | 44390 | original_sound | 26354508414172952
+    lutt le gaya Electrosoul techno edit | electro_soulmusic | 49222 | original_sound | 27153953584223040
+    BANJAARE - BAIRAN - DJ ELECTROAMAN EDIT | dj_electroaman | 59000 | original_sound | 27241381748832461
+    Animals (electrooby & sumwest edit) | sumwest__ | 33031 | original_sound | 27349672941297256
+    Mind Heaven - Electroclash live edit | unison_musique | 38866 | original_sound | 27482606348108946
+music for "so_fucking_fried": 0
+original_sound for "so_fucking_fried": 0
