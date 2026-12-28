@@ -371,5 +371,17 @@
   "duration": 20.4,
   "made_by": "local-ai",
   "fact_id": "fx_tittle"
+ },
+ {
+  "id": "ai_20261227_195046",
+  "file": "ai_20261227_195046.mp4",
+  "format": "daily_fact",
+  "activity": "everyday_myth",
+  "ending": "follow",
+  "hook": "asparagus is a stem. celery isn't.",
+  "caption": "asparagus is a stem. celery isn't. 🌿\n\nThe celery stick we eat is a petiole, the stalk that joins a leaf to the plant. Asparagus spears are young stems. If nobody picks them, they grow into tall, feathery plants.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #food #celery #science #animation",
+  "duration": 21.4,
+  "made_by": "local-ai",
+  "fact_id": "fx_celery"
  }
 ]
