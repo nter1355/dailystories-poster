@@ -1431,5 +1431,100 @@
    }
   ],
   "made_by": "claude"
+ },
+ {
+  "id": "lt_baking",
+  "angle": "leo_home",
+  "hook": "my mom let him bake. he takes everything literally",
+  "caption": "Leo baked one cake and we have questions 🎂",
+  "ask": "what should Leo bake next?",
+  "end_line": "We bought a cake.",
+  "gags": [
+   {
+    "phrase": "add the flour",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "First, add the flour.",
+    "payoff": "hold",
+    "prop": "🌸",
+    "leo_line": "Smells nice."
+   },
+   {
+    "phrase": "a pinch of salt",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Now just a pinch of salt.",
+    "payoff": "hold",
+    "prop": "🧂",
+    "leo_line": "I pinched it."
+   },
+   {
+    "phrase": "let the cookies cool",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Careful! Let the cookies cool.",
+    "payoff": "hold",
+    "prop": "😎",
+    "leo_line": "So cool."
+   },
+   {
+    "phrase": "ice the cake",
+    "speaker": "mom",
+    "scene": "kitchen",
+    "setup_line": "Last step. Ice the cake!",
+    "payoff": "hold",
+    "prop": "🧊",
+    "leo_line": "Iced it."
+   }
+  ],
+  "made_by": "claude"
+ },
+ {
+  "id": "lt_moving",
+  "angle": "leo_moving",
+  "hook": "he helped me move. he takes everything literally",
+  "caption": "Leo helped me move and nothing got moved 📦",
+  "ask": "who should Leo help next?",
+  "end_line": "I still live here.",
+  "gags": [
+   {
+    "phrase": "let's get moving",
+    "speaker": "maya",
+    "scene": "bedroom",
+    "setup_line": "Big day, Leo. Let's get moving!",
+    "payoff": "action",
+    "prop": "",
+    "leo_line": "I'm moving!",
+    "action": "dance"
+   },
+   {
+    "phrase": "box up the lamp",
+    "speaker": "maya",
+    "scene": "bedroom",
+    "setup_line": "Can you box up the lamp?",
+    "payoff": "hold",
+    "prop": "🥊",
+    "leo_line": "Round one."
+   },
+   {
+    "phrase": "hit the road",
+    "speaker": "maya",
+    "scene": "street",
+    "setup_line": "All packed! Let's hit the road.",
+    "payoff": "smash",
+    "prop": "🛣️",
+    "leo_line": "Hit it."
+   },
+   {
+    "phrase": "catch you later",
+    "speaker": "maya",
+    "scene": "street",
+    "setup_line": "Thanks, Leo. Catch you later!",
+    "payoff": "wait",
+    "prop": "",
+    "leo_line": "Ready to catch."
+   }
+  ],
+  "made_by": "claude"
  }
 ]

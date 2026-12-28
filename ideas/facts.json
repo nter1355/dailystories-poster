@@ -1398,5 +1398,113 @@
    "https://fieldreport.caes.uga.edu/news/when-is-a-vegetable-really-a-fruit/"
   ],
   "music": "Investigations"
+ },
+ {
+  "id": "fx_koala",
+  "angle": "animal_myth",
+  "hook": "pandas are bears. koalas aren't.",
+  "title1": "BEAR OR NOT?",
+  "line1": "A giant panda is a bear. A koala is not.",
+  "props1": [
+   {
+    "e": "🐼",
+    "mark": "yes"
+   },
+   {
+    "e": "🐨",
+    "mark": "no"
+   }
+  ],
+  "react": "But everyone says koala bear!",
+  "title2": "KOALAS",
+  "line2": "Koalas are marsupials. They raise their babies in a pouch, like kangaroos do.",
+  "props2": [
+   "🐨",
+   "🦘",
+   {
+    "big": "POUCH"
+   }
+  ],
+  "title3": "GIANT PANDAS",
+  "line3": "Giant pandas belong to the bear family. But red pandas don't. They have a family of their own.",
+  "props3": [
+   "🐼",
+   "🐻",
+   {
+    "big": "BEAR FAMILY"
+   }
+  ],
+  "punch": "Koala bear is just a nickname.",
+  "caption_line": "giant pandas are bears. koalas aren't. 🐨",
+  "caption_detail": "Koalas are marsupials, more closely related to kangaroos and wombats than to bears. Giant pandas are in the bear family, Ursidae. Red pandas are in a separate family of their own, Ailuridae.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#animals",
+   "#koala",
+   "#panda",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.livescience.com/33691-koalas-bears.html",
+   "https://nationalgeographic.com/animals/mammals/facts/koala",
+   "https://nationalzoo.si.edu/animals/news/red-panda-bear-and-more-red-panda-facts",
+   "https://www.nationalgeographic.com/animals/article/red-panda-bear-or-not"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_ladybug",
+  "angle": "animal_myth",
+  "hook": "stink bugs are bugs. ladybugs aren't.",
+  "title1": "BUG OR NOT?",
+  "line1": "To scientists, a stink bug is a true bug. A ladybug is not.",
+  "props1": [
+   {
+    "big": "STINK BUG"
+   },
+   "✅",
+   {
+    "e": "🐞",
+    "mark": "no"
+   }
+  ],
+  "react": "Bug is in its name!",
+  "title2": "TRUE BUGS",
+  "line2": "True bugs are one group of insects. Their mouths work like a straw.",
+  "props2": [
+   "🥤",
+   {
+    "big": "STRAW MOUTH"
+   }
+  ],
+  "title3": "LADYBUGS",
+  "line3": "A ladybug is a beetle. Beetles have chewing mouths and hard wing covers.",
+  "props3": [
+   "🐞",
+   {
+    "big": "BEETLE"
+   }
+  ],
+  "punch": "Lady beetle. Nice to meet you.",
+  "caption_line": "stink bugs are true bugs. ladybugs are beetles. 🐞",
+  "caption_detail": "In everyday talk any insect can be a bug, but scientists use true bug for one order, Hemiptera, which includes stink bugs. They have piercing and sucking mouthparts. Ladybugs are beetles, with chewing mouthparts and hard wing covers, so biologists prefer the name lady beetle.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#animals",
+   "#ladybug",
+   "#insects",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://mdc.mo.gov/node/219211",
+   "https://www.uky.edu/Ag/CritterFiles/casefile/insects/bugs/bugfile.htm",
+   "https://woodlandtrust.org.uk/blog/2023/06/difference-between-bugs-and-beetles/",
+   "https://uwm.edu/field-station/?p=7060"
+  ],
+  "music": "Investigations"
  }
 ]
