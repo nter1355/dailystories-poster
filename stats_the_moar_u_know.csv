@@ -1,24 +1,26 @@
 id,format,activity,ending,hook,hours_live,views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,permalink,trial
-f01_venus,daily_fact,space,punchline,a day on venus is longer than its year,253.5,276,180,4,0,0,0,5,8263,1570154,56.3,https://www.instagram.com/reel/DhBFjDWOk_5/,False
-f02_octopus,daily_fact,animals,punchline,an octopus has three hearts,246.7,412,245,1,0,0,0,2,10015,2543840,58.4,https://www.instagram.com/reel/DhB0M7UtASG/,False
-f03_banana,daily_fact,food,punchline,bananas are berries. strawberries aren't.,241.1,2064,1688,26,0,2,8,37,12378,20882095,31,https://www.instagram.com/reel/DhCadDyBHu8/,False
-f04_wombat,daily_fact,animals,punchline,wombats poop cubes,223.2,343,277,5,0,1,0,8,9334,2193643,54.1,https://www.instagram.com/reel/DhEVR5ITdje/,False
-f05_cleopatra,daily_fact,history,punchline,the pyramids were ancient even to cleopatra,217.0,322,194,1,0,0,0,1,7804,1623383,56.5,https://www.instagram.com/reel/DhFAVzdBJ33/,False
-f06_shark,daily_fact,animals,punchline,sharks are older than trees,199.2,351,217,4,0,0,0,4,12037,2684451,52,https://www.instagram.com/reel/DhG6h14NOMT/,False
-ai_20261217_1528,daily_fact,fact,follow,lightning is hotter than the sun?,193.0,1199,939,3,0,0,0,3,8899,8392232,44.2,https://www.instagram.com/reel/DhHk-UPgpQ2/,False
-ai_20261217_2136,daily_fact,fact,follow,how much does a cloud weigh?,174.9,351,203,6,0,1,0,7,11326,2469166,61.1,https://www.instagram.com/reel/DhJhOQhuyJV/,False
-ai_20261218_1533,daily_fact,fact,follow,there are more trees than stars?,169.0,344,214,2,0,0,0,2,7506,1756503,56.7,https://www.instagram.com/reel/DhKJzhYN4_y/,False
-ai_20261218_2132,daily_fact,fact,follow,pluto hasn't finished one lap yet,151.1,269,186,2,0,0,0,2,6538,1275075,56.8,https://www.instagram.com/reel/DhMEgjRs_q-/,False
-ai_20261219_1545,daily_fact,fact,follow,this food basically never goes bad,144.7,332,220,7,0,0,0,7,9003,2052874,48.9,https://www.instagram.com/reel/DhMwOR6RiBw/,False
-ai_20261219_2139,daily_fact,fact,follow,oxford is older than the aztecs?,127.2,326,166,2,0,0,0,2,10328,1838477,61.4,https://www.instagram.com/reel/DhOoydJxRYB/,False
-c_20261221_fx_nuts,daily_fact,everyday_myth,follow,peanuts aren't nuts. almonds aren't either.,121.0,861,634,4,0,0,0,4,9732,6258084,38.2,https://www.instagram.com/reel/DhPTIxggByU/,False
-c_20261221_fx_tongue,daily_fact,school_myth,follow,your teacher was wrong about your tongue,103.2,347,210,2,0,0,0,2,8247,1806126,58.7,https://www.instagram.com/reel/DhRNrx9CS9v/,False
-c_20261221_fx_moon_away,daily_fact,space,follow,the moon is slowly leaving us,97.0,332,223,2,0,0,0,2,10469,2303249,49.1,https://www.instagram.com/reel/DhR4Dcyv4Og/,False
-c_20261221_fx_watermelon,daily_fact,everyday_myth,follow,watermelons are berries. raspberries aren't.,79.0,1471,1138,20,0,0,0,20,9397,11004285,38.9,https://www.instagram.com/reel/DhTzYvbJmiO/,False
-c_20261221_fx_pencil,daily_fact,everyday_myth,follow,there's no lead in your pencil. there never was.,72.9,291,165,0,0,0,0,0,5167,919797,68.2,https://www.instagram.com/reel/DhUdjELJN33/,False
-c_20261221_fx_babycarrots,daily_fact,everyday_myth,follow,baby carrots aren't baby carrots,55.0,299,173,1,0,0,0,1,6900,1221327,58.8,https://www.instagram.com/reel/DhWYXoVITIk/,False
-c_20261221_fx_butterfly_feet,daily_fact,animals,follow,butterflies taste with their feet,48.7,358,209,1,0,0,0,1,7803,1716727,61.4,https://www.instagram.com/reel/DhXDsYlPBI8/,False
-ai_20261221_2355,daily_fact,hidden_purpose,follow,you've been using your tiny jeans pocket wrong,30.8,241,161,2,0,0,0,2,6533,1038761,53.5,https://www.instagram.com/reel/DhY-e_HKTxb/,False
-ai_20261221_2357,daily_fact,everyday_myth,follow,that's not wasabi. it's horseradish.,25.2,328,191,3,0,0,0,3,7459,1491855,59.3,https://www.instagram.com/reel/DhZlPxCAgxp/,False
-ai_20261222_2150,daily_fact,everyday_myth,follow,green peppers are just unripe peppers,6.7,292,157,0,0,0,0,0,7023,1187030,58,https://www.instagram.com/reel/DhbjtfaswJf/,False
-ai_20261222_2152,daily_fact,kitchen_science,follow,the bubbles in boiling water aren't air,1.2,201,83,0,0,0,0,0,9017,721360,65.9,https://www.instagram.com/reel/DhcJmSRRh2h/,False
+f01_venus,daily_fact,space,punchline,a day on venus is longer than its year,277.8,276,180,4,0,0,0,5,8263,1570154,56.3,https://www.instagram.com/reel/DhBFjDWOk_5/,False
+f02_octopus,daily_fact,animals,punchline,an octopus has three hearts,271.0,413,246,1,0,0,0,2,9976,2544021,58.6,https://www.instagram.com/reel/DhB0M7UtASG/,False
+f03_banana,daily_fact,food,punchline,bananas are berries. strawberries aren't.,265.4,2065,1688,26,0,2,8,37,12371,20882756,31,https://www.instagram.com/reel/DhCadDyBHu8/,False
+f04_wombat,daily_fact,animals,punchline,wombats poop cubes,247.5,344,278,5,0,1,0,8,9299,2194575,54.3,https://www.instagram.com/reel/DhEVR5ITdje/,False
+f05_cleopatra,daily_fact,history,punchline,the pyramids were ancient even to cleopatra,241.2,323,195,1,0,0,0,1,7774,1624955,56.7,https://www.instagram.com/reel/DhFAVzdBJ33/,False
+f06_shark,daily_fact,animals,punchline,sharks are older than trees,223.4,354,219,4,0,0,0,4,11973,2693984,52.5,https://www.instagram.com/reel/DhG6h14NOMT/,False
+ai_20261217_1528,daily_fact,fact,follow,lightning is hotter than the sun?,217.3,1199,939,3,0,0,0,3,8899,8392232,44.2,https://www.instagram.com/reel/DhHk-UPgpQ2/,False
+ai_20261217_2136,daily_fact,fact,follow,how much does a cloud weigh?,199.2,358,205,6,0,1,0,7,11202,2475788,61.6,https://www.instagram.com/reel/DhJhOQhuyJV/,False
+ai_20261218_1533,daily_fact,fact,follow,there are more trees than stars?,193.2,348,216,2,0,0,0,2,7463,1761353,57,https://www.instagram.com/reel/DhKJzhYN4_y/,False
+ai_20261218_2132,daily_fact,fact,follow,pluto hasn't finished one lap yet,175.4,270,187,2,0,0,0,2,6510,1276095,57,https://www.instagram.com/reel/DhMEgjRs_q-/,False
+ai_20261219_1545,daily_fact,fact,follow,this food basically never goes bad,169.0,333,221,7,0,0,0,7,8969,2053901,49.1,https://www.instagram.com/reel/DhMwOR6RiBw/,False
+ai_20261219_2139,daily_fact,fact,follow,oxford is older than the aztecs?,151.5,332,168,2,0,0,0,2,10277,1849930,61.8,https://www.instagram.com/reel/DhOoydJxRYB/,False
+c_20261221_fx_nuts,daily_fact,everyday_myth,follow,peanuts aren't nuts. almonds aren't either.,145.3,862,634,4,0,0,0,4,9719,6259274,38.3,https://www.instagram.com/reel/DhPTIxggByU/,False
+c_20261221_fx_tongue,daily_fact,school_myth,follow,your teacher was wrong about your tongue,127.4,347,211,2,0,0,0,2,8247,1806126,58.7,https://www.instagram.com/reel/DhRNrx9CS9v/,False
+c_20261221_fx_moon_away,daily_fact,space,follow,the moon is slowly leaving us,121.3,334,224,2,0,0,0,2,10383,2305090,49.5,https://www.instagram.com/reel/DhR4Dcyv4Og/,False
+c_20261221_fx_watermelon,daily_fact,everyday_myth,follow,watermelons are berries. raspberries aren't.,103.3,1473,1140,20,0,0,0,20,9382,11006135,39,https://www.instagram.com/reel/DhTzYvbJmiO/,False
+c_20261221_fx_pencil,daily_fact,everyday_myth,follow,there's no lead in your pencil. there never was.,97.2,302,168,0,0,0,0,0,5183,938269,68.7,https://www.instagram.com/reel/DhUdjELJN33/,False
+c_20261221_fx_babycarrots,daily_fact,everyday_myth,follow,baby carrots aren't baby carrots,79.3,303,176,1,0,0,0,1,6857,1227407,58.7,https://www.instagram.com/reel/DhWYXoVITIk/,False
+c_20261221_fx_butterfly_feet,daily_fact,animals,follow,butterflies taste with their feet,73.0,358,210,1,0,0,0,1,7803,1716727,61.4,https://www.instagram.com/reel/DhXDsYlPBI8/,False
+ai_20261221_2355,daily_fact,hidden_purpose,follow,you've been using your tiny jeans pocket wrong,55.1,244,164,2,0,0,0,2,6567,1057377,53.4,https://www.instagram.com/reel/DhY-e_HKTxb/,False
+ai_20261221_2357,daily_fact,everyday_myth,follow,that's not wasabi. it's horseradish.,49.4,334,195,3,0,0,0,3,7379,1498055,59.9,https://www.instagram.com/reel/DhZlPxCAgxp/,False
+ai_20261222_2150,daily_fact,everyday_myth,follow,green peppers are just unripe peppers,31.0,303,160,0,0,0,0,0,7010,1212801,59,https://www.instagram.com/reel/DhbjtfaswJf/,False
+ai_20261222_2152,daily_fact,kitchen_science,follow,the bubbles in boiling water aren't air,25.5,280,146,0,0,0,0,0,8218,1224493,64.2,https://www.instagram.com/reel/DhcJmSRRh2h/,False
+ai_20261223_1539,daily_fact,everyday_myth,follow,white chocolate is missing the chocolate part,7.5,255,154,0,0,0,0,0,9286,1458017,55.4,https://www.instagram.com/reel/DheFSEJsA_S/,False
+ai_20261223_2143,daily_fact,hidden_purpose,follow,two keys on your keyboard have secret bumps,0.9,231,116,0,0,0,0,0,7301,825049,52.6,https://www.instagram.com/reel/DheymzuIGKx/,False
