@@ -26,6 +26,8 @@ jobs:
       GITHUB_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # a run that had to wait must see what the run before it just posted
 
       - name: Load the Instagram key
         env:
