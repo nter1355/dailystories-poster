@@ -431,5 +431,17 @@
   "duration": 22.0,
   "made_by": "local-ai",
   "fact_id": "fx_rhubarb"
+ },
+ {
+  "id": "ai_20261227_195456",
+  "file": "ai_20261227_195456.mp4",
+  "format": "daily_fact",
+  "activity": "everyday_myth",
+  "ending": "follow",
+  "hook": "soybeans are beans. vanilla beans aren't.",
+  "caption": "soybeans are beans. vanilla beans aren't. 🍦\n\nSoybeans, kidney beans and lentils all belong to the pea family, Fabaceae. A vanilla bean doesn't. It's the seed pod of a climbing orchid called Vanilla planifolia.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #food #vanilla #science #animation",
+  "duration": 19.3,
+  "made_by": "local-ai",
+  "fact_id": "fx_vanilla"
  }
 ]
