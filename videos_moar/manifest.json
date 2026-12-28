@@ -395,5 +395,17 @@
   "duration": 19.9,
   "made_by": "local-ai",
   "fact_id": "fx_mulberry"
+ },
+ {
+  "id": "ai_20261227_195118",
+  "file": "ai_20261227_195118.mp4",
+  "format": "daily_fact",
+  "activity": "everyday_myth",
+  "ending": "follow",
+  "hook": "hazelnuts are nuts. pistachios aren't.",
+  "caption": "hazelnuts are nuts. pistachios aren't. 🌰\n\nIn botany, a true nut is a hard-shelled fruit that doesn't open by itself, like a hazelnut or a chestnut. A pistachio is the seed of a drupe, a fruit with a pit, and its shell often splits as it ripens. In the kitchen, and for allergies, pistachios still count as tree nuts.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #food #pistachio #science #animation",
+  "duration": 22.1,
+  "made_by": "local-ai",
+  "fact_id": "fx_pistachio"
  }
 ]
