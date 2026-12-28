@@ -1968,3 +1968,101 @@ original_sound for "electro_edit": 10
     Mind Heaven - Electroclash live edit | unison_musique | 38866 | original_sound | 27482606348108946
 music for "so_fucking_fried": 0
 original_sound for "so_fucking_fried": 0
+
+===== 2026-12-27 22:33:20  song --id 2007458242961914 --find voyage_voyage_electro_edit voyage_voyage_dj_allan_back voyage_voyage_dj_ws voyage_voyage_freestyle voyage_voyage_edit voyage_voyage_remix voyage_voyage_desireless_electro desireless_dj_allan_back desireless_edit desireless_fmh voyage_voyage_slowed voyage_voyage_sped_up voyage_voyage_song freestylemusic_hits =====
+id 2007458242961914 
+    Voyage Voyage - Desireless - FMH | freestylemusic_hits | 58584 | original_sound | 2007458242961914
+id 2007458242961914 with fields
+    Voyage Voyage - Desireless - FMH | freestylemusic_hits | 58584 | original_sound | 2007458242961914
+music for "voyage_voyage_electro_edit": 0
+original_sound for "voyage_voyage_electro_edit": 0
+music for "voyage_voyage_dj_allan_back": 0
+original_sound for "voyage_voyage_dj_allan_back": 0
+music for "voyage_voyage_dj_ws": 0
+original_sound for "voyage_voyage_dj_ws": 0
+music for "voyage_voyage_freestyle": 0
+original_sound for "voyage_voyage_freestyle": 0
+music for "voyage_voyage_edit": 2
+    Brunch | Kiri T | 153060 | music | 962293941833118
+    Take Me To Paris | Jennah Bell | 222335 | music | 647955206003224
+original_sound for "voyage_voyage_edit": 9
+    Desireless - Voyage Voyage (Radio Edit) | marsel_khamitov | 30696 | original_sound | 401173152458973
+    SWEET NOTHING X VOYAGE VOYAGE (SWITCH DISCO EDIT) | switchdisco | 40216 | original_sound | 514494198099069
+    Voyager - Discovery Daft Punk Tribute edit | daftpunk_discovery | 46600 | original_sound | 716037397865015
+    “Voyager” by APFP (IG Edit) | __apfp__ | 7883 | original_sound | 726295223392545
+    voyager | oluh edition | oluh_bool | 65000 | original_sound | 798542736114862
+    Voyager edit | vintagebyabdul_ | 41742 | original_sound | 1444665223258661
+    You Got The Love (New Voyager Radio Edit) | padgateaces | 193600 | original_sound | 26129362173357190
+    VOYAGE FESTIVAL EDITION | voyagecestlavie | 43460 | original_sound | 26631685006502880
+    VOYAGE FESTIVAL EDITION | voyagecestlavie | 33000 | original_sound | 26737484269211608
+music for "voyage_voyage_remix": 10
+    Life | Tony Dark Eyes | 169010 | music | 678065437083818
+    Go Round | Giulio Cercato | 136430 | music | 961648705172613
+    OK Let's Go | Auralux | 63303 | music | 4635483533444420
+    Might Just Lose My Mind (feat. Conrad Taylor) | Sangarang | 166925 | music | 645910111263591
+    Kick Up The Dust (Instrumental) | Bryan Todd | 122940 | music | 2024333344705638
+    Disco Delight | Global Genius | 157388 | music | 1035365221759580
+    Set A Tone Remix (half.cool) | Sleeping Lion | 154155 | music | 1227331882665052
+    Magic & Mystery | Alex G | 316121 | music | 850950431936370
+    Stranger Yet | Red Yarn | 189233 | music | 822303618171705
+    Did Somebody Say The 80s? | Brent Bourgeois | 148008 | music | 276031027046944
+original_sound for "voyage_voyage_remix": 10
+    Voyage - Beogram (Official Remix) Prod. By g4 | giants.wav | 59975 | original_sound | 610448817347889
+    Voyage- ESTL (DJCAT REMIX) | bachata.influence.uk | 94121 | original_sound | 1026174809452492
+    Voyage Remix_JONESDUSERGIPE | dusergipe | 90023 | original_sound | 1114632319657976
+    Voyage Voyage - Infinity Melody Remix | freestylemusic_hits | 27260 | original_sound | 1119295475802144
+    El Dorado (Remix) - Bon Voyage Musical | bennydipo | 22300 | original_sound | 1151396983679390
+    Voyage Voyage | Ferrus Remix | ferrus.pt | 38127 | original_sound | 1246621279951715
+    Voyage Voyage remix | guerreiro_films | 84082 | original_sound | 1461445281520952
+    Voyage voyage - Desireless (Remix la magdelaine) | josephmagdelaine | 55283 | original_sound | 2122432654580259
+    Bon Voyage Youtube Remix | kiniberseri | 42160 | original_sound | 25612262091763354
+    Bon Voyage (Lauer Remix) - Cook Strummer Original | theplayground.love | 87125 | original_sound | 25925170460439471
+music for "voyage_voyage_desireless_electro": 0
+original_sound for "voyage_voyage_desireless_electro": 0
+music for "desireless_dj_allan_back": 0
+original_sound for "desireless_dj_allan_back": 0
+music for "desireless_edit": 0
+original_sound for "desireless_edit": 2
+    Desireless - Voyage Voyage (Radio Edit) | marsel_khamitov | 30696 | original_sound | 401173152458973
+    Desireless - Voyage Voyage (SPEEDBOYS Edit) | dualism_berlin | 25000 | original_sound | 27638199202526198
+music for "desireless_fmh": 0
+original_sound for "desireless_fmh": 1
+    Voyage Voyage - Desireless - FMH | freestylemusic_hits | 58584 | original_sound | 2007458242961914
+music for "voyage_voyage_slowed": 1
+    Did Somebody Say The 80s? | Brent Bourgeois | 148008 | music | 276031027046944
+original_sound for "voyage_voyage_slowed": 0
+music for "voyage_voyage_sped_up": 0
+original_sound for "voyage_voyage_sped_up": 0
+music for "voyage_voyage_song": 10
+    Life | Tony Dark Eyes | 169010 | music | 678065437083818
+    Chill And Relax Too | bbox | 168049 | music | 1578100402861586
+    La Norteñita | Mariachi Sol De Mexico de Jose Hernandez | 108738 | music | 2356521751037353
+    Go Round | Giulio Cercato | 136430 | music | 961648705172613
+    Travel | stereogully | 122590 | music | 572683035361732
+    Secrets | LAVLO | 61589 | music | 1764539888226213
+    OK Let's Go | Auralux | 63303 | music | 4635483533444420
+    Just Like You | Dawn Beyer | 188241 | music | 2616435871950254
+    Take A Moment | Brian Withycombe | 185623 | music | 162020939977550
+    Stormchaser | Paul Fowler | 209625 | music | 1808503142550678
+original_sound for "voyage_voyage_song": 10
+    Voyager 2 Speed Sonification | ccnyplanetarium | 57908 | original_sound | 396477985745449
+    Voyage sonore & chant | amandine_volpi_sonotherapie | 118933 | original_sound | 936085875130896
+    st anthoy song (VoyageChapel) | voyagechapel | 33181 | original_sound | 3530982830533287
+    The Maiden Voyage live on Sonic Seedpod | voydproductions | 32659 | original_sound | 25885418351064634
+    Bon Voyage Theme Song | ota.fita | 113000 | original_sound | 27859690306977225
+    La sonde Voyager 1 est à 26 milliards de km de la | franceinfo | 134200 | original_sound | 28089762014033833
+    Géraldine Nakache sur son voyage en Algérie | franceinter | 76833 | original_sound | 28104265252549317
+    Voyager avec son chien | geo_france | 65880 | original_sound | 28987085734221409
+    The Maiden Voyage live on Sonic Seedpod | voydproductions | 30360 | original_sound | 33108088678806615
+    Sonic Sound by Long Voyager | luis.caseiro.73 | 65500 | original_sound | 33934352849485192
+music for "freestylemusic_hits": 0
+original_sound for "freestylemusic_hits": 9
+    @freestylemusic_hits - Reckless | freestylemusic_hits | 22408 | original_sound | 1139897680713184
+    Noel - The Question @freestylemusic_hits | freestylemusic_hits | 60186 | original_sound | 1141359740554026
+    Freestyle Music Hits | freestylemusic_hits | 67500 | original_sound | 360617560473246
+    FREESTYLE MUSIC HITS | freestylemusic_hits | 80063 | original_sound | 363216112715569
+    Freestyle Music Hits | freestylemusic_hits | 60767 | original_sound | 449496628086696
+    Freestyle Music Hits | freestylemusic_hits | 19830 | original_sound | 469592349538754
+    Freestyle Music Hits | freestylemusic_hits | 25705 | original_sound | 486399357462562
+    Freestyle Music Hits | freestylemusic_hits | 19187 | original_sound | 508773182293559
+    Do you Know - Freestyle Music Hits | freestylemusic_hits | 78111 | original_sound | 510041735479565
