@@ -391,14 +391,88 @@ def upload_resumable(cfg, uri, path):
         raise ApiError(f"upload: {res}")
 
 
+class SongError(ApiError):
+    """The song isn't there. Nothing was published."""
+
+
+_songs = {}
+
+
+def find_song(cfg, acct, want):
+    """The track in Instagram's own library, as {"audio_id", "title", "display_artist"...}, or SongError."""
+    if not fb_token(cfg):
+        raise SongError("songs need a Facebook-login token")
+    key = (acct["name"], want.get("title"))
+    if key not in _songs:
+        ig, must, never = account(cfg, acct), [w.lower() for w in want.get("must", [])], [w.lower() for w in want.get("never", [])]
+        seen, hit, trouble = [], None, ""
+        for q in want.get("search") or [want["title"]]:
+            try:
+                r = api(cfg, "GET", "ig_audio", {"audio_type": "music", "user_id": ig, "search_query": q})
+            except ApiError as e:
+                trouble = str(e)
+                continue
+            for a in r.get("audio") or r.get("data") or []:
+                name = f"{a.get('title', '')} {a.get('display_artist', '')}"
+                seen.append(name.strip())
+                if not hit and a.get("audio_id") and all(w in name.lower() for w in must) and not any(w in name.lower() for w in never):
+                    hit = a
+            if hit:
+                break
+        _songs[key] = hit or trouble or "not in the list Instagram gives us" + (f" (it offers: {'; '.join(seen[:5])})" if seen else "")
+    if isinstance(_songs[key], str):
+        raise SongError(f"song \"{want.get('title')}\": {_songs[key]}")
+    return _songs[key]
+
+
+def with_song(cfg, acct, item, params):
+    """Adds the song to the settings of a new reel."""
+    want = item.get("song")
+    if not want:
+        return params
+    a = find_song(cfg, acct, want)
+    params["audio_configuration"] = json.dumps({"audio_id": str(a["audio_id"]), "audio_volume": int(want.get("volume", 30)), "video_volume": 100})
+    log(f"Song for {item['id']}: {a.get('title')} - {a.get('display_artist')}")
+    return params
+
+
+def public_link(acct, item):
+    """The video's address in the public videos branch: the way in that Meta documents for reels with a song."""
+    repo, ref = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("VIDEO_REF")
+    return f"https://raw.githubusercontent.com/{repo}/{ref}/{acct['videos']}/{urllib.parse.quote(item['file'])}" if repo and ref else None
+
+
+def cmd_song():
+    """Only looks: does Instagram offer us the songs that waiting videos ask for? Posts nothing."""
+    cfg = load_cfg()
+    for acct in load_accounts(cfg):
+        wants = {w["title"]: w for w in [m.get("song") for m in load_json(os.path.join(acct["videos_dir"], "manifest.json"), [])] if w}
+        if acct["main"]:
+            wants.setdefault(SERIES_SONG["title"], SERIES_SONG)
+        for w in wants.values():
+            try:
+                a = find_song(cfg, acct, w)
+                print(f"@{acct['name']}: SONG FOUND: {a.get('title')} - {a.get('display_artist')}, {int(a.get('duration_in_ms') or 0) / 1000:.0f} s, id {a['audio_id']}")
+            except ApiError as e:
+                print(f"@{acct['name']}: SONG MISSING - {e}")
+
+
+SERIES_SONG = {"title": "Voyage Voyage (Electro Edit)", "artist": "Desireless", "search": ["voyage voyage electro edit", "voyage voyage desireless", "voyage voyage"],
+               "must": ["voyage voyage", "electro"], "never": ["slowed", "sped"], "volume": 30}
+
+
 def post_one(cfg, acct, item, tunnel, trial=False):
     ig = account(cfg, acct)
     params = {"media_type": "REELS", "caption": item.get("caption", ""),
               "share_to_feed": "true", "thumb_offset": str(item.get("thumb_offset_ms", cfg["thumb_offset_ms"]))}
     if trial:
         params["trial_params"] = json.dumps({"graduation_strategy": "SS_PERFORMANCE"})
+    with_song(cfg, acct, item, params)
     log(f"Uploading {item['id']} to {acct['name']} ...")
-    if tunnel is None:
+    link = public_link(acct, item) if item.get("song") else None
+    if link:
+        cid = api(cfg, "POST", f"{ig}/media", dict(params, video_url=link), timeout=120)["id"]
+    elif tunnel is None:
         params["upload_type"] = "resumable"
         made = api(cfg, "POST", f"{ig}/media", params, timeout=120)
         cid = made["id"]
@@ -438,7 +512,16 @@ def post_one(cfg, acct, item, tunnel, trial=False):
 def post_account(cfg, acct, count, trial):
     sync_existing(cfg, acct)
     used, total = quota(cfg, acct)
-    items = queue(acct)[:count]
+    items = []
+    for it in queue(acct):                                  # a video whose song isn't available waits; the next one goes
+        if len(items) == count:
+            break
+        try:
+            if it.get("song"):
+                find_song(cfg, acct, it["song"])
+            items.append(it)
+        except SongError as e:
+            log(f"FAILED to add the song, {it['id']} waits: {e}")
     if not items:
         log(f"Nothing left to post on {acct['name']}. Ask Claude for the next batch.")
         return
@@ -694,6 +777,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("check")
+    sub.add_parser("song")
     p = sub.add_parser("post")
     p.add_argument("--count", type=int, default=1)
     p.add_argument("--trial", action="store_true")
@@ -713,6 +797,8 @@ if __name__ == "__main__":
     a = ap.parse_args()
     if a.cmd == "check":
         cmd_check()
+    elif a.cmd == "song":
+        cmd_song()
     elif a.cmd == "post":
         cmd_post(a.count, a.trial, a.account)
     elif a.cmd == "run":
