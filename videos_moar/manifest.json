@@ -419,5 +419,17 @@
   "duration": 19.7,
   "made_by": "local-ai",
   "fact_id": "fx_quinoa"
+ },
+ {
+  "id": "ai_20261227_195441",
+  "file": "ai_20261227_195441.mp4",
+  "format": "daily_fact",
+  "activity": "everyday_myth",
+  "ending": "follow",
+  "hook": "cucumbers are fruits. rhubarb isn't.",
+  "caption": "cucumbers are fruits. rhubarb isn't. 🥒\n\nIn botany, a fruit is the ripened ovary of a flower with its seeds, so a cucumber is a fruit. The part of rhubarb we cook is a leaf stalk, called a petiole. It is grouped with the vegetables, but it's used like a fruit because it tastes so tart.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #food #rhubarb #science #animation",
+  "duration": 22.0,
+  "made_by": "local-ai",
+  "fact_id": "fx_rhubarb"
  }
 ]
