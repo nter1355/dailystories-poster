@@ -442,9 +442,33 @@ def public_link(acct, item):
     return f"https://raw.githubusercontent.com/{repo}/{ref}/{acct['videos']}/{urllib.parse.quote(item['file'])}" if repo and ref else None
 
 
-def cmd_song():
-    """Only looks: does Instagram offer us the songs that waiting videos ask for? Posts nothing."""
+def cmd_song(find=(), ids=()):
+    """Only looks: does Instagram offer us the songs that waiting videos ask for? Posts nothing.
+    song --find voyage_voyage desireless   lists everything Instagram has for those words
+    song --id 123 456                      looks a sound up by its number"""
     cfg = load_cfg()
+    if find or ids:
+        acct = next(a for a in load_accounts(cfg) if a["main"])
+        ig = account(cfg, acct)
+        say = lambda a: print("   ", " | ".join(str(a.get(k)) for k in ("title", "display_artist", "ig_username", "duration_in_ms", "audio_type", "audio_id", "id") if a.get(k)))
+        for i in ids:
+            for more in ({}, {"fields": "title,display_artist,audio_id,duration_in_ms"}):
+                try:
+                    print(f"id {i} {'with fields' if more else ''}")
+                    say(api(cfg, "GET", str(i), {"user_id": ig, **more}))
+                except ApiError as e:
+                    print("    no:", e)
+        for q in find:
+            for kind in ("music", "original_sound"):
+                try:
+                    r = api(cfg, "GET", "ig_audio", {"audio_type": kind, "user_id": ig, "search_query": q.replace("_", " ")})
+                    got = r.get("audio") or r.get("data") or []
+                    print(f"{kind} for \"{q}\": {len(got)}")
+                    for a in got:
+                        say(a)
+                except ApiError as e:
+                    print(f"{kind} for \"{q}\": no: {e}")
+        return
     for acct in load_accounts(cfg):
         wants = {w["title"]: w for w in [m.get("song") for m in load_json(os.path.join(acct["videos_dir"], "manifest.json"), [])] if w}
         if acct["main"]:
@@ -777,7 +801,9 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("check")
-    sub.add_parser("song")
+    sg = sub.add_parser("song")
+    sg.add_argument("--find", nargs="*", default=[])
+    sg.add_argument("--id", nargs="*", default=[])
     p = sub.add_parser("post")
     p.add_argument("--count", type=int, default=1)
     p.add_argument("--trial", action="store_true")
@@ -798,7 +824,7 @@ if __name__ == "__main__":
     if a.cmd == "check":
         cmd_check()
     elif a.cmd == "song":
-        cmd_song()
+        cmd_song(a.find, a.id)
     elif a.cmd == "post":
         cmd_post(a.count, a.trial, a.account)
     elif a.cmd == "run":
