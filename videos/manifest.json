@@ -494,5 +494,17 @@
   "duration": 27.2,
   "made_by": "local-ai",
   "idea_id": "lt_dinner"
+ },
+ {
+  "id": "ai_20261228_1342",
+  "file": "ai_20261228_1342.mp4",
+  "format": "leo_situation",
+  "activity": "leo_home",
+  "ending": "cliffhanger",
+  "hook": "my mom let him babysit. he takes everything literally",
+  "caption": "Leo babysat for one hour 💀\n\nwhat should Leo watch next?\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
+  "duration": 28.0,
+  "made_by": "local-ai",
+  "idea_id": "lt_babysit"
  }
 ]
