@@ -383,5 +383,17 @@
   "duration": 21.4,
   "made_by": "local-ai",
   "fact_id": "fx_celery"
+ },
+ {
+  "id": "ai_20261227_195103",
+  "file": "ai_20261227_195103.mp4",
+  "format": "daily_fact",
+  "activity": "everyday_myth",
+  "ending": "follow",
+  "hook": "grapes are berries. mulberries aren't.",
+  "caption": "grapes are berries. mulberries aren't. 🍇\n\nIn botany, a berry is a fleshy fruit that grows from a single flower with a single ovary, and grapes are a classic example. A mulberry is a multiple fruit: many small fruits from many flowers, joined into one.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #food #grapes #science #animation",
+  "duration": 19.9,
+  "made_by": "local-ai",
+  "fact_id": "fx_mulberry"
  }
 ]
