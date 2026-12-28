@@ -24,12 +24,37 @@ def _f(x):
         return 0.0
 
 
+DROP = "+drop"  # at the end of the "activity" note = this video has the "Do that again" drop in it
+
+
 def angle_of(row):
     if row["id"] in LEGACY:
         return LEGACY[row["id"]]
     if row.get("format") == "literal_friend":
         return "leo_numbered_part"
-    return row.get("activity") or row.get("format") or "?"
+    a = row.get("activity") or row.get("format") or "?"
+    return a[:-len(DROP)] if a.endswith(DROP) else a
+
+
+def has_drop(row):
+    return (row.get("activity") or "").endswith(DROP)
+
+
+def drop_compare(rows, fmt="fried"):
+    """Does "Do that again" still work? Only within one series, so it isn't Leo against fried.
+    -> {"with": (median views, videos), "without": (...), "use": share of the next videos that should have it}"""
+    out = {}
+    for name, want in (("with", True), ("without", False)):
+        v = [_f(r["views"]) for r in rows if r.get("format") == fmt and has_drop(r) == want]
+        out[name] = (statistics.median(v) if v else 0.0, len(v))
+    (a, n), (b, m) = out["with"], out["without"]
+    if n < 4:
+        out["use"] = 1.0                                    # Narek wants it: every video, until there is something to compare
+    elif m < 3:
+        out["use"] = .75                                    # now and then one without, or we never know
+    else:
+        out["use"] = .85 if a >= b * 1.1 else .35 if b >= a * 1.1 else .6
+    return out
 
 
 def rows_from(text):
