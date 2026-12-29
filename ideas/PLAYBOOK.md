@@ -51,7 +51,8 @@ word_names, animal_myth.
 ## The fried series (fried.json): "You're so fucking fried ..."
 
 Only on the Leo page, one a day at most; the PC mixes them so each day gets one fried and one Leo. **Only this series swears.** Leo and
-the facts page stay clean, and so do the captions of the fried videos. Films are made by hand on the PC, so an idea here can wait a while.
+the facts page stay clean, and so do the captions of the fried videos. The PC films them by itself at night, about one a night, out of a
+ready-made kit of places, people, moves and shots. **`ideas/kit_list.json` is everything it has.** A script that needs something else is skipped, never faked.
 
 ### The shape is fixed, because the song is fixed
 Instagram plays "Voyage Voyage (Electro Edit)" from its first second. The film is built around it (127.5 beats a minute).
@@ -68,11 +69,16 @@ Instagram plays "Voyage Voyage (Electro Edit)" from its first second. The film i
 
 ### One entry
 `id` (fried_gym), `angle`, `hook` (under 60 characters, "you're so fucking fried at the gym"), `caption` (one short joke, no swearing, different
-every time), `place`, `move` (the stupid thing he repeats), `again` (who says "Do that again."), `look_twice`, `script` (a list of lines).
+every time), `place`, `move` (the stupid thing he repeats), `again` (who says "Do that again."), `look_twice`, `script` (a list of lines),
+`plan` (a list of lines: which ready-made picture belongs to which script line).
 - angle: fried_out, fried_travel, fried_work, fried_errand, fried_home. Reuse them, so results add up.
 - script lines: `N [direction for the voice] text | what we see`. N = narrator, other letters = people. `*` before the text = punchline.
   An empty line starts a new passage. `/ .5 | picture` = a pause. Then `--- reality`, `--- silence`, `--- drop` (`~ 2 | picture` = two beats,
   32 in all), `--- calm`. Copy the shape of fried_gym.
+
+- plan: write one with **every new episode**, only with words from `ideas/kit_list.json`. Its first lines explain how, and it has three whole examples.
+  Write the story so the kit can show it: pick `home` and `move` first. Vary the shots, never the same one three times in a row, and use the move early
+  in the story, so everybody knows it when the drop comes. `tools/check_ideas.py` says what is wrong with a plan.
 
 ### Rules for a script
 - 100 to 140 words, reveal after at most 20, 3 to 6 swears, no line over 17 words. `tools/check_ideas.py` checks all of it.
