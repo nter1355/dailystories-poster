@@ -7,30 +7,32 @@ less-tried one the rest. Add ideas here; never delete used ones. Run `tools/repo
 
 ## Findings (update these when the numbers change; small samples, so treat as bets)
 
-2026-12-27 (views at 24 h or more unless noted)
+2026-12-28 (views at 24 h or more unless noted)
 - @the.moar.u.know: the winner is one hook shape: two foods you know, sorted into the opposite plant groups, said flatly ("X are
-  berries. Y aren't."). Bananas 2,065 views (31% swiped away in 3 s), watermelons 1,473 (39%), peanuts 862 (38%). Three videos,
+  berries. Y aren't."). Bananas 2,066 views (31% swiped away in 3 s), watermelons 1,478 (39%), peanuts 866 (38%). Three videos,
   all well above the page's normal of about 335.
-- One food with a twist is NOT that winner: wasabi 334 (60% swiped away), baby carrots 303 (59%), green peppers 303 (59%),
-  pencil 302 (69%). Four videos, all at or below normal. Prefer two things and a group over "X is really Y".
+- One food with a twist is NOT that winner: wasabi 336 (60% swiped away), green peppers 312 (59%), baby carrots 310 (59%),
+  pencil 308 (69%), white chocolate 277 (58%). Five videos, all about normal or below. Prefer two things and a group over "X is really Y".
 - The everyday_myth tag mixes those two groups, so its score hides the difference. Judge by hook shape as well as by tag.
-- Best outside food: "lightning is hotter than the sun?" 1,199, 44%. The other comparisons got 323 to 358, so it may be a one-off.
-- Space, history, animals, trivia, school_myth: 270 to 413 views, 49 to 62% swiped away. Boiling water (kitchen_science) 280, 64%.
-  Hidden purpose (jeans pocket) 244, the lowest settled video there. One video each for the last two.
+- Best outside food: "lightning is hotter than the sun?" 1,199, 44%. The other comparisons got 332 to 362, so it may be a one-off.
+- Space, history, animals, trivia, school_myth: 276 to 418 views, 49 to 62% swiped away. Boiling water (kitchen_science, one video)
+  295, 65%.
+- 2026-12-28: hidden_purpose is ordinary at best after two videos: keyboard bumps 336 (63%), jeans pocket 251 (54%). No more for now.
 - On this page few early swipes and many views go together. On Leo they don't (cook: 41%, 699 views; pt. 8: 30%, 159 views).
 - Saves and shares are too few to steer by: bananas has all 8 saves on that page.
-- 2026-12-27: six more sorting videos are queued (celery, mulberry, pistachio, quinoa, rhubarb, vanilla).
-- 2026-12-27: new test tag animal_myth uses the winning two-thing hook on animals, to see if the hook or the food does the work.
-- @dailystories1355: first one 1,893 views. Since then the best is "my mom let him cook" 699 (one video), then airport 357, gym 327,
-  work 265. Birthday 191, soccer 174, date 156, new year's 134, school 128, christmas 127. Parts 2 to 11: 128 to 202.
+- Six more sorting videos are waiting to post (celery, mulberry, pistachio, quinoa, rhubarb, vanilla). They are the real test of the
+  hook shape. Don't write more one-food twists until they have results.
+- Test tag animal_myth uses the winning two-thing hook on animals, to see if the hook or the food does the work.
+- @dailystories1355: first one 1,893 views. Since then the best is "my mom let him cook" 699 (one video), then airport 358, gym 328,
+  work 265, questions 216 (33 h). Birthday 192, soccer 177, road trip 177 (27 h), date 156, new year's 134, school 128, christmas 127.
+  Parts 2 to 11: 128 to 202.
 - Story hooks are not a proven winner: the second one, sleepover, got 175 against 699 for cook.
 - Place hooks are mixed: airport, gym and work (jobs or staff giving Leo orders) beat every numbered part; the other places did
   not. One video each. Keep some staff-gives-orders places in the unused list next to the story hooks.
-- leo_situation scores 3.5 only because of the very first video; soccer and new year's were ordinary. Don't add more under it.
-- Too young to judge: questions 199 at 10 h, road trip 168 at 4 h, white chocolate 255 at 8 h, keyboard bumps 231 at 1 h.
+- leo_situation scores high only because of the very first video; soccer, new year's and road trip were ordinary. Don't add more under it.
+- Too young to judge: dog sitter 138 at 9 h, first fried video (gym) 167 at 3 h, ketchup (food_origin) 263 at 7 h.
 - Christmas shows 87 s average watch time, longer than any normal value here. Treat it as a stats glitch.
-- Tests not posted yet: leo_music, leo_idioms, leo_stage, leo_movie, leo_restaurant, leo_moving, food_origin, word_names,
-  animal_myth.
+- Tests not posted yet: leo_music, leo_idioms, leo_stage, leo_movie, leo_restaurant, leo_moving, word_names, animal_myth.
 
 ## Leo ideas (leo_themes.json)
 Hook under 60 characters: "my friend takes everything literally <somewhere>" or a small story ("my mom let him cook. he takes..."). 3 or 4 gags. A gag = a normal phrase that
