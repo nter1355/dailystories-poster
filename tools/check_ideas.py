@@ -11,6 +11,7 @@ BAD = re.compile(r"(?i)\b(dead|death|die[ds]?|dying|kill\w*|murder\w*|gun\w*|bul
 BADE = "\U0001F52B\U0001F4A3\U0001F52A\u2694\U0001F489\U0001F48A\U0001F37A\U0001F377\U0001F6AC\u2620\U0001F351\U0001F346\U0001F4A9"
 sys.path.insert(0, os.path.join(HERE, "tools"))
 import fried_rules
+import plan_rules
 err = []
 used_hooks = {}
 for fn in ("leo_themes.json", "facts.json", "fried.json"):
@@ -42,6 +43,8 @@ for fn in ("leo_themes.json", "facts.json", "fried.json"):
                 err.append("%s: no swearing in the caption" % w)
             try:
                 err += ["%s: %s" % (w, x) for x in fried_rules.problems(fried_rules.from_idea(i))[0]]
+                if i.get("plan"):
+                    err += ["%s: %s" % (w, x) for x in plan_rules.problems(i, fried_rules.from_idea(i)["lines"])]
             except (AssertionError, KeyError, ValueError) as e:
                 err.append("%s: can't read the script: %s" % (w, e))
         elif re.search(r"(?i)fuck|shit|\bass\b|bitch|damn", txt):
