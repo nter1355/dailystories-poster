@@ -1,35 +1,37 @@
 id,format,activity,ending,hook,hours_live,views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,permalink,trial
-ep01_literal,literal_friend,comedy,cliffhanger,my friend takes everything literally,293.1,1893,1434,30,0,2,1,36,13596,19877807,34.9,https://www.instagram.com/reel/Dg_b_YHMpiu/,False
-v10_reunion_glowup_hookB,reunion_countdown,fitness,glory,nobody at his school knew his name. 30 days later...,294.7,150,114,0,0,0,0,0,7486,883372,50.4,https://www.instagram.com/reel/Dg_RBSstYeR/,False
-v09_party_carry_hookB,party_except_me,gym,twist,"while they partied, he lifted",296.7,134,110,0,0,0,0,0,7692,853900,37.3,https://www.instagram.com/reel/Dg_DSAthhlS/,False
-v08_party_landlord_hookB,party_except_me,study,twist,everyone partied in college except him,298.7,213,171,3,0,1,0,4,8453,1437067,38.2,https://www.instagram.com/reel/Dg-1pmuuHvC/,False
-v07_party_hoops_hookB,party_except_me,basketball,glory,bro chose the court over the club,300.7,159,136,0,0,0,0,0,7375,980877,38.6,https://www.instagram.com/reel/Dg-n0kfsdgq/,False
-v06_dunk_summer,doubters,basketball,glory,everybody laughed when he said he'd dunk by summer,314.7,202,149,3,0,0,0,3,10438,1607469,44.7,https://www.instagram.com/reel/Dg9HrqNsIDS/,False
-v05_reunion_cancelled,reunion_countdown,fitness,twist,bro has 30 days before his high school reunion,316.7,179,136,0,0,0,0,0,7167,974765,46.3,https://www.instagram.com/reel/Dg858wxu0nh/,False
-v04_reunion_glowup,reunion_countdown,fitness,glory,bro has 30 days before his high school reunion,318.7,170,129,1,0,0,0,1,7528,986205,48.1,https://www.instagram.com/reel/Dg8sOlciKi3/,False
-v03_party_carry,party_except_me,gym,twist,in this town everybody goes out partying except me,320.7,206,180,4,0,0,0,4,7057,1263287,39,https://www.instagram.com/reel/Dg8efOvqAlm/,False
-v02_party_landlord,party_except_me,study,twist,in this town everybody goes out partying except me,322.7,222,177,2,0,0,0,2,8131,1488091,29.6,https://www.instagram.com/reel/Dg8Q3sqR1Ty/,False
-v01_party_hoops,party_except_me,basketball,glory,in this town everybody goes out partying except me,324.7,203,171,1,0,0,0,1,20022,3463857,44.4,https://www.instagram.com/reel/Dg8DFURB-0s/,False
-ep02_literal,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 2,267.4,152,124,1,0,0,0,1,11742,1491236,31.5,https://www.instagram.com/reel/DhCMmyGzk9m/,False
-ep03_literal,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 3,249.7,156,115,1,0,0,0,1,9458,1116086,36.8,https://www.instagram.com/reel/DhEGP4FFy-Q/,False
-ai_20261217_1106,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 4,243.4,173,126,1,0,0,0,1,12728,1591085,31.5,https://www.instagram.com/reel/DhExrXMOqAV/,False
-ai_20261217_1113,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 5,225.3,170,128,1,0,0,0,1,10831,1418957,30.5,https://www.instagram.com/reel/DhGts2dondN/,False
-ai_20261217_1303,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 6,219.6,157,130,3,0,0,0,3,6692,883376,49.2,https://www.instagram.com/reel/DhHVE0FsyeH/,False
-ai_20261217_1930,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 7,201.5,166,135,1,0,0,0,1,10545,1423674,35.8,https://www.instagram.com/reel/DhJRDDGJ6Yx/,False
-ai_20261218_1326,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 8,195.7,159,122,0,0,0,0,0,12211,1477638,30,https://www.instagram.com/reel/DhJ492jsDkY/,False
-ai_20261218_1920,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 9,177.4,161,140,0,0,0,0,0,8918,1266375,35.5,https://www.instagram.com/reel/DhL2rwyz67i/,False
-ai_20261219_1539,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 10,171.7,202,155,3,1,3,0,8,12073,1871417,29.9,https://www.instagram.com/reel/DhMdo4cT91O/,False
-ai_20261219_1917,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 11,153.3,128,105,1,0,0,0,1,9324,997762,41.5,https://www.instagram.com/reel/DhOcNzNK-s6/,False
-c_20261221_lt_date,leo_situation,leo_date,punchline,my friend takes everything literally on a date,146.0,156,131,2,0,0,0,2,9150,1217067,32.6,https://www.instagram.com/reel/DhPObINOpND/,False
-c_20261221_lt_work,leo_situation,leo_work,punchline,my friend takes everything literally at work,129.7,265,221,7,0,3,0,10,9851,2196993,42.3,https://www.instagram.com/reel/DhQ9--nBn16/,False
-c_20261221_lt_kitchen,leo_situation,leo_home,punchline,my mom let him cook. he takes everything literally,123.7,699,592,5,0,0,0,5,9602,5646049,41,https://www.instagram.com/reel/DhRnaUYJXqL/,False
-c_20261221_lt_school,leo_situation,leo_school,punchline,my friend takes everything literally at school,105.7,128,102,1,0,0,0,1,9850,1034282,47.1,https://www.instagram.com/reel/DhTjHUBNseL/,False
-c_20261221_lt_airport,leo_situation,leo_airport,punchline,my friend takes everything literally at the airport,99.5,357,313,3,0,0,0,3,9967,3119789,34.3,https://www.instagram.com/reel/DhUNem-giU9/,False
-c_20261221_lt_christmas,leo_situation,leo_holiday,punchline,my friend takes everything literally on christmas,81.7,127,102,1,0,0,0,1,86906,8951360,39.8,https://www.instagram.com/reel/DhWH_eIgQ-R/,False
-c_20261221_lt_gym,leo_situation,leo_gym,punchline,my friend takes everything literally at the gym,75.4,327,273,1,0,0,0,1,9579,2586389,34.2,https://www.instagram.com/reel/DhWy1gKNt5-/,False
-ai_20261221_2051,leo_situation,leo_home,cliffhanger,never invite him over. he takes everything literally,57.2,175,163,0,0,0,0,0,5855,977932,41.9,https://www.instagram.com/reel/DhYvqEZCZCQ/,False
-ai_20261221_2053,leo_situation,leo_party,cliffhanger,my friend takes everything literally at my birthday,51.5,191,159,1,0,0,0,1,9354,1478005,44.6,https://www.instagram.com/reel/DhZXAkaTStv/,False
-ai_20261222_2147,leo_situation,leo_situation,cliffhanger,my friend takes everything literally on new year's,33.4,134,110,0,0,0,0,0,11649,1269772,43.1,https://www.instagram.com/reel/DhbTBGIoOVb/,False
-ai_20261222_2149,leo_situation,leo_situation,cliffhanger,my friend takes everything literally at soccer,27.2,174,143,1,0,0,0,1,8947,1297389,36.8,https://www.instagram.com/reel/Dhb-AdPRTJq/,False
-ai_20261223_1305,leo_situation,leo_questions,cliffhanger,never ask him a question. he takes it literally,9.6,199,165,1,0,0,0,1,10956,1829659,35.8,https://www.instagram.com/reel/Dhd3B9BTRcW/,False
-ai_20261223_1926,leo_situation,leo_situation,cliffhanger,my friend takes everything literally on a road trip,3.6,168,132,0,1,0,0,1,9610,1297352,39.6,https://www.instagram.com/reel/DhegCICSDal/,False
+ep01_literal,literal_friend,comedy,cliffhanger,my friend takes everything literally,316.7,1893,1434,30,0,2,1,36,13596,19877807,34.9,https://www.instagram.com/reel/Dg_b_YHMpiu/,False
+v10_reunion_glowup_hookB,reunion_countdown,fitness,glory,nobody at his school knew his name. 30 days later...,318.3,150,114,0,0,0,0,0,7486,883372,50.4,https://www.instagram.com/reel/Dg_RBSstYeR/,False
+v09_party_carry_hookB,party_except_me,gym,twist,"while they partied, he lifted",320.3,134,110,0,0,0,0,0,7692,853900,37.3,https://www.instagram.com/reel/Dg_DSAthhlS/,False
+v08_party_landlord_hookB,party_except_me,study,twist,everyone partied in college except him,322.3,213,171,3,0,1,0,4,8453,1437067,38.2,https://www.instagram.com/reel/Dg-1pmuuHvC/,False
+v07_party_hoops_hookB,party_except_me,basketball,glory,bro chose the court over the club,324.3,159,136,0,0,0,0,0,7375,980877,38.6,https://www.instagram.com/reel/Dg-n0kfsdgq/,False
+v06_dunk_summer,doubters,basketball,glory,everybody laughed when he said he'd dunk by summer,338.3,202,149,3,0,0,0,3,10438,1607469,44.7,https://www.instagram.com/reel/Dg9HrqNsIDS/,False
+v05_reunion_cancelled,reunion_countdown,fitness,twist,bro has 30 days before his high school reunion,340.3,179,136,0,0,0,0,0,7167,974765,46.3,https://www.instagram.com/reel/Dg858wxu0nh/,False
+v04_reunion_glowup,reunion_countdown,fitness,glory,bro has 30 days before his high school reunion,342.3,170,129,1,0,0,0,1,7528,986205,48.1,https://www.instagram.com/reel/Dg8sOlciKi3/,False
+v03_party_carry,party_except_me,gym,twist,in this town everybody goes out partying except me,344.3,206,180,4,0,0,0,4,7057,1263287,39,https://www.instagram.com/reel/Dg8efOvqAlm/,False
+v02_party_landlord,party_except_me,study,twist,in this town everybody goes out partying except me,346.3,222,177,2,0,0,0,2,8131,1488091,29.6,https://www.instagram.com/reel/Dg8Q3sqR1Ty/,False
+v01_party_hoops,party_except_me,basketball,glory,in this town everybody goes out partying except me,348.3,203,171,1,0,0,0,1,20022,3463857,44.4,https://www.instagram.com/reel/Dg8DFURB-0s/,False
+ep02_literal,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 2,291.0,152,124,1,0,0,0,1,11742,1491236,31.5,https://www.instagram.com/reel/DhCMmyGzk9m/,False
+ep03_literal,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 3,273.3,156,115,1,0,0,0,1,9458,1116086,36.8,https://www.instagram.com/reel/DhEGP4FFy-Q/,False
+ai_20261217_1106,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 4,267.0,173,126,1,0,0,0,1,12728,1591085,31.5,https://www.instagram.com/reel/DhExrXMOqAV/,False
+ai_20261217_1113,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 5,248.9,170,128,1,0,0,0,1,10831,1418957,30.5,https://www.instagram.com/reel/DhGts2dondN/,False
+ai_20261217_1303,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 6,243.2,157,130,3,0,0,0,3,6692,883376,49.2,https://www.instagram.com/reel/DhHVE0FsyeH/,False
+ai_20261217_1930,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 7,225.1,166,135,1,0,0,0,1,10545,1423674,35.8,https://www.instagram.com/reel/DhJRDDGJ6Yx/,False
+ai_20261218_1326,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 8,219.3,159,122,0,0,0,0,0,12211,1477638,30,https://www.instagram.com/reel/DhJ492jsDkY/,False
+ai_20261218_1920,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 9,201.0,161,140,0,0,0,0,0,8918,1266375,35.5,https://www.instagram.com/reel/DhL2rwyz67i/,False
+ai_20261219_1539,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 10,195.3,202,155,3,1,3,0,8,12073,1871417,29.9,https://www.instagram.com/reel/DhMdo4cT91O/,False
+ai_20261219_1917,literal_friend,comedy,cliffhanger,my friend takes everything literally pt. 11,176.9,128,105,1,0,0,0,1,9324,997762,41.5,https://www.instagram.com/reel/DhOcNzNK-s6/,False
+c_20261221_lt_date,leo_situation,leo_date,punchline,my friend takes everything literally on a date,169.6,156,131,2,0,0,0,2,9150,1217067,32.6,https://www.instagram.com/reel/DhPObINOpND/,False
+c_20261221_lt_work,leo_situation,leo_work,punchline,my friend takes everything literally at work,153.3,265,221,7,0,3,0,10,9851,2196993,42.3,https://www.instagram.com/reel/DhQ9--nBn16/,False
+c_20261221_lt_kitchen,leo_situation,leo_home,punchline,my mom let him cook. he takes everything literally,147.3,699,592,5,0,0,0,5,9602,5646049,41,https://www.instagram.com/reel/DhRnaUYJXqL/,False
+c_20261221_lt_school,leo_situation,leo_school,punchline,my friend takes everything literally at school,129.3,128,102,1,0,0,0,1,9850,1034282,47.1,https://www.instagram.com/reel/DhTjHUBNseL/,False
+c_20261221_lt_airport,leo_situation,leo_airport,punchline,my friend takes everything literally at the airport,123.1,358,314,3,0,0,0,3,9938,3120686,34.5,https://www.instagram.com/reel/DhUNem-giU9/,False
+c_20261221_lt_christmas,leo_situation,leo_holiday,punchline,my friend takes everything literally on christmas,105.3,127,102,1,0,0,0,1,86906,8951360,39.8,https://www.instagram.com/reel/DhWH_eIgQ-R/,False
+c_20261221_lt_gym,leo_situation,leo_gym,punchline,my friend takes everything literally at the gym,99.0,328,274,1,0,0,0,1,9553,2589004,34.4,https://www.instagram.com/reel/DhWy1gKNt5-/,False
+ai_20261221_2051,leo_situation,leo_home,cliffhanger,never invite him over. he takes everything literally,80.9,175,163,0,0,0,0,0,5855,977932,41.9,https://www.instagram.com/reel/DhYvqEZCZCQ/,False
+ai_20261221_2053,leo_situation,leo_party,cliffhanger,my friend takes everything literally at my birthday,75.1,192,160,1,0,0,0,1,9301,1478938,44.9,https://www.instagram.com/reel/DhZXAkaTStv/,False
+ai_20261222_2147,leo_situation,leo_situation,cliffhanger,my friend takes everything literally on new year's,57.1,134,110,0,0,0,0,0,11559,1271511,43.1,https://www.instagram.com/reel/DhbTBGIoOVb/,False
+ai_20261222_2149,leo_situation,leo_situation,cliffhanger,my friend takes everything literally at soccer,50.8,177,144,1,0,0,0,1,8919,1302274,36.6,https://www.instagram.com/reel/Dhb-AdPRTJq/,False
+ai_20261223_1305,leo_situation,leo_questions,cliffhanger,never ask him a question. he takes it literally,33.2,216,179,2,0,0,0,2,11083,1995059,36,https://www.instagram.com/reel/Dhd3B9BTRcW/,False
+ai_20261223_1926,leo_situation,leo_situation,cliffhanger,my friend takes everything literally on a road trip,27.2,177,138,0,1,0,0,1,9416,1327796,39.3,https://www.instagram.com/reel/DhegCICSDal/,False
+ai_20261224_1428,leo_situation,leo_situation,cliffhanger,he watched my dog. he takes everything literally,8.9,138,111,0,0,0,0,0,12469,1396634,37.8,https://www.instagram.com/reel/DhgdzdBCtU5/,False
+ai_20261228_141609,fried,fried_out+drop,calm_line,you're so fucking fried at the gym,3.2,167,141,4,0,3,1,9,21075,3055908,35.6,https://www.instagram.com/reel/DhhElBhtI09/,False
