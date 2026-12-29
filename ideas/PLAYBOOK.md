@@ -64,14 +64,14 @@ Instagram plays "Voyage Voyage (Electro Edit)" from its first second. The film i
 | 0 to 4.5 s | "You're so fucking fried ..." and the reveal. Something already moves in the first picture, and something is wrong in it |
 | 4.5 to 34 s | The story gets bigger and dumber. The narrator is completely serious |
 | 34 to 40 s | Snap back to reality: everybody sees what he's really doing |
-| 40.0 to 41.6 s | Total silence, one tight face: "Do that again." |
-| 41.65 s | THE DROP. He does it again, colour and light flip in the same picture |
+| 40.0 to 41.6 s | Total silence. Somebody next to him (`again`) does the stupid thing, once. HE stares and says: "Do that again." |
+| 41.65 s | THE DROP. They do it again, then he does, colour and light flip in the same picture |
 | to 56.7 s | 32 beats of music video, nobody talks. One joins, then three, then everybody, then something that can't dance |
-| to 58.4 s | Hard cut to calm. One last line that links back to the hook |
+| to 58.4 s | Hard cut to calm. The switch guy, who is in every episode, flicks his light switch: the party is back, and off. HE says "Do that again." and the light goes on. The PC adds this scene by itself |
 
 ### One entry
 `id` (fried_gym), `angle`, `hook` (under 60 characters, "you're so fucking fried at the gym"), `caption` (one short joke, no swearing, different
-every time), `place`, `move` (the stupid thing he repeats), `again` (who says "Do that again."), `look_twice`, `script` (a list of lines),
+every time), `place`, `move` (the stupid thing he repeats), `again` (who does the stupid thing in the silence), `look_twice`, `script` (a list of lines),
 `plan` (a list of lines: which ready-made picture belongs to which script line).
 - angle: fried_out, fried_travel, fried_work, fried_errand, fried_home. Reuse them, so results add up.
 - script lines: `N [direction for the voice] text | what we see`. N = narrator, other letters = people. `*` before the text = punchline.
@@ -85,7 +85,8 @@ every time), `place`, `move` (the stupid thing he repeats), `again` (who says "D
 ### Rules for a script
 - 100 to 140 words, reveal after at most 20, 3 to 6 swears, no line over 17 words. `tools/check_ideas.py` checks all of it.
 - What he repeats is **the stupid thing from this episode**, never a normal dance, and it reads in one second without sound.
-- "Do that again." is said by the person you'd least expect, and by someone else every time.
+- **He is the one who says "Do that again.", never the others.** In the silence it is one line: `O [stunned, quiet] "Do that again." | who does it, and how`. That is the person
+  you'd least expect, and somebody else every time. It has to make sense: they saw him do it, now they do it. The calm line is always `O [calm, certain] "Do that again." | the switch guy`.
 - Every line has a direction for the voice, like for an actor. Never slow, breathy or whispering for the narrator.
 - One thing in the picture you only notice the second time.
 - He's an adult (early 20s) whose brain is fried from no sleep, finals, scrolling or a double shift. No weed, drugs, alcohol or vapes, shown,

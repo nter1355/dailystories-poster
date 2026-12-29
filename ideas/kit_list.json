@@ -3,11 +3,11 @@
  "how_to_add_an_episode": [
   "Add an entry to ideas/fried.json: id (fried_<name>), angle, place, hook, caption, caption_detail, hashtags, script (list of lines), and plan (list of lines).",
   "script: like the entries that are there. plan: which picture belongs to every line. With a plan the pictures are much better; without one, simple rules pick them.",
-  "Plan, line 1: home=<place> move=<move> again=<who says 'Do that again'> thing=<prop of the move, only if the move needs one> little=<a small funny thing> group=<three people> things=<three things> last=<the thing that fails at the end>",
+  "Plan, line 1: home=<place> move=<move> again=<who does the move in the silence; HE then says 'Do that again'> thing=<prop of the move, only if the move needs one> little=<a small funny thing> group=<three people> things=<three things> last=<the thing that fails at the end>",
   "Plan, then one line for every script line that is NOT in the drop part: <number> <shot> <who,who> key=value ...   Numbers count all script lines from 0 (the music lines too). A _ is a space in signs.",
   "keys: act, act2 (second person), face, face2, thing, second (a second thing), world (another place), light, fx, motion, sign",
-  "The line 'Do that again.' is only: <number> again. The first person in who is the one who speaks.",
-  "Any single emoji can be a thing or a talking person: it becomes a 3D toy. Not allowed: ☪☸♿⚔⚰⚱⛪✝✡卐🌿🍄🍆🍑🍶🍷🍸🍹🍺🍻🍾🏧🏳🏴👅👙💉💊💋💣🔞🔪🔫🕉🕋🕌🕍🖕🗡🚬🛐🛕🥂🥃🧉🧨🩱🩲🪦"
+  "The two lines 'Do that again.' (silence and the end) are only: <number> again. He says both, the PC adds the pictures and the switch guy by itself. In all other lines the first person in who is the one who speaks.",
+  "Any single emoji can be a thing or a talking person: it becomes a 3D toy. Not allowed: ☪☸♿⚔⚰⚱⛪✝✡卐🌿🍁🍄🍆🍑🍶🍷🍸🍹🍺🍻🍾🏧🏳🏴👅👙💉💊💋💣🔞🔪🔫🕉🕋🕌🕍🖕🗡🚬🛐🛕🥂🥃🧉🧨🩱🩲🪦"
  ],
  "places (and what stands there)": {
   "furniture": "sign:SALE, sofa, lamp, rug, recliner, plant, bed, bookcase, clock",
