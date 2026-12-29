@@ -476,6 +476,27 @@
   "idea_id": "lt_groceries"
  },
  {
+  "id": "ai_20261228_182754",
+  "file": "ai_20261228_182754.mp4",
+  "format": "fried",
+  "activity": "fried_travel+drop",
+  "ending": "calm_line",
+  "hook": "you're so fucking fried at the airport",
+  "caption": "now boarding group nine ✈️\n\nwhere should he go next?\n\nAnimated with code. Voices made with AI. Some props: Twemoji, licensed under CC BY 4.0.\n\nSong: \"Voyage Voyage (Electro Edit)\" by Desireless, DJ Allan Back, DJ WS\n\n#animation #3danimation #funny #comedy #relatable",
+  "duration": 58.4,
+  "made_by": "local-ai",
+  "idea_id": "fried_airport",
+  "song": {
+   "title": "Voyage Voyage (Electro Edit)",
+   "ids": [
+    "2007458242961914"
+   ],
+   "volume": 55
+  },
+  "thumb_offset_ms": 43800,
+  "auto": true
+ },
+ {
   "id": "ai_20261225_2033",
   "file": "ai_20261225_2033.mp4",
   "format": "leo_situation",
@@ -488,6 +509,27 @@
   "idea_id": "lt_band"
  },
  {
+  "id": "ai_20261228_205535",
+  "file": "ai_20261228_205535.mp4",
+  "format": "fried",
+  "activity": "fried_travel+drop",
+  "ending": "calm_line",
+  "hook": "you're so fucking fried at the train station",
+  "caption": "please stand clear of the wasabi 🍣\n\nwhere should he go next?\n\nAnimated with code. Voices made with AI. Some props: Twemoji, licensed under CC BY 4.0.\n\nSong: \"Voyage Voyage (Electro Edit)\" by Desireless, DJ Allan Back, DJ WS\n\n#animation #3danimation #funny #comedy #relatable",
+  "duration": 58.4,
+  "made_by": "local-ai",
+  "idea_id": "fried_sushi",
+  "song": {
+   "title": "Voyage Voyage (Electro Edit)",
+   "ids": [
+    "2007458242961914"
+   ],
+   "volume": 55
+  },
+  "thumb_offset_ms": 45800,
+  "auto": true
+ },
+ {
   "id": "ai_20261226_1908",
   "file": "ai_20261226_1908.mp4",
   "format": "leo_situation",
@@ -498,6 +540,27 @@
   "duration": 22.7,
   "made_by": "local-ai",
   "idea_id": "lt_camping"
+ },
+ {
+  "id": "ai_20261228_223620",
+  "file": "ai_20261228_223620.mp4",
+  "format": "fried",
+  "activity": "fried_errand+drop",
+  "ending": "calm_line",
+  "hook": "you're so fucking fried at a restaurant",
+  "caption": "he studied the wrong animals 📝\n\nwhere should he go next?\n\nAnimated with code. Voices made with AI. Some props: Twemoji, licensed under CC BY 4.0.\n\nSong: \"Voyage Voyage (Electro Edit)\" by Desireless, DJ Allan Back, DJ WS\n\n#animation #3danimation #funny #comedy #relatable",
+  "duration": 58.4,
+  "made_by": "local-ai",
+  "idea_id": "fried_menu",
+  "song": {
+   "title": "Voyage Voyage (Electro Edit)",
+   "ids": [
+    "2007458242961914"
+   ],
+   "volume": 55
+  },
+  "thumb_offset_ms": 43800,
+  "auto": true
  },
  {
   "id": "ai_20261226_1958",
@@ -546,71 +609,5 @@
   "duration": 28.0,
   "made_by": "local-ai",
   "idea_id": "lt_babysit"
- },
- {
-  "id": "ai_20261228_182754",
-  "file": "ai_20261228_182754.mp4",
-  "format": "fried",
-  "activity": "fried_travel+drop",
-  "ending": "calm_line",
-  "hook": "you're so fucking fried at the airport",
-  "caption": "now boarding group nine ✈️\n\nwhere should he go next?\n\nAnimated with code. Voices made with AI. Some props: Twemoji, licensed under CC BY 4.0.\n\nSong: \"Voyage Voyage (Electro Edit)\" by Desireless, DJ Allan Back, DJ WS\n\n#animation #3danimation #funny #comedy #relatable",
-  "duration": 58.4,
-  "made_by": "local-ai",
-  "idea_id": "fried_airport",
-  "song": {
-   "title": "Voyage Voyage (Electro Edit)",
-   "ids": [
-    "2007458242961914"
-   ],
-   "volume": 55
-  },
-  "thumb_offset_ms": 43800,
-  "auto": true,
-  "skip": true
- },
- {
-  "id": "ai_20261228_205535",
-  "file": "ai_20261228_205535.mp4",
-  "format": "fried",
-  "activity": "fried_travel+drop",
-  "ending": "calm_line",
-  "hook": "you're so fucking fried at the train station",
-  "caption": "please stand clear of the wasabi 🍣\n\nwhere should he go next?\n\nAnimated with code. Voices made with AI. Some props: Twemoji, licensed under CC BY 4.0.\n\nSong: \"Voyage Voyage (Electro Edit)\" by Desireless, DJ Allan Back, DJ WS\n\n#animation #3danimation #funny #comedy #relatable",
-  "duration": 58.4,
-  "made_by": "local-ai",
-  "idea_id": "fried_sushi",
-  "song": {
-   "title": "Voyage Voyage (Electro Edit)",
-   "ids": [
-    "2007458242961914"
-   ],
-   "volume": 55
-  },
-  "thumb_offset_ms": 45800,
-  "auto": true,
-  "skip": true
- },
- {
-  "id": "ai_20261228_223620",
-  "file": "ai_20261228_223620.mp4",
-  "format": "fried",
-  "activity": "fried_errand+drop",
-  "ending": "calm_line",
-  "hook": "you're so fucking fried at a restaurant",
-  "caption": "he studied the wrong animals 📝\n\nwhere should he go next?\n\nAnimated with code. Voices made with AI. Some props: Twemoji, licensed under CC BY 4.0.\n\nSong: \"Voyage Voyage (Electro Edit)\" by Desireless, DJ Allan Back, DJ WS\n\n#animation #3danimation #funny #comedy #relatable",
-  "duration": 58.4,
-  "made_by": "local-ai",
-  "idea_id": "fried_menu",
-  "song": {
-   "title": "Voyage Voyage (Electro Edit)",
-   "ids": [
-    "2007458242961914"
-   ],
-   "volume": 55
-  },
-  "thumb_offset_ms": 43800,
-  "auto": true,
-  "skip": true
  }
 ]
