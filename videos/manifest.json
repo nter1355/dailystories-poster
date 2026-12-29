@@ -444,6 +444,26 @@
   "idea_id": "lt_chores"
  },
  {
+  "id": "ai_20261228_165655",
+  "file": "ai_20261228_165655.mp4",
+  "format": "fried",
+  "activity": "fried_travel+drop",
+  "ending": "calm_line",
+  "hook": "you're so fucking fried you asked a guy for directions",
+  "caption": "best directions he's ever gotten 🚧\n\nwhere should he go next?\n\nAnimated with code. Voices made with AI.\n\nSong: \"Voyage Voyage (Electro Edit)\" by Desireless, DJ Allan Back, DJ WS\n\n#animation #3danimation #funny #comedy #relatable",
+  "duration": 58.4,
+  "made_by": "local-ai",
+  "idea_id": "fried_cone",
+  "song": {
+   "title": "Voyage Voyage (Electro Edit)",
+   "ids": [
+    "2007458242961914"
+   ],
+   "volume": 55
+  },
+  "thumb_offset_ms": 41900
+ },
+ {
   "id": "ai_20261225_1357",
   "file": "ai_20261225_1357.mp4",
   "format": "leo_situation",
