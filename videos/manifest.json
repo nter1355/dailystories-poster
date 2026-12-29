@@ -575,6 +575,26 @@
   "idea_id": "lt_idioms"
  },
  {
+  "id": "ai_20261229_031453",
+  "file": "ai_20261229_031453.mp4",
+  "format": "fried",
+  "activity": "fried_out+drop",
+  "ending": "calm_line",
+  "hook": "you're so fucking fried at the museum",
+  "caption": "he's been holding it since 1874 🖼️\n\nwhere should he go next?\n\nAnimated with code. Voices made with AI.\n\nSong: \"Voyage Voyage (Electro Edit)\" by Desireless, DJ Allan Back, DJ WS\n\n#animation #3danimation #funny #comedy #relatable",
+  "duration": 58.4,
+  "made_by": "local-ai",
+  "idea_id": "fried_museum",
+  "song": {
+   "title": "Voyage Voyage (Electro Edit)",
+   "ids": [
+    "2007458242961914"
+   ],
+   "volume": 55
+  },
+  "thumb_offset_ms": 43800
+ },
+ {
   "id": "ai_20261227_1536",
   "file": "ai_20261227_1536.mp4",
   "format": "leo_situation",
