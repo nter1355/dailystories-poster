@@ -7,12 +7,13 @@ less-tried one the rest. Add ideas here; never delete used ones. Run `tools/repo
 
 ## Findings (update these when the numbers change; small samples, so treat as bets)
 
-2026-12-28 (views at 24 h or more unless noted)
+2026-12-29 (views at 24 h or more unless noted)
 - @the.moar.u.know: the winner is one hook shape: two foods you know, sorted into the opposite plant groups, said flatly ("X are
   berries. Y aren't."). Bananas 2,066 views (31% swiped away in 3 s), watermelons 1,478 (39%), peanuts 866 (38%). Three videos,
   all well above the page's normal of about 335.
 - One food with a twist is NOT that winner: wasabi 336 (60% swiped away), green peppers 312 (59%), baby carrots 310 (59%),
-  pencil 308 (69%), white chocolate 277 (58%). Five videos, all about normal or below. Prefer two things and a group over "X is really Y".
+  pencil 314 (69%), white chocolate 281 (59%), cashews 286 (54%), ketchup 280 (56%, food_origin). Seven videos, all about normal or below.
+  Coffee beans looks the same: 199 at 7 h, 75% swiped away, the worst so far. Prefer two things and a group over "X is really Y".
 - The everyday_myth tag mixes those two groups, so its score hides the difference. Judge by hook shape as well as by tag.
 - Best outside food: "lightning is hotter than the sun?" 1,199, 44%. The other comparisons got 332 to 362, so it may be a one-off.
 - Space, history, animals, trivia, school_myth: 276 to 418 views, 49 to 62% swiped away. Boiling water (kitchen_science, one video)
@@ -20,6 +21,8 @@ less-tried one the rest. Add ideas here; never delete used ones. Run `tools/repo
 - 2026-12-28: hidden_purpose is ordinary at best after two videos: keyboard bumps 336 (63%), jeans pocket 251 (54%). No more for now.
 - On this page few early swipes and many views go together. On Leo they don't (cook: 41%, 699 views; pt. 8: 30%, 159 views).
 - Saves and shares are too few to steer by: bananas has all 8 saves on that page.
+- 2026-12-29: the PC takes the topmost unused idea of an angle, so the unused facts were reordered: two-thing hooks first (avocado,
+  eggplant, potato), one-food twists last. Keep that order when adding.
 - Six more sorting videos are waiting to post (celery, mulberry, pistachio, quinoa, rhubarb, vanilla). They are the real test of the
   hook shape. Don't write more one-food twists until they have results.
 - Test tag animal_myth uses the winning two-thing hook on animals, to see if the hook or the food does the work.
@@ -30,7 +33,9 @@ less-tried one the rest. Add ideas here; never delete used ones. Run `tools/repo
 - Place hooks are mixed: airport, gym and work (jobs or staff giving Leo orders) beat every numbered part; the other places did
   not. One video each. Keep some staff-gives-orders places in the unused list next to the story hooks.
 - leo_situation scores high only because of the very first video; soccer, new year's and road trip were ordinary. Don't add more under it.
-- Too young to judge: dog sitter 138 at 9 h, first fried video (gym) 167 at 3 h, ketchup (food_origin) 263 at 7 h.
+- Dog sitter (story hook) 142 at 33 h, so cook is the only story hook that beat normal. Chores 126 at 9 h, too young to judge.
+- First fried video (gym): 231 at 27 h, a bit above this page's normal, 22.6 s average watch (highest real value on the page) and
+  3 shares. One video, so only a hint. Second one (directions) 128 at 3 h, too young to judge.
 - Christmas shows 87 s average watch time, longer than any normal value here. Treat it as a stats glitch.
 - Tests not posted yet: leo_music, leo_idioms, leo_stage, leo_movie, leo_restaurant, leo_moving, word_names, animal_myth.
 

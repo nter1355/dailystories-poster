@@ -777,245 +777,6 @@
   "music": "Fluffing_a_Duck"
  },
  {
-  "id": "fx_cinnamon",
-  "angle": "everyday_myth",
-  "hook": "you've been eating tree bark",
-  "title1": "CINNAMON",
-  "line1": "Cinnamon is tree bark. You've been eating a tree.",
-  "props1": [
-   "🌳",
-   {
-    "big": "TREE BARK"
-   }
-  ],
-  "react": "I put that on toast!",
-  "title2": "THE INNER PART",
-  "line2": "It comes from the inner bark. People peel it off the tree.",
-  "props2": [
-   "🌳",
-   "➡️",
-   {
-    "big": "INNER BARK"
-   }
-  ],
-  "title3": "WHY IT CURLS",
-  "line3": "Then the bark dries, and it curls up by itself. That's a cinnamon stick.",
-  "props3": [
-   "☀️",
-   {
-    "big": "CURLS UP"
-   }
-  ],
-  "punch": "Beavers were right all along.",
-  "caption_line": "cinnamon is tree bark 🌳",
-  "caption_detail": "Cinnamon is the inner bark of cinnamon trees. The bark is stripped off, and as it dries it naturally curls into the sticks you see in stores (called quills).",
-  "tags": [
-   "#didyouknow",
-   "#facts",
-   "#food",
-   "#cinnamon",
-   "#science",
-   "#animation"
-  ],
-  "sources": [
-   "https://science.howstuffworks.com/life/botany/cinnamon1.htm",
-   "https://tastingtable.com/901700/the-reason-cinnamon-sticks-are-curled"
-  ],
-  "music": "Investigations"
- },
- {
-  "id": "fx_keybumps",
-  "angle": "hidden_purpose",
-  "hook": "two keys on your keyboard have secret bumps",
-  "title1": "F AND J",
-  "line1": "Feel the F and J keys on a keyboard. Most have tiny bumps.",
-  "props1": [
-   "⌨️",
-   {
-    "big": "F + J"
-   }
-  ],
-  "react": "I thought that was crumbs.",
-  "title2": "WHAT THEY'RE FOR",
-  "line2": "They tell your pointer fingers where to go, without looking down.",
-  "props2": [
-   "👆",
-   "⌨️",
-   {
-    "big": "NO LOOKING"
-   }
-  ],
-  "title3": "HOME ROW",
-  "line3": "From there, your fingers can find every other key. If there's a number pad, the five usually has a bump too.",
-  "props3": [
-   "⌨️",
-   {
-    "big": "5 HAS ONE TOO"
-   }
-  ],
-  "punch": "I still type with two fingers.",
-  "caption_line": "the F and J keys have bumps for a reason ⌨️",
-  "caption_detail": "The small bumps on F and J help touch typists find the home row by feel, so they can type without looking at the keyboard. On keyboards with a number pad, the 5 key has a bump for the same reason.",
-  "tags": [
-   "#didyouknow",
-   "#facts",
-   "#keyboard",
-   "#typing",
-   "#science",
-   "#animation"
-  ],
-  "sources": [
-   "https://www.mentalfloss.com/technology/computers/reason-for-bumps-on-computer-keys",
-   "https://computerhope.com/issues/ch000922.htm"
-  ],
-  "music": "Fluffing_a_Duck"
- },
- {
-  "id": "fx_broccoli",
-  "angle": "everyday_myth",
-  "hook": "you've been eating flowers. it's called broccoli.",
-  "title1": "FLOWER BUDS",
-  "line1": "Look closely at broccoli. Those tiny green beads are flower buds.",
-  "props1": [
-   "🥦",
-   {
-    "big": "FLOWER BUDS"
-   }
-  ],
-  "react": "I've been eating a bouquet?",
-  "title2": "NOT OPEN YET",
-  "line2": "A broccoli head is a cluster of buds, picked before they open.",
-  "props2": [
-   "🥦",
-   {
-    "e": "🌼",
-    "mark": "no"
-   }
-  ],
-  "title3": "IF YOU WAIT",
-  "line3": "Leave it growing, and the buds open into yellow flowers.",
-  "props3": [
-   "🥦",
-   "⏳",
-   "🌼"
-  ],
-  "punch": "Next date, I bring broccoli.",
-  "caption_line": "broccoli is a bunch of flower buds 🥦",
-  "caption_detail": "The part of broccoli we eat is a cluster of immature flower buds. It is harvested while the buds are still green and tightly closed. If it is left to mature, the buds open into yellow flowers.",
-  "tags": [
-   "#didyouknow",
-   "#facts",
-   "#food",
-   "#broccoli",
-   "#science",
-   "#animation"
-  ],
-  "sources": [
-   "https://ipm.ucanr.edu/home-and-landscape/flowering-in-broccoli-heads/",
-   "https://hort.purdue.edu/plant-id-pal/Vegetables/broccoli.html",
-   "https://content.ces.ncsu.edu/basics-of-broccoli-production"
-  ],
-  "music": "Fluffing_a_Duck"
- },
- {
-  "id": "fx_pepper",
-  "angle": "everyday_myth",
-  "hook": "black pepper and white pepper are the same plant",
-  "title1": "SAME PLANT",
-  "line1": "Black pepper and white pepper come from the same plant.",
-  "props1": [
-   "🌿",
-   {
-    "big": "SAME PLANT"
-   }
-  ],
-  "react": "I own both of those!",
-  "title2": "BLACK PEPPER",
-  "line2": "For black pepper, the berries are picked unripe and dried. The skin turns dark and wrinkly.",
-  "props2": [
-   "🌿",
-   "☀️",
-   {
-    "big": "SKIN ON"
-   }
-  ],
-  "title3": "WHITE PEPPER",
-  "line3": "For white pepper, the berries are soaked and the skin comes off. The pale seed inside is what you get.",
-  "props3": [
-   "💧",
-   {
-    "big": "SKIN OFF"
-   }
-  ],
-  "punch": "It just took its jacket off.",
-  "caption_line": "black and white pepper come from the same plant 🌿",
-  "caption_detail": "Both come from Piper nigrum. Black peppercorns are the unripe berries, dried with the skin on until it goes dark and wrinkled. For white pepper, the berries are soaked so the skin can be removed, leaving the pale seed.",
-  "tags": [
-   "#didyouknow",
-   "#facts",
-   "#food",
-   "#cooking",
-   "#science",
-   "#animation"
-  ],
-  "sources": [
-   "https://www.mentalfloss.com/food/white-vs-black-pepper-difference",
-   "https://www.foodnetwork.com/how-to/packages/food-network-essentials/white-pepper-vs-black-pepper"
-  ],
-  "music": "Investigations"
- },
- {
-  "id": "fx_ketchup",
-  "angle": "food_origin",
-  "hook": "ketchup didn't start with tomatoes. it was fish.",
-  "title1": "FISH SAUCE",
-  "line1": "Ketchup goes back to a sauce made from fermented fish.",
-  "props1": [
-   "🐟",
-   {
-    "e": "🍅",
-    "mark": "no"
-   }
-  ],
-  "react": "Fish? On my fries?",
-  "title2": "THEN MUSHROOMS",
-  "line2": "British cooks tried to copy it with mushrooms, walnuts and oysters.",
-  "props2": [
-   "🍄",
-   "🦪",
-   {
-    "big": "STILL NO TOMATO"
-   }
-  ],
-  "title3": "THEN TOMATOES",
-  "line3": "The first known tomato ketchup recipe came out in 1812.",
-  "props3": [
-   {
-    "e": "🍅",
-    "mark": "yes"
-   },
-   {
-    "big": "1812"
-   }
-  ],
-  "punch": "My fries need a minute.",
-  "caption_line": "ketchup started out as fish sauce 🐟",
-  "caption_detail": "The word ketchup is traced to a Hokkien Chinese name for a sauce made from fermented fish. British cooks later made versions with mushrooms, walnuts and oysters. The first published tomato ketchup recipe, by James Mease, appeared in 1812.",
-  "tags": [
-   "#didyouknow",
-   "#facts",
-   "#food",
-   "#ketchup",
-   "#history",
-   "#animation"
-  ],
-  "sources": [
-   "https://www.history.com/articles/ketchup-surprising-ancient-history",
-   "https://www.nationalgeographic.com/culture/article/how-was-ketchup-invented"
-  ],
-  "music": "Fluffing_a_Duck"
- },
- {
   "id": "fx_avocado",
   "angle": "everyday_myth",
   "hook": "avocados are berries. cherries aren't.",
@@ -1067,142 +828,99 @@
   "music": "Fluffing_a_Duck"
  },
  {
-  "id": "fx_strawberryseeds",
-  "angle": "everyday_myth",
-  "hook": "the seeds on a strawberry aren't seeds. they're fruits.",
-  "title1": "NOT SEEDS",
-  "line1": "Those little dots on a strawberry are not seeds. Each one is a fruit.",
+  "id": "fx_keybumps",
+  "angle": "hidden_purpose",
+  "hook": "two keys on your keyboard have secret bumps",
+  "title1": "F AND J",
+  "line1": "Feel the F and J keys on a keyboard. Most have tiny bumps.",
   "props1": [
-   "🍓",
+   "⌨️",
    {
-    "big": "NOT SEEDS"
+    "big": "F + J"
    }
   ],
-  "react": "Then where are the seeds?",
-  "title2": "INSIDE THE DOTS",
-  "line2": "Every dot is its own tiny fruit, with a seed inside it.",
+  "react": "I thought that was crumbs.",
+  "title2": "WHAT THEY'RE FOR",
+  "line2": "They tell your pointer fingers where to go, without looking down.",
   "props2": [
-   "🍓",
-   "🔍",
+   "👆",
+   "⌨️",
    {
-    "big": "SEED INSIDE"
+    "big": "NO LOOKING"
    }
   ],
-  "title3": "COUNT THEM",
-  "line3": "An average strawberry has about two hundred of them.",
+  "title3": "HOME ROW",
+  "line3": "From there, your fingers can find every other key. If there's a number pad, the five usually has a bump too.",
   "props3": [
-   "🍓",
+   "⌨️",
    {
-    "big": "ABOUT 200"
+    "big": "5 HAS ONE TOO"
    }
   ],
-  "punch": "I just ate two hundred fruits.",
-  "caption_line": "the dots on a strawberry are the real fruits 🍓",
-  "caption_detail": "The dots are called achenes. Each one is a separate fruit with its own seed inside, and an average strawberry has about 200. The juicy red part is a swollen piece of the flower called the receptacle.",
+  "punch": "I still type with two fingers.",
+  "caption_line": "the F and J keys have bumps for a reason ⌨️",
+  "caption_detail": "The small bumps on F and J help touch typists find the home row by feel, so they can type without looking at the keyboard. On keyboards with a number pad, the 5 key has a bump for the same reason.",
   "tags": [
    "#didyouknow",
    "#facts",
-   "#food",
-   "#strawberry",
+   "#keyboard",
+   "#typing",
    "#science",
    "#animation"
   ],
   "sources": [
-   "https://www.livescience.com/planet-earth/plants/why-do-strawberries-have-seeds-on-the-outside",
-   "https://www.canr.msu.edu/news/strawberries_and_the_science_behind_them"
-  ],
-  "music": "Investigations"
- },
- {
-  "id": "fx_pineapple",
-  "angle": "everyday_myth",
-  "hook": "a pineapple isn't one fruit. it's a whole bunch.",
-  "title1": "NOT ONE FRUIT",
-  "line1": "A pineapple is not one fruit. It's a bunch of fruits stuck together.",
-  "props1": [
-   "🍍",
-   {
-    "big": "NOT ONE FRUIT"
-   }
-  ],
-  "react": "It looks like one!",
-  "title2": "LOTS OF FLOWERS",
-  "line2": "It starts as a cluster of flowers. Each flower makes its own little fruit.",
-  "props2": [
-   "🌸",
-   "🌸",
-   "🌸"
-  ],
-  "title3": "LOOK AT THE SKIN",
-  "line3": "Then they all grow together. Each diamond shape on the outside was one flower.",
-  "props3": [
-   "🍍",
-   {
-    "big": "1 = 1 FLOWER"
-   }
-  ],
-  "punch": "It's a group hug with a haircut.",
-  "caption_line": "one pineapple is a whole bunch of fruits 🍍",
-  "caption_detail": "A pineapple is what botanists call a multiple fruit. A cluster of flowers each makes its own small fruit, and they join into one big one. Each diamond-shaped section on the outside came from a single flower.",
-  "tags": [
-   "#didyouknow",
-   "#facts",
-   "#food",
-   "#pineapple",
-   "#science",
-   "#animation"
-  ],
-  "sources": [
-   "https://www.life.illinois.edu/help/digitalflowers/Fruits/48.htm",
-   "https://open.lib.umn.edu/horticulture/chapter/8-1-fruit-morphology/",
-   "https://www.yahoo.com/lifestyle/apparently-one-pineapple-not-single-221532857.html"
+   "https://www.mentalfloss.com/technology/computers/reason-for-bumps-on-computer-keys",
+   "https://computerhope.com/issues/ch000922.htm"
   ],
   "music": "Fluffing_a_Duck"
  },
  {
-  "id": "fx_cucumbermilk",
-  "angle": "comparison",
-  "hook": "a cucumber has more water in it than milk",
-  "title1": "WHICH IS WETTER?",
-  "line1": "A cucumber is more watery than milk.",
+  "id": "fx_eggplant",
+  "angle": "everyday_myth",
+  "hook": "eggplants are berries. blackberries aren't.",
+  "title1": "BERRY OR NOT?",
+  "line1": "An eggplant is a berry. A blackberry is not.",
   "props1": [
-   "🥒",
    {
-    "big": "BEATS MILK"
-   }
+    "big": "EGGPLANT"
+   },
+   "✅"
   ],
-  "react": "But milk is a drink!",
-  "title2": "MILK",
-  "line2": "Cow's milk is about eighty-seven percent water. The rest is things like fat, protein and sugar.",
+  "react": "Berry is in its name!",
+  "title2": "BLACKBERRIES",
+  "line2": "A blackberry is a cluster of tiny fruits. Each little bead is its own fruit, with a seed inside.",
   "props2": [
-   "🥛",
+   "🔍",
    {
-    "big": "87% WATER"
+    "big": "TINY FRUITS"
    }
   ],
-  "title3": "CUCUMBER",
-  "line3": "A cucumber is about ninety-six percent water. It just holds its shape.",
+  "title3": "TRUE BERRIES",
+  "line3": "A true berry grows from one flower with a single ovary. Eggplants do that. So do tomatoes.",
   "props3": [
-   "🥒",
+   "🌸",
+   "➡️",
    {
-    "big": "96% WATER"
+    "e": "🍅",
+    "mark": "yes"
    }
   ],
-  "punch": "So a cucumber is a crunchy drink.",
-  "caption_line": "a cucumber is more watery than milk 🥒",
-  "caption_detail": "By percentage, cucumbers are about 96% water, while cow's milk is about 87% water. The rest of milk is mostly milk sugar, fat, protein and minerals.",
+  "punch": "Eggplant jam, anyone?",
+  "caption_line": "eggplants are berries. blackberries aren't.",
+  "caption_detail": "In botany, a true berry develops from one flower with a single ovary, like an eggplant or a tomato. A blackberry comes from a flower with many ovaries, so it is an aggregate fruit: a cluster of tiny fruits called drupelets, each with its own seed.",
   "tags": [
    "#didyouknow",
    "#facts",
    "#food",
-   "#cucumber",
+   "#eggplant",
    "#science",
    "#animation"
   ],
   "sources": [
-   "https://health.clevelandclinic.org/hydrating-foods",
-   "https://books.lib.uoguelph.ca/dairyscienceandtechnologyebook/chapter/composition-and-structure-overview/",
-   "https://dairyprocessinghandbook.tetrapak.com/chapter/chemistry-milk"
+   "https://ucanr.edu/blog/napa-master-gardener-column/article/what-makes-berry-berry",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:820053-1/general-information",
+   "https://www.lsop.colostate.edu/?p=4277",
+   "https://fieldreport.caes.uga.edu/news/when-is-a-vegetable-really-a-fruit/"
   ],
   "music": "Investigations"
  },
@@ -1258,6 +976,57 @@
   "music": "Fluffing_a_Duck"
  },
  {
+  "id": "fx_ketchup",
+  "angle": "food_origin",
+  "hook": "ketchup didn't start with tomatoes. it was fish.",
+  "title1": "FISH SAUCE",
+  "line1": "Ketchup goes back to a sauce made from fermented fish.",
+  "props1": [
+   "🐟",
+   {
+    "e": "🍅",
+    "mark": "no"
+   }
+  ],
+  "react": "Fish? On my fries?",
+  "title2": "THEN MUSHROOMS",
+  "line2": "British cooks tried to copy it with mushrooms, walnuts and oysters.",
+  "props2": [
+   "🍄",
+   "🦪",
+   {
+    "big": "STILL NO TOMATO"
+   }
+  ],
+  "title3": "THEN TOMATOES",
+  "line3": "The first known tomato ketchup recipe came out in 1812.",
+  "props3": [
+   {
+    "e": "🍅",
+    "mark": "yes"
+   },
+   {
+    "big": "1812"
+   }
+  ],
+  "punch": "My fries need a minute.",
+  "caption_line": "ketchup started out as fish sauce 🐟",
+  "caption_detail": "The word ketchup is traced to a Hokkien Chinese name for a sauce made from fermented fish. British cooks later made versions with mushrooms, walnuts and oysters. The first published tomato ketchup recipe, by James Mease, appeared in 1812.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#ketchup",
+   "#history",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.history.com/articles/ketchup-surprising-ancient-history",
+   "https://www.nationalgeographic.com/culture/article/how-was-ketchup-invented"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
   "id": "fx_buckwheat",
   "angle": "everyday_myth",
   "hook": "buckwheat isn't wheat. it's related to rhubarb.",
@@ -1306,6 +1075,240 @@
   "music": "Investigations"
  },
  {
+  "id": "fx_pepper",
+  "angle": "everyday_myth",
+  "hook": "black pepper and white pepper are the same plant",
+  "title1": "SAME PLANT",
+  "line1": "Black pepper and white pepper come from the same plant.",
+  "props1": [
+   "🌿",
+   {
+    "big": "SAME PLANT"
+   }
+  ],
+  "react": "I own both of those!",
+  "title2": "BLACK PEPPER",
+  "line2": "For black pepper, the berries are picked unripe and dried. The skin turns dark and wrinkly.",
+  "props2": [
+   "🌿",
+   "☀️",
+   {
+    "big": "SKIN ON"
+   }
+  ],
+  "title3": "WHITE PEPPER",
+  "line3": "For white pepper, the berries are soaked and the skin comes off. The pale seed inside is what you get.",
+  "props3": [
+   "💧",
+   {
+    "big": "SKIN OFF"
+   }
+  ],
+  "punch": "It just took its jacket off.",
+  "caption_line": "black and white pepper come from the same plant 🌿",
+  "caption_detail": "Both come from Piper nigrum. Black peppercorns are the unripe berries, dried with the skin on until it goes dark and wrinkled. For white pepper, the berries are soaked so the skin can be removed, leaving the pale seed.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#cooking",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.mentalfloss.com/food/white-vs-black-pepper-difference",
+   "https://www.foodnetwork.com/how-to/packages/food-network-essentials/white-pepper-vs-black-pepper"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_strawberryseeds",
+  "angle": "everyday_myth",
+  "hook": "the seeds on a strawberry aren't seeds. they're fruits.",
+  "title1": "NOT SEEDS",
+  "line1": "Those little dots on a strawberry are not seeds. Each one is a fruit.",
+  "props1": [
+   "🍓",
+   {
+    "big": "NOT SEEDS"
+   }
+  ],
+  "react": "Then where are the seeds?",
+  "title2": "INSIDE THE DOTS",
+  "line2": "Every dot is its own tiny fruit, with a seed inside it.",
+  "props2": [
+   "🍓",
+   "🔍",
+   {
+    "big": "SEED INSIDE"
+   }
+  ],
+  "title3": "COUNT THEM",
+  "line3": "An average strawberry has about two hundred of them.",
+  "props3": [
+   "🍓",
+   {
+    "big": "ABOUT 200"
+   }
+  ],
+  "punch": "I just ate two hundred fruits.",
+  "caption_line": "the dots on a strawberry are the real fruits 🍓",
+  "caption_detail": "The dots are called achenes. Each one is a separate fruit with its own seed inside, and an average strawberry has about 200. The juicy red part is a swollen piece of the flower called the receptacle.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#strawberry",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.livescience.com/planet-earth/plants/why-do-strawberries-have-seeds-on-the-outside",
+   "https://www.canr.msu.edu/news/strawberries_and_the_science_behind_them"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_cucumbermilk",
+  "angle": "comparison",
+  "hook": "a cucumber has more water in it than milk",
+  "title1": "WHICH IS WETTER?",
+  "line1": "A cucumber is more watery than milk.",
+  "props1": [
+   "🥒",
+   {
+    "big": "BEATS MILK"
+   }
+  ],
+  "react": "But milk is a drink!",
+  "title2": "MILK",
+  "line2": "Cow's milk is about eighty-seven percent water. The rest is things like fat, protein and sugar.",
+  "props2": [
+   "🥛",
+   {
+    "big": "87% WATER"
+   }
+  ],
+  "title3": "CUCUMBER",
+  "line3": "A cucumber is about ninety-six percent water. It just holds its shape.",
+  "props3": [
+   "🥒",
+   {
+    "big": "96% WATER"
+   }
+  ],
+  "punch": "So a cucumber is a crunchy drink.",
+  "caption_line": "a cucumber is more watery than milk 🥒",
+  "caption_detail": "By percentage, cucumbers are about 96% water, while cow's milk is about 87% water. The rest of milk is mostly milk sugar, fat, protein and minerals.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#cucumber",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://health.clevelandclinic.org/hydrating-foods",
+   "https://books.lib.uoguelph.ca/dairyscienceandtechnologyebook/chapter/composition-and-structure-overview/",
+   "https://dairyprocessinghandbook.tetrapak.com/chapter/chemistry-milk"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_pineapple",
+  "angle": "everyday_myth",
+  "hook": "a pineapple isn't one fruit. it's a whole bunch.",
+  "title1": "NOT ONE FRUIT",
+  "line1": "A pineapple is not one fruit. It's a bunch of fruits stuck together.",
+  "props1": [
+   "🍍",
+   {
+    "big": "NOT ONE FRUIT"
+   }
+  ],
+  "react": "It looks like one!",
+  "title2": "LOTS OF FLOWERS",
+  "line2": "It starts as a cluster of flowers. Each flower makes its own little fruit.",
+  "props2": [
+   "🌸",
+   "🌸",
+   "🌸"
+  ],
+  "title3": "LOOK AT THE SKIN",
+  "line3": "Then they all grow together. Each diamond shape on the outside was one flower.",
+  "props3": [
+   "🍍",
+   {
+    "big": "1 = 1 FLOWER"
+   }
+  ],
+  "punch": "It's a group hug with a haircut.",
+  "caption_line": "one pineapple is a whole bunch of fruits 🍍",
+  "caption_detail": "A pineapple is what botanists call a multiple fruit. A cluster of flowers each makes its own small fruit, and they join into one big one. Each diamond-shaped section on the outside came from a single flower.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#pineapple",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.life.illinois.edu/help/digitalflowers/Fruits/48.htm",
+   "https://open.lib.umn.edu/horticulture/chapter/8-1-fruit-morphology/",
+   "https://www.yahoo.com/lifestyle/apparently-one-pineapple-not-single-221532857.html"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_cinnamon",
+  "angle": "everyday_myth",
+  "hook": "you've been eating tree bark",
+  "title1": "CINNAMON",
+  "line1": "Cinnamon is tree bark. You've been eating a tree.",
+  "props1": [
+   "🌳",
+   {
+    "big": "TREE BARK"
+   }
+  ],
+  "react": "I put that on toast!",
+  "title2": "THE INNER PART",
+  "line2": "It comes from the inner bark. People peel it off the tree.",
+  "props2": [
+   "🌳",
+   "➡️",
+   {
+    "big": "INNER BARK"
+   }
+  ],
+  "title3": "WHY IT CURLS",
+  "line3": "Then the bark dries, and it curls up by itself. That's a cinnamon stick.",
+  "props3": [
+   "☀️",
+   {
+    "big": "CURLS UP"
+   }
+  ],
+  "punch": "Beavers were right all along.",
+  "caption_line": "cinnamon is tree bark 🌳",
+  "caption_detail": "Cinnamon is the inner bark of cinnamon trees. The bark is stripped off, and as it dries it naturally curls into the sticks you see in stores (called quills).",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#cinnamon",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://science.howstuffworks.com/life/botany/cinnamon1.htm",
+   "https://tastingtable.com/901700/the-reason-cinnamon-sticks-are-curled"
+  ],
+  "music": "Investigations"
+ },
+ {
   "id": "fx_tittle",
   "angle": "word_names",
   "hook": "the dot on the letter i has its own name",
@@ -1350,54 +1353,51 @@
   "music": "Investigations"
  },
  {
-  "id": "fx_eggplant",
+  "id": "fx_broccoli",
   "angle": "everyday_myth",
-  "hook": "eggplants are berries. blackberries aren't.",
-  "title1": "BERRY OR NOT?",
-  "line1": "An eggplant is a berry. A blackberry is not.",
+  "hook": "you've been eating flowers. it's called broccoli.",
+  "title1": "FLOWER BUDS",
+  "line1": "Look closely at broccoli. Those tiny green beads are flower buds.",
   "props1": [
+   "🥦",
    {
-    "big": "EGGPLANT"
-   },
-   "✅"
+    "big": "FLOWER BUDS"
+   }
   ],
-  "react": "Berry is in its name!",
-  "title2": "BLACKBERRIES",
-  "line2": "A blackberry is a cluster of tiny fruits. Each little bead is its own fruit, with a seed inside.",
+  "react": "I've been eating a bouquet?",
+  "title2": "NOT OPEN YET",
+  "line2": "A broccoli head is a cluster of buds, picked before they open.",
   "props2": [
-   "🔍",
+   "🥦",
    {
-    "big": "TINY FRUITS"
+    "e": "🌼",
+    "mark": "no"
    }
   ],
-  "title3": "TRUE BERRIES",
-  "line3": "A true berry grows from one flower with a single ovary. Eggplants do that. So do tomatoes.",
+  "title3": "IF YOU WAIT",
+  "line3": "Leave it growing, and the buds open into yellow flowers.",
   "props3": [
-   "🌸",
-   "➡️",
-   {
-    "e": "🍅",
-    "mark": "yes"
-   }
+   "🥦",
+   "⏳",
+   "🌼"
   ],
-  "punch": "Eggplant jam, anyone?",
-  "caption_line": "eggplants are berries. blackberries aren't.",
-  "caption_detail": "In botany, a true berry develops from one flower with a single ovary, like an eggplant or a tomato. A blackberry comes from a flower with many ovaries, so it is an aggregate fruit: a cluster of tiny fruits called drupelets, each with its own seed.",
+  "punch": "Next date, I bring broccoli.",
+  "caption_line": "broccoli is a bunch of flower buds 🥦",
+  "caption_detail": "The part of broccoli we eat is a cluster of immature flower buds. It is harvested while the buds are still green and tightly closed. If it is left to mature, the buds open into yellow flowers.",
   "tags": [
    "#didyouknow",
    "#facts",
    "#food",
-   "#eggplant",
+   "#broccoli",
    "#science",
    "#animation"
   ],
   "sources": [
-   "https://ucanr.edu/blog/napa-master-gardener-column/article/what-makes-berry-berry",
-   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:820053-1/general-information",
-   "https://www.lsop.colostate.edu/?p=4277",
-   "https://fieldreport.caes.uga.edu/news/when-is-a-vegetable-really-a-fruit/"
+   "https://ipm.ucanr.edu/home-and-landscape/flowering-in-broccoli-heads/",
+   "https://hort.purdue.edu/plant-id-pal/Vegetables/broccoli.html",
+   "https://content.ces.ncsu.edu/basics-of-broccoli-production"
   ],
-  "music": "Investigations"
+  "music": "Fluffing_a_Duck"
  },
  {
   "id": "fx_koala",
