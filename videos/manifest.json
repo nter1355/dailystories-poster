@@ -736,5 +736,18 @@
   "duration": 28.0,
   "made_by": "local-ai",
   "idea_id": "lt_restaurant"
+ },
+ {
+  "id": "ai_20261231_020319",
+  "file": "ai_20261231_020319.mp4",
+  "format": "ai_original",
+  "activity": "absurd_guide",
+  "ending": "cliffhanger",
+  "hook": "what to do if your pizza orders you",
+  "caption": "what to do if your pizza orders you 🍕 send this to someone who would get in the box\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #3danimation #funny #comedy #howto #absurdhumor #storytime",
+  "duration": 20.7,
+  "made_by": "local-ai",
+  "idea_id": "guide_pizza",
+  "thumb_offset_ms": 2100
  }
 ]
