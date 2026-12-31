@@ -639,6 +639,27 @@
   "idea_id": "lt_dinner"
  },
  {
+  "id": "ai_20261231_012035",
+  "file": "ai_20261231_012035.mp4",
+  "format": "fried",
+  "activity": "fried_work+drop",
+  "ending": "calm_line",
+  "hook": "you're so fucking fried at work",
+  "caption": "your call is important to us 🍌\n\nwhere should he go next?\n\nAnimated with code. Voices made with AI. Some props: Twemoji, licensed under CC BY 4.0.\n\nSong: \"Voyage Voyage (Electro Edit)\" by Desireless, DJ Allan Back, DJ WS\n\n#animation #3danimation #funny #comedy #relatable",
+  "duration": 58.4,
+  "made_by": "local-ai",
+  "idea_id": "fried_banana",
+  "song": {
+   "title": "Voyage Voyage (Electro Edit)",
+   "ids": [
+    "2007458242961914"
+   ],
+   "volume": 55
+  },
+  "thumb_offset_ms": 43800,
+  "auto": true
+ },
+ {
   "id": "ai_20261228_1342",
   "file": "ai_20261228_1342.mp4",
   "format": "leo_situation",
