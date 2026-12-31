@@ -703,5 +703,26 @@
   "duration": 28.3,
   "made_by": "local-ai",
   "idea_id": "lt_movie"
+ },
+ {
+  "id": "ai_20261231_012213",
+  "file": "ai_20261231_012213.mp4",
+  "format": "fried",
+  "activity": "fried_home+drop",
+  "ending": "calm_line",
+  "hook": "you're so fucking fried at home",
+  "caption": "she gets it from him 👶\n\nwhere should he go next?\n\nAnimated with code. Voices made with AI. Some props: Twemoji, licensed under CC BY 4.0.\n\nSong: \"Voyage Voyage (Electro Edit)\" by Desireless, DJ Allan Back, DJ WS\n\n#animation #3danimation #funny #comedy #relatable",
+  "duration": 58.4,
+  "made_by": "local-ai",
+  "idea_id": "fried_vacuum",
+  "song": {
+   "title": "Voyage Voyage (Electro Edit)",
+   "ids": [
+    "2007458242961914"
+   ],
+   "volume": 55
+  },
+  "thumb_offset_ms": 43800,
+  "auto": true
  }
 ]
