@@ -976,6 +976,57 @@
   "music": "Fluffing_a_Duck"
  },
  {
+  "id": "fx_coconut",
+  "angle": "everyday_myth",
+  "hook": "chestnuts are nuts. coconuts aren't.",
+  "title1": "NUT OR NOT?",
+  "line1": "A chestnut is a nut. A coconut is not.",
+  "props1": [
+   {
+    "e": "🌰",
+    "mark": "yes"
+   },
+   {
+    "e": "🥥",
+    "mark": "no"
+   }
+  ],
+  "react": "Nut is in its name!",
+  "title2": "COCONUTS",
+  "line2": "A coconut is a drupe, a fruit with a hard pit inside. Peaches and olives are drupes too.",
+  "props2": [
+   "🥥",
+   {
+    "big": "LIKE A PEACH"
+   },
+   "🫒"
+  ],
+  "title3": "THE BROWN SHELL",
+  "line3": "On the tree, a coconut wears a smooth skin and a thick layer of fiber. The brown shell sits under both.",
+  "props3": [
+   "🌴",
+   "➡️",
+   "🥥"
+  ],
+  "punch": "So it's a peach with a helmet.",
+  "caption_line": "chestnuts are nuts. coconuts aren't. 🥥",
+  "caption_detail": "In botany, a true nut is a dry, one-seeded fruit that doesn't open by itself, like a chestnut or a hazelnut. A coconut is a drupe, the same type of fruit as a peach or an olive. Its hard brown shell is the inner layer, under a smooth skin and a thick layer of fiber called coir. (This is about botany, not allergies.)",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#coconut",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.healthline.com/nutrition/is-a-coconut-a-fruit",
+   "https://www.mentalfloss.com/food/nuts-that-arent-actually-nuts",
+   "https://www.aol.com/coconuts-aren-t-actually-nuts-215605958.html"
+  ],
+  "music": "Fluffing_a_Duck"
+ },
+ {
   "id": "fx_ketchup",
   "angle": "food_origin",
   "hook": "ketchup didn't start with tomatoes. it was fish.",
@@ -1833,5 +1884,109 @@
    "https://www.healthline.com/nutrition/foods/soybeans"
   ],
   "music": "Investigations"
+ },
+ {
+  "id": "fx_venushot",
+  "angle": "comparison",
+  "hook": "venus is hotter than mercury?",
+  "title1": "WHICH IS HOTTER?",
+  "line1": "Mercury is the closest planet to the sun. But Venus is hotter.",
+  "props1": [
+   "☀️",
+   {
+    "big": "VENUS WINS"
+   }
+  ],
+  "react": "But Mercury is right next to it!",
+  "title2": "MERCURY",
+  "line2": "Mercury has almost no air to hold heat. At night it drops to about minus 290 degrees Fahrenheit.",
+  "props2": [
+   "🌙",
+   "🥶",
+   {
+    "big": "-290°F"
+   }
+  ],
+  "title3": "VENUS",
+  "line3": "Venus has thick air made mostly of carbon dioxide. It traps heat, so it stays near 900 degrees, day and night.",
+  "props3": [
+   "🔥",
+   {
+    "big": "NEAR 900°F"
+   }
+  ],
+  "punch": "Mercury has the best seat. Venus has the blanket.",
+  "caption_line": "the hottest planet isn't the one closest to the sun ☀️",
+  "caption_detail": "Venus averages about 464 to 470°C (around 870°F) at the surface and can reach about 480°C (900°F), with little change between day and night. Mercury gets up to about 430°C (800°F) by day, then falls to about -180°C (-290°F) at night, because it has almost no atmosphere to hold heat.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#space",
+   "#venus",
+   "#planets",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://livescience.com/space/venus/why-is-venus-hotter-than-mercury-when-mercury-is-closer-to-the-sun",
+   "https://skyatnightmagazine.com/space-science/venus-hottest-planet",
+   "https://planetary.org/worlds/venus"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_whaleshark",
+  "angle": "animal_myth",
+  "hook": "dolphins are whales. whale sharks aren't.",
+  "title1": "WHALE OR NOT?",
+  "line1": "A dolphin is a whale. A whale shark is not.",
+  "props1": [
+   {
+    "e": "🐬",
+    "mark": "yes"
+   },
+   {
+    "big": "WHALE SHARK"
+   },
+   "❌"
+  ],
+  "react": "Whale is in its name!",
+  "title2": "WHALE SHARKS",
+  "line2": "A whale shark is a fish. It breathes through gills, and it's the biggest fish in the ocean.",
+  "props2": [
+   "🦈",
+   {
+    "big": "BIGGEST FISH"
+   }
+  ],
+  "title3": "DOLPHINS",
+  "line3": "Dolphins belong to a group called toothed whales. They're mammals, and they come up for air.",
+  "props3": [
+   "🐬",
+   "🐋",
+   {
+    "big": "TOOTHED WHALE"
+   }
+  ],
+  "punch": "Somebody mixed up the name tags.",
+  "caption_line": "dolphins are whales. whale sharks aren't. 🐬",
+  "caption_detail": "Scientists classify dolphins as toothed whales (odontocetes). They are mammals and breathe air at the surface. A whale shark is a true shark: a fish with gills and cartilage instead of bones. It got the whale part of its name from its size.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#animals",
+   "#dolphin",
+   "#whaleshark",
+   "#ocean",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.fisheries.noaa.gov/feature-story/it-dolphin-or-porpoise",
+   "https://www.ifaw.org/international/journal/are-dolphins-whales",
+   "https://www.ifaw.org/uk/animals/whale-sharks",
+   "https://www.padi.com/us/en/blog/9-interesting-whale-shark-facts",
+   "https://oceanservice.noaa.gov/facts/bigfish.html"
+  ],
+  "music": "Fluffing_a_Duck"
  }
 ]
