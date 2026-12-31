@@ -724,5 +724,17 @@
   },
   "thumb_offset_ms": 43800,
   "auto": true
+ },
+ {
+  "id": "ai_20261231_0122",
+  "file": "ai_20261231_0122.mp4",
+  "format": "leo_situation",
+  "activity": "leo_restaurant",
+  "ending": "cliffhanger",
+  "hook": "my friend takes everything literally at a restaurant",
+  "caption": "We can't take Leo to restaurants anymore 🍽️\n\nwhat should Leo order next?\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Sneaky Snitch\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#animation #storytime #funny #comedy #relatable",
+  "duration": 28.0,
+  "made_by": "local-ai",
+  "idea_id": "lt_restaurant"
  }
 ]
