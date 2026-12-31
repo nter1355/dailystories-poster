@@ -443,5 +443,17 @@
   "duration": 19.3,
   "made_by": "local-ai",
   "fact_id": "fx_vanilla"
+ },
+ {
+  "id": "ai_20261231_0204",
+  "file": "ai_20261231_0204.mp4",
+  "format": "daily_fact",
+  "activity": "comparison",
+  "ending": "follow",
+  "hook": "venus is hotter than mercury?",
+  "caption": "the hottest planet isn't the one closest to the sun ☀️\n\nVenus averages about 464 to 470°C (around 870°F) at the surface and can reach about 480°C (900°F), with little change between day and night. Mercury gets up to about 430°C (800°F) by day, then falls to about -180°C (-290°F) at night, because it has almost no atmosphere to hold heat.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #space #venus #planets #science #animation",
+  "duration": 28.5,
+  "made_by": "local-ai",
+  "fact_id": "fx_venushot"
  }
 ]
