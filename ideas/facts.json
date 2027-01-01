@@ -1078,6 +1078,58 @@
   "music": "Fluffing_a_Duck"
  },
  {
+  "id": "fx_kale",
+  "angle": "everyday_myth",
+  "hook": "kale and broccoli are the same plant. lettuce isn't.",
+  "title1": "SAME PLANT?",
+  "line1": "Kale and broccoli are the same kind of plant. Lettuce is not.",
+  "props1": [
+   {
+    "e": "🥦",
+    "mark": "yes"
+   },
+   {
+    "e": "🥬",
+    "mark": "no"
+   }
+  ],
+  "react": "But kale looks like lettuce!",
+  "title2": "KALE AND BROCCOLI",
+  "line2": "They're one species. So is cabbage. Farmers just grew kale for its leaves and broccoli for its flower heads.",
+  "props2": [
+   "🥦",
+   {
+    "big": "ONE SPECIES"
+   }
+  ],
+  "title3": "LETTUCE",
+  "line3": "Lettuce isn't even in that family. It belongs with daisies and sunflowers.",
+  "props3": [
+   "🥬",
+   "🌼",
+   "🌻"
+  ],
+  "punch": "So broccoli is just kale with a hairdo.",
+  "caption_line": "kale and broccoli are the same plant. lettuce isn't. 🥦",
+  "caption_detail": "Kale, broccoli, cabbage, cauliflower and Brussels sprouts are all one species, Brassica oleracea. People bred each one for a different part of the plant. Lettuce is Lactuca sativa, from the family of daisies and sunflowers (Asteraceae).",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#food",
+   "#broccoli",
+   "#kale",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/cole-crop-confusion/",
+   "https://www.livescience.com/planet-earth/plants/are-kale-broccoli-and-brussels-sprouts-really-all-the-same-plant",
+   "https://plants.ces.ncsu.edu/plants/lactuca-sativa/",
+   "https://annex.exploratorium.edu/gardening/feed/garden-variety/lettuce.html"
+  ],
+  "music": "Investigations"
+ },
+ {
   "id": "fx_buckwheat",
   "angle": "everyday_myth",
   "hook": "buckwheat isn't wheat. it's related to rhubarb.",
@@ -1988,5 +2040,105 @@
    "https://oceanservice.noaa.gov/facts/bigfish.html"
   ],
   "music": "Fluffing_a_Duck"
+ },
+ {
+  "id": "fx_antarctica",
+  "angle": "comparison",
+  "hook": "antarctica is a bigger desert than the sahara?",
+  "title1": "WHICH IS BIGGER?",
+  "line1": "The biggest desert on Earth isn't the Sahara. It's Antarctica.",
+  "props1": [
+   "🏜️",
+   "🧊",
+   {
+    "big": "ANTARCTICA WINS"
+   }
+  ],
+  "react": "But it's covered in ice!",
+  "title2": "WHAT'S A DESERT?",
+  "line2": "A desert doesn't have to be hot. It just has to be very dry, with almost no rain or snow.",
+  "props2": [
+   "🌧️",
+   "❌",
+   {
+    "big": "JUST DRY"
+   }
+  ],
+  "title3": "THE SIZE",
+  "line3": "Antarctica is about five and a half million square miles. The Sahara is about three and a half million.",
+  "props3": [
+   "🐧",
+   {
+    "big": "5.5 MILLION"
+   },
+   "🐪"
+  ],
+  "punch": "Same desert rules. Very different jacket.",
+  "caption_line": "the biggest desert on earth is full of ice 🧊",
+  "caption_detail": "A desert is defined by how little rain or snow it gets, not by heat. Antarctica covers about 5.5 million square miles (14.2 million square km). The Sahara, the largest hot desert, covers about 3.55 million square miles (9.2 million square km). Inland Antarctica can get as little as 2 inches (50 mm) of precipitation a year.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#geography",
+   "#antarctica",
+   "#sahara",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://www.livescience.com/largest-desert-on-earth",
+   "https://www.guinnessworldrecords.com/world-records/largest-desert-%28cold%29"
+  ],
+  "music": "Investigations"
+ },
+ {
+  "id": "fx_mushroom",
+  "angle": "comparison",
+  "hook": "mushrooms are closer to you than to plants?",
+  "title1": "PLANT OR NOT?",
+  "line1": "A mushroom is more closely related to you than to a plant.",
+  "props1": [
+   "🍄",
+   {
+    "big": "NOT A PLANT"
+   }
+  ],
+  "react": "But it grows out of the ground!",
+  "title2": "PLANTS",
+  "line2": "Plants make their own food from sunlight. Mushrooms can't. They have to soak up food from around them.",
+  "props2": [
+   "☀️",
+   "🌱",
+   {
+    "big": "MAKES FOOD"
+   }
+  ],
+  "title3": "MUSHROOMS",
+  "line3": "Mushrooms are fungi. Their cell walls have chitin, the same tough stuff found in insect shells.",
+  "props3": [
+   "🍄",
+   "🐜",
+   {
+    "big": "CHITIN"
+   }
+  ],
+  "punch": "Be nice to the pizza topping. It's family.",
+  "caption_line": "a mushroom is closer family to you than to a tree 🍄",
+  "caption_detail": "Fungi are their own kingdom, and genetic studies show they are more closely related to animals than to plants. They don't photosynthesize, and their cell walls contain chitin, which is also found in the outer shells of insects and other arthropods.",
+  "tags": [
+   "#didyouknow",
+   "#facts",
+   "#nature",
+   "#mushrooms",
+   "#fungi",
+   "#science",
+   "#animation"
+  ],
+  "sources": [
+   "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi",
+   "https://www.discoverwildlife.com/fungi/fungi-vs-plants",
+   "https://www.pbs.org/wnet/nature/group/other-species/fungi"
+  ],
+  "music": "Investigations"
  }
 ]
