@@ -467,5 +467,17 @@
   "duration": 22.5,
   "made_by": "local-ai",
   "fact_id": "fx_koala"
+ },
+ {
+  "id": "ai_20261231_2146",
+  "file": "ai_20261231_2146.mp4",
+  "format": "daily_fact",
+  "activity": "animal_myth",
+  "ending": "follow",
+  "hook": "stink bugs are bugs. ladybugs aren't.",
+  "caption": "stink bugs are true bugs. ladybugs are beetles. 🐞\n\nIn everyday talk any insect can be a bug, but scientists use true bug for one order, Hemiptera, which includes stink bugs. They have piercing and sucking mouthparts. Ladybugs are beetles, with chewing mouthparts and hard wing covers, so biologists prefer the name lady beetle.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #animals #ladybug #insects #science #animation",
+  "duration": 20.7,
+  "made_by": "local-ai",
+  "fact_id": "fx_ladybug"
  }
 ]
