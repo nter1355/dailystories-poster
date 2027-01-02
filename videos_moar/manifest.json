@@ -491,5 +491,17 @@
   "duration": 23.3,
   "made_by": "local-ai",
   "fact_id": "fx_antarctica"
+ },
+ {
+  "id": "ai_20270101_2154",
+  "file": "ai_20270101_2154.mp4",
+  "format": "daily_fact",
+  "activity": "everyday_myth",
+  "ending": "follow",
+  "hook": "avocados are berries. cherries aren't.",
+  "caption": "avocados are berries. cherries aren't. 🥑\n\nIn botany, stone fruits (drupes) such as cherries and peaches have a hard, stony layer around the seed. An avocado's inner layer is thin and soft, so it is classed as a berry with a single seed.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Fluffing a Duck\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #food #avocado #science #animation",
+  "duration": 21.6,
+  "made_by": "local-ai",
+  "fact_id": "fx_avocado"
  }
 ]
