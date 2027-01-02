@@ -7,37 +7,39 @@ less-tried one the rest. Add ideas here; never delete used ones. Run `tools/repo
 
 ## Findings (update these when the numbers change; small samples, so treat as bets)
 
-2026-12-31 (views at 24 h or more unless noted; normal = the page's median, 343 on facts and 174 on Leo)
+2027-01-01 (views at 24 h or more unless noted; normal = the page's median, 335 on facts and 172 on Leo)
 - @the.moar.u.know: the winner is one hook shape: two foods you know, sorted into the opposite plant groups, said flatly ("X are
-  berries. Y aren't."). Bananas 2,067 views (31% swiped away in 3 s), watermelons 1,486 (39%), peanuts 870 (39%). Three videos.
-- One food with a twist is NOT that winner. Ten videos, 245 to 343 views, 54 to 70% swiped away: wasabi, green peppers, baby carrots,
+  berries. Y aren't."). Bananas 2,067 views (31% swiped away in 3 s), watermelons 1,486 (39%), peanuts 870 (39%). Three winners out of four settled.
+- One food with a twist is NOT that winner. Ten videos, 249 to 343 views, 54 to 70% swiped away: wasabi, green peppers, baby carrots,
   pencil, white chocolate, cashews, ketchup (food_origin), coffee beans, yam, brown eggs. Prefer two things and a group over "X is really Y".
 - The everyday_myth tag mixes those two groups, so its score hides the difference. Judge by hook shape as well as by tag.
-- 2026-12-31: first new sorting video, asparagus and celery: 253 views after 1 h, 35% swiped away. Early swipes look like the winners',
-  but it is one video and far too young. Check it at 24 h.
-- Seven more sorting videos are waiting to post: mulberry, pistachio, quinoa, rhubarb, vanilla, and koala and ladybug (animal_myth, to see
-  if the hook or the food does the work). Don't write more one-food twists until they have results.
-- Best outside food: "lightning is hotter than the sun?" 1,200, 44%. The other five comparisons got 332 to 368, so it may be a one-off.
-  Three tests copy its question hook: Venus against Mercury (waiting), Antarctica and mushrooms (unused).
-- Space, history, animals, trivia, school_myth: 277 to 418 views, 50 to 62% swiped away. Boiling water (kitchen_science) 299, 66%.
-  hidden_purpose is ordinary at best: keyboard bumps 344, jeans pocket 259. No more for now.
+- 2027-01-01: the fourth, asparagus and celery, is only ordinary: 324 at 25 h, 52% swiped away. It had 35% at 1 h, so swipe numbers from
+  the first hours mean little. A guess from one video: "asparagus is a stem" surprises nobody, while "bananas are berries" does.
+  When writing new ones, make the FIRST half the surprising one.
+- Sorting videos too young to judge: mulberry (324 at 7 h, 42%), pistachio (185 at 40 min). Waiting to post: avocado, quinoa, rhubarb,
+  vanilla, and koala and ladybug (animal_myth, to see if the hook or the food does the work). Don't write more one-food twists, or
+  many more sorting ones, until they have results.
+- Best outside food: "lightning is hotter than the sun?" 1,200, 44%. The other five comparisons got 332 to 358, so it may be a one-off.
+  Three tests copy its question hook: Venus against Mercury and Antarctica (waiting), mushrooms (unused).
+- Space, history, animals, trivia, school_myth, word_names: 256 to 419 views, 50 to 63% swiped away. Boiling water (kitchen_science) 299, 66%.
+  hidden_purpose is ordinary at best: keyboard bumps 344, jeans pocket 262. No more for now.
 - On this page few early swipes and many views go together. On Leo they don't (cook: 41%, 699 views; pt. 8: 30%, 159 views).
 - Saves and shares are too few to steer by: bananas has all 8 saves on that page.
 - The PC takes the topmost unused idea of an angle, so keep two-thing hooks above one-food twists in facts.json, also when adding.
-- @dailystories1355: first one 1,897 views. Since then "my mom let him cook" 699 (one video), then fried directions 410, airport 358,
+- @dailystories1355: first one 1,897 views. Since then "my mom let him cook" 699 (one video), then fried directions 690, airport 358,
   gym 328, work 265, fried gym 237, questions 216. Birthday 192, road trip 179, soccer 177, date 156, new year's 134, school 128,
   christmas 127. Parts 2 to 11: 128 to 202.
-- Story hooks are not a proven winner. Of five, only cook beat normal: sleepover 175, shopping 153, dog sitter 142, chores 129.
+- Story hooks are not a proven winner. Of six, only cook clearly beat normal: sleepover 175, shopping 154, dog sitter 142, chores 129, band 128.
   The high leo_home score comes from cook alone.
 - Place hooks are mixed: airport, gym and work (jobs or staff giving Leo orders) beat every numbered part; the other places did
   not. One video each. Keep some staff-gives-orders places in the unused list next to the story hooks.
 - leo_situation scores high only because of the very first video. Don't add more under it.
-- 2026-12-31: fried looks better than Leo lately. All three settled ones are above normal: directions 410 (6 shares, the most on the page),
-  gym 237 (3 shares), airport 193. Only three videos, and directions makes most of the difference.
-- 2026-12-31: most videos barely move after the first day, but not all: fried directions went from 165 at 27 h to 410 at 51 h. Judge at
-  24 h, and look again at 48 h before writing one off.
+- 2027-01-01: fried is one hit and three ordinary ones so far: directions 690 (8 shares, the most on the page), gym 237, airport 196,
+  train station 150 (27 h). Restaurant is young but fast: 239 at 3 h.
+- Most videos barely move after the first day, but not all: fried directions went 165 at 27 h, 410 at 51 h, 690 at 75 h. Judge at
+  24 h, and look again at 48 h and 72 h before writing one off.
 - Christmas shows 87 s average watch time, longer than any normal value here. Treat it as a stats glitch.
-- Posted but too young: leo_music (band, 125 at 9 h), word_names (dot on the i, 239 at 7 h), fried train station (139 at 3 h).
+- Posted but too young: camping (130 at 9 h).
 - Tests not posted yet: leo_idioms, leo_stage, leo_movie, leo_restaurant, leo_moving, animal_myth, and absurd_guide (three "what to do
   if your ..." videos the PC queued; their ideas are not in this folder).
 
