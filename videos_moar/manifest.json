@@ -479,5 +479,17 @@
   "duration": 20.7,
   "made_by": "local-ai",
   "fact_id": "fx_ladybug"
+ },
+ {
+  "id": "ai_20270101_1536",
+  "file": "ai_20270101_1536.mp4",
+  "format": "daily_fact",
+  "activity": "comparison",
+  "ending": "follow",
+  "hook": "antarctica is a bigger desert than the sahara?",
+  "caption": "the biggest desert on earth is full of ice 🧊\n\nA desert is defined by how little rain or snow it gets, not by heat. Antarctica covers about 5.5 million square miles (14.2 million square km). The Sahara, the largest hot desert, covers about 3.55 million square miles (9.2 million square km). Inland Antarctica can get as little as 2 inches (50 mm) of precipitation a year.\n\nfollow for a fact a day 🧠\n\nAnimated with code. Voices made with AI.\n\nMusic: \"Investigations\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\nEmoji art: Twemoji, licensed under CC BY 4.0\n\n#didyouknow #facts #geography #antarctica #sahara #science #animation",
+  "duration": 23.3,
+  "made_by": "local-ai",
+  "fact_id": "fx_antarctica"
  }
 ]
